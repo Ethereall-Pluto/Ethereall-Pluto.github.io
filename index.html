@@ -324,6 +324,32 @@
         <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/support-agent-n8n" rel="noopener">github.com/Ethereall-Pluto/support-agent-n8n</a></footer>
       </article>
 
+      <article class="project wide-card reveal">
+        <header class="project-head">
+          <h3>Payment Monitor</h3>
+          <span class="tag mono" data-i18n="p7.tag">SQL monitoring</span>
+        </header>
+        <div class="project-body">
+          <dl class="pfields">
+            <div><dt data-i18n="d.task">Task</dt><dd data-i18n="p7.task">Spot suspicious card payments in a stream of transactions and tell the team right away, without false alarms on normal traffic.</dd></div>
+            <div><dt data-i18n="d.part">My part</dt><dd>
+              <ul>
+                <li data-i18n="p7.l1">Wrote five monitoring rules in plain SQL: unusually large payment, burst of declined attempts (card testing), too many payments per hour, IP country different from the card's, double charge.</li>
+                <li data-i18n="p7.l2">Used CTEs, window functions with a sliding time frame and self-joins; each rule is one .sql file, so a new rule needs no code changes.</li>
+                <li data-i18n="p7.l3">Alerts go to Telegram and are stored once per rule and payment, so the check can run every few minutes without duplicates. A daily HTML dashboard shows volume, approval rate and alerts.</li>
+                <li data-i18n="p7.l4">A generator plants known suspicious cases in a synthetic day; tests check that exactly those are caught across several seeds, plus window edges for every rule.</li>
+              </ul>
+            </dd></div>
+            <div><dt data-i18n="d.stack">Stack</dt><dd><ul class="chips"><li>SQL</li><li>SQLite</li><li>Python</li><li>Telegram Bot API</li><li>pytest</li><li>GitHub Actions</li></ul></dd></div>
+          </dl>
+          <figure class="sheet-shot">
+            <a href="assets/payment-monitor-dashboard.png" class="sheet-link"><img src="assets/payment-monitor-dashboard.png" width="1600" height="1209" loading="lazy" decoding="async" alt="Daily dashboard: payments, approval rate, volume, alerts by rule and the list of flagged payments"></a>
+            <figcaption class="mono" data-i18n="p7.cap">Daily dashboard on synthetic data. Click to open full size.</figcaption>
+          </figure>
+        </div>
+        <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/payment-monitor" rel="noopener">github.com/Ethereall-Pluto/payment-monitor</a></footer>
+      </article>
+
       <div class="project-grid">
         <article class="project reveal">
           <header class="project-head">
