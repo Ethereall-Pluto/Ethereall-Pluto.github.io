@@ -112,7 +112,7 @@
 
       <dl class="facts reveal">
         <div><dt>~10</dt><dd data-i18n="f.1">freelance clients for AutoCAD drawings and 3D models</dd></div>
-        <div><dt>10</dt><dd data-i18n="f.2">projects published on GitHub</dd></div>
+        <div><dt>11</dt><dd data-i18n="f.2">projects published on GitHub</dd></div>
         <div><dt data-i18n="f.3n">769,000&nbsp;h</dt><dd data-i18n="f.3">calculated MTTF of the diploma device</dd></div>
         <div><dt>B2</dt><dd data-i18n="f.4">English, with Ukrainian and Russian native</dd></div>
       </dl>
@@ -151,7 +151,7 @@
         </article>
         <article class="skill">
           <h3 data-i18n="s.5">Electronics</h3>
-          <ul class="chips"><li data-i18n="c.sch">Circuit schematics</li><li data-i18n="c.pcb">PCB layout</li><li data-i18n="c.smt">SMT / THT documentation</li><li>Gerber / BOM / CPL</li></ul>
+          <ul class="chips"><li data-i18n="c.sch">Circuit schematics</li><li data-i18n="c.pcb">PCB layout</li><li data-i18n="c.smt">SMT / THT documentation</li><li>Gerber / BOM / CPL</li><li data-i18n="c.fw">MCU firmware in C</li></ul>
         </article>
         <article class="skill">
           <h3 data-i18n="s.6">Technical writing</h3>
@@ -274,6 +274,33 @@
             </section>
           </div>
         </details>
+      </article>
+
+      <article class="project wide-card reveal">
+        <header class="project-head">
+          <h3 data-i18n="p12.h">Firefly: electronics module for a wooden toy</h3>
+          <span class="tag mono" data-i18n="p12.tag">NPI / DFM · RISC-V · KiCad</span>
+        </header>
+        <div class="project-body">
+          <dl class="pfields">
+            <div><dt data-i18n="d.task">Task</dt><dd data-i18n="p12.task">Take an interactive wooden toy from a play scenario to files a factory can build: a child presses a button, three yellow “fireflies” flicker to a short tune, then the module goes to sleep until the next press. No switch needed.</dd></div>
+            <div><dt data-i18n="d.part">My part</dt><dd>
+              <ul>
+                <li data-i18n="p12.l1">Chose a WCH CH32V003 RISC-V microcontroller in SOP-8 at about $0.10 instead of an analog timer circuit, and wrote the firmware in C on ch32fun: 1.6 KB with the light show, software PWM, deep sleep and a factory self-test.</li>
+                <li data-i18n="p12.l2">Sleep current is about 9 µA, so 3 × AAA last about 22 months at 100 presses a day. Button wakes the MCU through EXTI, the piezo runs through a 2N7002, an SS14 diode protects against reversed batteries.</li>
+                <li data-i18n="p12.l3">30 × 30 mm two-layer board in KiCad, all SMD on one side, 12 BOM lines and only two resistor values, pogo-pin pads for programming. DRC 0 errors; Gerber, BOM and CPL in JLCPCB format.</li>
+                <li data-i18n="p12.l4">Showed the same logic on Arduino Nano and in Wokwi, rendered the board and the toy concept in Blender, and wrote a presentation with cost, battery life and a certification plan (EN 71, EN 62115).</li>
+              </ul>
+            </dd></div>
+            <div><dt data-i18n="d.stack">Stack</dt><dd><ul class="chips"><li>CH32V003</li><li>RISC-V</li><li>C</li><li>KiCad</li><li>Python</li><li>Arduino</li><li>Wokwi</li><li>Blender</li></ul></dd></div>
+            <div><dt data-i18n="d.status">Status</dt><dd data-i18n="p12.status">Prototype rev A: the board is not manufactured yet, the case is a concept.</dd></div>
+          </dl>
+          <figure class="sheet-shot">
+            <a href="assets/svetlyachok.jpg" class="sheet-link"><img src="assets/svetlyachok.jpg" width="1400" height="875" loading="lazy" decoding="async" alt="Wooden firefly toy concept with a frosted acrylic lantern over three yellow LEDs, rendered in Blender"></a>
+            <figcaption class="mono" data-i18n="p12.cap">Case concept with the board inside, Blender render. <span class="cap-hint">Click to open full size.</span></figcaption>
+          </figure>
+        </div>
+        <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/svetlyachok-toy-module" rel="noopener">github.com/Ethereall-Pluto/svetlyachok-toy-module</a></footer>
       </article>
 
       <article class="project wide-card reveal" id="fan-kicad">
@@ -541,7 +568,7 @@ Saved bom.csv</code></pre></dd></div>
               <span class="when mono">2026</span>
               <h4 data-i18n="e.0h">Personal projects</h4>
               <p class="where" data-i18n="e.0o">Self-directed, open source on GitHub</p>
-              <p class="what" data-i18n="e.0p">Built 10 projects: KiCad boards ready for manufacturing, an AI support agent in n8n with Claude, payment monitoring with SQL rules, an AutoCAD-to-ESKD parts list generator and Python tools with tests and CI.</p>
+              <p class="what" data-i18n="e.0p">Built 11 projects: a RISC-V toy module from play scenario to factory files, KiCad boards ready for manufacturing, an AI support agent in n8n with Claude, payment monitoring with SQL rules, an AutoCAD-to-ESKD parts list generator and Python tools with tests and CI.</p>
             </li>
             <li>
               <span class="when mono" data-i18n="e.1w">2022 – 2024 / about 2 years, alongside studies</span>
