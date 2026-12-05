@@ -245,6 +245,39 @@ a:hover { text-decoration-thickness: 2px; }
 .sheet-link { display: block; cursor: zoom-in; }
 .sheet-link:hover img { border-color: var(--accent); }
 .sheet-shot figcaption { color: var(--muted); font-size: 0.75rem; margin-top: 8px; }
+
+/* Image viewer (dialog opened from .sheet-link) */
+.lb-open { overflow: hidden; }
+.lightbox {
+  position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none;
+  margin: 0; padding: 0; border: 0; background: transparent; color: #e4ebe6;
+}
+.lightbox::backdrop { background: rgba(6, 10, 9, .97); }
+.lb-stage {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
+  height: 100%; margin: 0; padding: 56px 64px 48px; box-sizing: border-box;
+}
+.lb-img { display: block; max-width: 100%; max-height: calc(100% - 3em); width: auto; height: auto; object-fit: contain; background: #fff; }
+.lb-cap { max-width: 70ch; font-size: 0.75rem; text-align: center; color: #9aa8a1; }
+.lb-btn {
+  position: absolute; display: grid; place-items: center; width: 44px; height: 44px;
+  background: rgba(255, 255, 255, .08); color: inherit; border: 1px solid rgba(255, 255, 255, .2);
+  border-radius: var(--radius); font-size: 1.75rem; line-height: 1; cursor: pointer;
+}
+.lb-btn:hover { border-color: #58c9a0; color: #58c9a0; }
+.lb-close { top: 8px; right: 8px; }
+.lb-prev, .lb-next { top: 50%; transform: translateY(-50%); }
+.lb-prev { left: 8px; }
+.lb-next { right: 8px; }
+.lb-bar { position: absolute; top: 8px; left: 12px; display: flex; gap: 16px; align-items: center; height: 44px; margin: 0; font-size: 0.75rem; }
+.lb-orig { color: inherit; }
+.lb-orig:hover { color: #58c9a0; }
+@media (max-width: 640px) {
+  .lb-stage { padding: 56px 8px 72px; }
+  .lb-prev, .lb-next { top: auto; bottom: 12px; transform: none; }
+  .lb-prev { left: calc(50% - 52px); }
+  .lb-next { right: calc(50% - 52px); }
+}
 @media (max-width: 980px) { .wide-card .project-body { grid-template-columns: 1fr; } }
 
 /* Case study inside the featured project */

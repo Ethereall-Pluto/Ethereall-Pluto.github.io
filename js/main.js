@@ -38,6 +38,76 @@
 
   document.getElementById('year').textContent = new Date().getFullYear();
 
+  /* Image viewer: project screenshots open in an overlay instead of leaving the page. */
+  var shots = Array.prototype.slice.call(document.querySelectorAll('.sheet-link'));
+  var box = document.createElement('dialog');
+  box.className = 'lightbox';
+  box.innerHTML =
+    '<figure class="lb-stage"><img class="lb-img" alt=""><figcaption class="lb-cap mono"></figcaption></figure>' +
+    '<button type="button" class="lb-btn lb-close">&times;</button>' +
+    '<button type="button" class="lb-btn lb-prev">&#8249;</button>' +
+    '<button type="button" class="lb-btn lb-next">&#8250;</button>' +
+    '<p class="lb-bar mono"><span class="lb-count"></span><a class="lb-orig" target="_blank" rel="noopener"></a></p>';
+  document.body.appendChild(box);
+  var lbImg = box.querySelector('.lb-img');
+  var lbCap = box.querySelector('.lb-cap');
+  var lbCount = box.querySelector('.lb-count');
+  var lbOrig = box.querySelector('.lb-orig');
+  var current = 0;
+
+  function labelViewer() {
+    var uk = root.lang === 'uk';
+    box.setAttribute('aria-label', uk ? 'Перегляд зображення' : 'Image viewer');
+    box.querySelector('.lb-close').setAttribute('aria-label', uk ? 'Закрити' : 'Close');
+    box.querySelector('.lb-prev').setAttribute('aria-label', uk ? 'Попереднє зображення' : 'Previous image');
+    box.querySelector('.lb-next').setAttribute('aria-label', uk ? 'Наступне зображення' : 'Next image');
+    lbOrig.textContent = uk ? 'Оригінал ↗' : 'Original ↗';
+  }
+
+  function show(i) {
+    current = (i + shots.length) % shots.length;
+    var link = shots[current];
+    var thumb = link.querySelector('img');
+    var cap = link.closest('figure').querySelector('figcaption').cloneNode(true);
+    cap.querySelectorAll('.cap-hint').forEach(function (h) { h.remove(); });
+    lbImg.src = link.href;
+    lbImg.alt = thumb.alt;
+    lbCap.textContent = cap.textContent.trim();
+    lbCount.textContent = (current + 1) + ' / ' + shots.length;
+    lbOrig.href = link.href;
+  }
+
+  shots.forEach(function (link, i) {
+    link.addEventListener('click', function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.button !== 0) return; // keep "open in new tab"
+      e.preventDefault();
+      labelViewer();
+      show(i);
+      box.showModal();
+      root.classList.add('lb-open');
+    });
+  });
+
+  box.addEventListener('close', function () { root.classList.remove('lb-open'); });
+  box.querySelector('.lb-close').addEventListener('click', function () { box.close(); });
+  box.querySelector('.lb-prev').addEventListener('click', function () { show(current - 1); });
+  box.querySelector('.lb-next').addEventListener('click', function () { show(current + 1); });
+  box.addEventListener('click', function (e) { if (e.target === box || e.target.classList.contains('lb-stage')) box.close(); });
+  box.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowLeft') show(current - 1);
+    if (e.key === 'ArrowRight') show(current + 1);
+  });
+
+  /* Swipe left/right on touch screens; ignored while the page is pinch-zoomed. */
+  var touchX = null;
+  box.addEventListener('touchstart', function (e) { touchX = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+  box.addEventListener('touchend', function (e) {
+    if (touchX === null || (window.visualViewport && window.visualViewport.scale > 1.01)) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    if (Math.abs(dx) > 50) show(dx < 0 ? current + 1 : current - 1);
+    touchX = null;
+  });
+
   if (!('IntersectionObserver' in window)) {
     document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
     return;
