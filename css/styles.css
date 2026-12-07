@@ -223,6 +223,14 @@ a:hover { text-decoration-thickness: 2px; }
 .project-link { font-family: var(--font-mono); font-size: 0.8125rem; overflow-wrap: anywhere; }
 .project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
 .project-grid .project { display: flex; flex-direction: column; }
+.project[hidden] { display: none; }
+
+/* Project filter by track; shown only when JS runs, so without JS every project stays visible */
+.track-filter { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+.track-filter[hidden] { display: none; }
+.filter-btn { padding: 8px 14px; min-height: 40px; border: 1px solid var(--line); border-radius: 2px; background: var(--paper); color: var(--ink); cursor: pointer; }
+.filter-btn:hover { border-color: var(--accent); }
+.filter-btn[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .project-grid .project-body { flex: 1; align-content: start; }
 .project-foot { padding: 14px 24px; border-top: 1px solid var(--line); }
 
