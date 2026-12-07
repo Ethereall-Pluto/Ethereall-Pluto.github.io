@@ -1,4 +1,4 @@
-/* Site behaviour: theme, mobile menu, copy email, scroll reveal, section highlight. */
+/* Site behaviour: theme, mobile menu, copy email, image viewer, project filter, scroll reveal, section highlight. */
 (function () {
   var root = document.documentElement;
   root.classList.add('js');
@@ -107,6 +107,26 @@
     if (Math.abs(dx) > 50) show(dx < 0 ? current + 1 : current - 1);
     touchX = null;
   });
+
+  /* Project filter by track. window.applyTrackFilter is also called by the ?focus= link handler. */
+  var filterBar = document.querySelector('.track-filter');
+  var filterBtns = Array.prototype.slice.call(filterBar.querySelectorAll('[data-filter]'));
+  var trackCards = Array.prototype.slice.call(document.querySelectorAll('#projects .project[data-track]'));
+  var TRACKS = filterBtns.map(function (b) { return b.getAttribute('data-filter'); });
+
+  function applyTrackFilter(track) {
+    if (TRACKS.indexOf(track) === -1) throw new Error('Unknown project track: ' + track);
+    filterBtns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-filter') === track)); });
+    trackCards.forEach(function (card) {
+      card.hidden = track !== 'all' && card.getAttribute('data-track').split(' ').indexOf(track) === -1;
+    });
+  }
+  window.applyTrackFilter = applyTrackFilter;
+  filterBar.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-filter]');
+    if (b) applyTrackFilter(b.getAttribute('data-filter'));
+  });
+  filterBar.hidden = false;
 
   if (!('IntersectionObserver' in window)) {
     document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });

@@ -170,7 +170,14 @@
     <div class="wrap">
       <div class="section-head"><span class="num mono">03</span><h2 id="projects-title" data-i18n="nav.projects">Projects</h2></div>
 
-      <article class="project featured reveal">
+      <div class="track-filter" role="group" aria-labelledby="projects-title" hidden>
+        <button type="button" class="filter-btn mono" data-filter="all" aria-pressed="true" data-i18n="f.all">All</button>
+        <button type="button" class="filter-btn mono" data-filter="ai" aria-pressed="false" data-i18n="f.ai">AI &amp; automation</button>
+        <button type="button" class="filter-btn mono" data-filter="cad" aria-pressed="false" data-i18n="f.cad">Electronics &amp; CAD</button>
+        <button type="button" class="filter-btn mono" data-filter="texts" aria-pressed="false" data-i18n="f.texts">Writing</button>
+      </div>
+
+      <article class="project featured reveal" data-track="cad">
         <header class="project-head">
           <h3 data-i18n="p.fan">Fan control device</h3>
           <span class="tag mono" data-i18n="p.fantag">Diploma project / ФКІСІТ 171.005.026 ПЗ</span>
@@ -276,7 +283,7 @@
         </details>
       </article>
 
-      <article class="project wide-card reveal">
+      <article class="project wide-card reveal" data-track="cad">
         <header class="project-head">
           <h3 data-i18n="p12.h">Firefly: electronics module for a wooden toy</h3>
           <span class="tag mono" data-i18n="p12.tag">NPI / DFM · RISC-V · KiCad</span>
@@ -303,7 +310,7 @@
         <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/svetlyachok-toy-module" rel="noopener">github.com/Ethereall-Pluto/svetlyachok-toy-module</a></footer>
       </article>
 
-      <article class="project wide-card reveal" id="fan-kicad">
+      <article class="project wide-card reveal" data-track="cad" id="fan-kicad">
         <header class="project-head">
           <h3 data-i18n="p9.h">Fan controller in KiCad</h3>
           <span class="tag mono" data-i18n="p9.tag">KiCad 9 / diploma redesign</span>
@@ -329,7 +336,7 @@
         <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/fan-controller-kicad" rel="noopener">github.com/Ethereall-Pluto/fan-controller-kicad</a></footer>
       </article>
 
-      <article class="project wide-card reveal">
+      <article class="project wide-card reveal" data-track="cad">
         <header class="project-head">
           <h3 data-i18n="p10.h">Micro-drone PCB frame</h3>
           <span class="tag mono" data-i18n="p10.tag">KiCad 9 / ESP32</span>
@@ -355,7 +362,7 @@
         <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/flix-drone-pcb-frame" rel="noopener">github.com/Ethereall-Pluto/flix-drone-pcb-frame</a></footer>
       </article>
 
-      <article class="project wide-card reveal">
+      <article class="project wide-card reveal" data-track="cad ai">
         <header class="project-head">
           <h3>ESKD Parts List Generator</h3>
           <span class="tag mono" data-i18n="p4.tag">AutoCAD → ESKD document</span>
@@ -386,7 +393,7 @@
         <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/eskd-bom" rel="noopener">github.com/Ethereall-Pluto/eskd-bom</a></footer>
       </article>
 
-      <article class="project wide-card reveal">
+      <article class="project wide-card reveal" data-track="ai">
         <header class="project-head">
           <h3>AI Support Agent</h3>
           <span class="tag mono" data-i18n="p6.tag">n8n + Claude</span>
@@ -412,7 +419,7 @@
         <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/support-agent-n8n" rel="noopener">github.com/Ethereall-Pluto/support-agent-n8n</a></footer>
       </article>
 
-      <article class="project wide-card reveal">
+      <article class="project wide-card reveal" data-track="ai">
         <header class="project-head">
           <h3>Payment Monitor</h3>
           <span class="tag mono" data-i18n="p7.tag">SQL monitoring</span>
@@ -439,7 +446,7 @@
       </article>
 
       <div class="project-grid">
-        <article class="project reveal">
+        <article class="project reveal" data-track="cad">
           <header class="project-head">
             <h3 data-i18n="p11.h">Thermistor sensor: 3D model</h3>
             <span class="tag mono" data-i18n="p11.tag">KiCad 9 / 3D</span>
@@ -451,7 +458,7 @@
           </dl>
           <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/thermistor-sensor-3d" rel="noopener">github.com/Ethereall-Pluto/thermistor-sensor-3d</a></footer>
         </article>
-        <article class="project reveal">
+        <article class="project reveal" data-track="ai">
           <header class="project-head">
             <h3>Vacancy Sheets</h3>
             <span class="tag mono" data-i18n="p5.tag">Google Sheets automation</span>
@@ -469,7 +476,7 @@ Added 4 new vacancies</code></pre></dd></div>
           <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/vacancy-sheets" rel="noopener">github.com/Ethereall-Pluto/vacancy-sheets</a></footer>
         </article>
 
-        <article class="project reveal">
+        <article class="project reveal" data-track="ai">
           <header class="project-head">
             <h3>Job Application Tracker API</h3>
             <span class="tag mono">REST API</span>
@@ -490,7 +497,7 @@ Added 4 new vacancies</code></pre></dd></div>
           <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/job-tracker-api" rel="noopener">github.com/Ethereall-Pluto/job-tracker-api</a></footer>
         </article>
 
-        <article class="project reveal">
+        <article class="project reveal" data-track="ai">
           <header class="project-head">
             <h3>Vacancy Analyzer</h3>
             <span class="tag mono" data-i18n="p2.tag">CLI tool</span>
@@ -516,7 +523,7 @@ Warnings:
           <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/vacancy-analyzer" rel="noopener">github.com/Ethereall-Pluto/vacancy-analyzer</a></footer>
         </article>
 
-        <article class="project reveal">
+        <article class="project reveal" data-track="cad ai">
           <header class="project-head">
             <h3>PCB BOM Manager</h3>
             <span class="tag mono" data-i18n="p3.tag">OOP utility</span>
@@ -539,7 +546,7 @@ Saved bom.csv</code></pre></dd></div>
           </dl>
           <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/pcb-bom-manager" rel="noopener">github.com/Ethereall-Pluto/pcb-bom-manager</a></footer>
         </article>
-        <article class="project reveal">
+        <article class="project reveal" data-track="texts">
           <header class="project-head">
             <h3 data-i18n="p8.h">Technical article: Minecraft resource packs</h3>
             <span class="tag mono" data-i18n="p8.tag">Technical writing</span>
