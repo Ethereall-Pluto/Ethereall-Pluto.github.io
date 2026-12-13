@@ -303,6 +303,33 @@
         <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/svetlyachok-toy-module" rel="noopener">github.com/Ethereall-Pluto/svetlyachok-toy-module</a></footer>
       </article>
 
+      <article class="project wide-card reveal" id="magnetic-connector">
+        <header class="project-head">
+          <h3 data-i18n="p13.h">Genderless magnetic pogo connector for modular toy tiles</h3>
+          <span class="tag mono" data-i18n="p13.tag">Connector design · CadQuery · Simulation</span>
+        </header>
+        <div class="project-body">
+          <dl class="pfields">
+            <div><dt data-i18n="d.task">Task</dt><dd data-i18n="p13.task">Design a connector for a modular toy city (ages 3+): tiles snap together on any side, carry 5 V power and a data line, 1 A continuous and 2 A peak, under $0.40 per piece at 50,000 units.</dd></div>
+            <div><dt data-i18n="d.part">My part</dt><dd>
+              <ul>
+                <li data-i18n="p13.l1">Two genderless variants: 3 pogo pins + 3 oval pads (≈ $0.27) and 5 pogo pins (≈ $0.40). Pinouts are mirrored so a one-step misalignment never shorts VCC to GND.</li>
+                <li data-i18n="p13.l2">Parametric CadQuery model with STEP export and automatic checks for interference, contact alignment and wall thickness.</li>
+                <li data-i18n="p13.l3">Python simulations: magnet vs spring force over the full travel, Monte-Carlo mating with tolerances (100 % success), inrush current, data bus timing and contact heating. The magnet model is validated against manufacturer data.</li>
+                <li data-i18n="p13.l4">Cost breakdown, production technology and a toy-safety review (EN 71, magnet flux index, lead in contacts).</li>
+              </ul>
+            </dd></div>
+            <div><dt data-i18n="d.stack">Stack</dt><dd><ul class="chips"><li>CadQuery</li><li>Python</li><li>NumPy</li><li>STEP</li><li>VTK</li></ul></dd></div>
+            <div><dt data-i18n="d.status">Status</dt><dd data-i18n="p13.status">Concept with CAD and simulations; not manufactured. Made as a hiring test task.</dd></div>
+          </dl>
+          <figure class="sheet-shot">
+            <a href="assets/magnetic-connector.jpg" class="sheet-link"><img src="assets/magnetic-connector.jpg" width="1400" height="875" loading="lazy" decoding="async" alt="Translucent connector housing with two magnets and a row of pogo pins, CadQuery model render"></a>
+            <figcaption class="mono" data-i18n="p13.cap">Variant A: magnets and pogo pins inside a translucent housing. <span class="cap-hint">Click to open full size.</span></figcaption>
+          </figure>
+        </div>
+        <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/magnetic-pogo-connector" rel="noopener">github.com/Ethereall-Pluto/magnetic-pogo-connector</a></footer>
+      </article>
+
       <article class="project wide-card reveal" id="fan-kicad">
         <header class="project-head">
           <h3 data-i18n="p9.h">Fan controller in KiCad</h3>
