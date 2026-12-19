@@ -256,11 +256,12 @@
       var key = n.getAttribute('data-i18n');
       n.innerHTML = lang === 'uk' && UK[key] != null ? UK[key] : EN[key];
     });
-    var sheet = document.querySelector('.sheet-shot img');
+    var sheet = document.querySelector('img[src="assets/eskd-parts-list.png"]');
     if (sheet) sheet.alt = lang === 'uk' ? 'Згенерований перелік елементів на двох аркушах A4: конденсатори, резистори, діоди й транзистори, згруповані за літерним кодом, з основними написами ЄСКД' : 'Generated parts list on two A4 sheets: capacitors, resistors, diodes and transistors grouped by letter code, with ESKD title blocks';
     document.documentElement.lang = lang;
     btn.textContent = lang === 'uk' ? 'EN' : 'UA';
-    btn.setAttribute('aria-label', lang === 'uk' ? 'Switch to English' : 'Перемкнути на українську');
+    btn.lang = lang === 'uk' ? 'en' : 'uk';
+    btn.setAttribute('aria-label', lang === 'uk' ? 'EN, switch to English' : 'UA, перемкнути на українську');
   }
 
   var lang = '';
