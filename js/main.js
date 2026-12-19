@@ -3,9 +3,9 @@
   var root = document.documentElement;
   root.classList.add('js');
 
-  /* Theme: follows the system until the visitor picks one; the choice is remembered per browser. */
+  /* Theme: follows the system until the visitor picks one; the choice is remembered per browser
+     (the saved choice is applied by the inline script in <head>). */
   var KEY = 'op-theme';
-  try { var saved = localStorage.getItem(KEY); if (saved === 'light' || saved === 'dark') root.setAttribute('data-theme', saved); } catch (e) {}
   document.getElementById('theme-btn').addEventListener('click', function () {
     var current = root.getAttribute('data-theme') ||
       (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');

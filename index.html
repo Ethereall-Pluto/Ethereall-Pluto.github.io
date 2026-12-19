@@ -4,11 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Oleksandr Pokryshchuk Portfolio</title>
+<link rel="canonical" href="https://ethereall-pluto.github.io/">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Oleksandr Pokryshchuk">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="uk_UA">
 <meta property="og:title" content="Oleksandr Pokryshchuk. Electronics and automation engineer">
 <meta property="og:description" content="PCB design in KiCad and Altium, CAD, toy electronics on RISC-V, Python, SQL and AI automation.">
 <meta property="og:url" content="https://ethereall-pluto.github.io/">
 <meta property="og:image" content="https://ethereall-pluto.github.io/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Oleksandr Pokryshchuk, electronics and automation engineer">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Oleksandr Pokryshchuk. Junior Electronics &amp; Automation Engineer. PCB design in KiCad and Altium, CAD, connector and toy electronics design, Python and SQL automation, AI agents in n8n, electronics design documentation.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,13 +23,34 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script>
+  /* Apply the saved theme before first paint, so a dark-theme visitor never sees a light flash. */
+  try { var t = localStorage.getItem('op-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Oleksandr Pokryshchuk",
+  "url": "https://ethereall-pluto.github.io/",
+  "jobTitle": "Junior Electronics & Automation Engineer",
+  "address": { "@type": "PostalAddress", "addressLocality": "Lüdenscheid", "addressCountry": "DE" },
+  "knowsLanguage": ["uk", "ru", "en", "de"],
+  "sameAs": [
+    "https://github.com/Ethereall-Pluto",
+    "https://www.linkedin.com/in/oleksandr-pokryshchuk-4723ab3b6/",
+    "https://djinni.co/q/1cada6efc0/",
+    "https://t.me/WaSuper"
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="#top" aria-label="Oleksandr Pokryshchuk, back to top">O<span>.</span>Pokryshchuk</a>
+    <a class="brand" href="#top" aria-label="O. Pokryshchuk, back to top">O<span>.</span>Pokryshchuk</a>
     <div class="nav-area">
       <nav class="nav" id="site-nav" aria-label="Sections">
         <ul>
@@ -33,7 +61,7 @@
           <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
         </ul>
       </nav>
-      <button class="icon-btn lang-btn mono" id="lang-btn" type="button" aria-label="Перемкнути на українську">UA</button>
+      <button class="icon-btn lang-btn mono" id="lang-btn" type="button" lang="uk" aria-label="UA, перемкнути на українську">UA</button>
       <button class="icon-btn" id="theme-btn" type="button" aria-label="Switch between light and dark theme">
         <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 1.75a7.25 7.25 0 0 1 0 14.5z" fill="currentColor"/></svg>
       </button>
@@ -406,7 +434,7 @@
 <span class="cmd cont">  --preview parts_list.png</code></pre></dd></div></span>
           </dl>
           <figure class="sheet-shot">
-            <a href="assets/eskd-parts-list.png" class="sheet-link"><img src="assets/eskd-parts-list.png" width="1428" height="960" loading="lazy" decoding="async" alt="Generated parts list on two A4 sheets: capacitors, resistors, diodes and transistors grouped by letter code, with ESKD title blocks"></a>
+            <a href="assets/eskd-parts-list.webp" class="sheet-link"><img src="assets/eskd-parts-list.webp" width="1428" height="960" loading="lazy" decoding="async" alt="Generated parts list on two A4 sheets: capacitors, resistors, diodes and transistors grouped by letter code, with ESKD title blocks"></a>
             <figcaption class="mono" data-i18n="p4.cap">Output of the tool for a 35-element sample schematic, two A4 sheets. <span class="cap-hint">Click to open full size.</span></figcaption>
           </figure>
         </div>
@@ -432,7 +460,7 @@
             <div><dt data-i18n="d.stack">Stack</dt><dd><ul class="chips"><li>n8n</li><li>AI Agent</li><li>Claude</li><li>Telegram Bot API</li><li>Google Sheets</li><li>JavaScript</li><li>Docker</li><li>Caddy</li><li>GitHub Actions</li></ul></dd></div>
           </dl>
           <figure class="sheet-shot">
-            <a href="assets/support-agent-workflow.png" class="sheet-link"><img src="assets/support-agent-workflow.png" width="1600" height="785" loading="lazy" decoding="async" alt="n8n workflow: Telegram trigger, routing, AI agent with Claude, memory and output parser, reply, Google Sheets log and operator handover"></a>
+            <a href="assets/support-agent-workflow.webp" class="sheet-link"><img src="assets/support-agent-workflow.webp" width="1600" height="785" loading="lazy" decoding="async" alt="n8n workflow: Telegram trigger, routing, AI agent with Claude, memory and output parser, reply, Google Sheets log and operator handover"></a>
             <figcaption class="mono" data-i18n="p6.cap">The agent workflow in n8n. <span class="cap-hint">Click to open full size.</span></figcaption>
           </figure>
         </div>
@@ -458,7 +486,7 @@
             <div><dt data-i18n="d.stack">Stack</dt><dd><ul class="chips"><li>SQL</li><li>SQLite</li><li>Python</li><li>Telegram Bot API</li><li>pytest</li><li>GitHub Actions</li></ul></dd></div>
           </dl>
           <figure class="sheet-shot">
-            <a href="assets/payment-monitor-dashboard.png" class="sheet-link"><img src="assets/payment-monitor-dashboard.png" width="1600" height="1209" loading="lazy" decoding="async" alt="Daily dashboard: payments, approval rate, volume, alerts by rule and the list of flagged payments"></a>
+            <a href="assets/payment-monitor-dashboard.webp" class="sheet-link"><img src="assets/payment-monitor-dashboard.webp" width="1600" height="1209" loading="lazy" decoding="async" alt="Daily dashboard: payments, approval rate, volume, alerts by rule and the list of flagged payments"></a>
             <figcaption class="mono" data-i18n="p7.cap">Daily dashboard on synthetic data. <span class="cap-hint">Click to open full size.</span></figcaption>
           </figure>
         </div>
@@ -673,8 +701,8 @@ Saved bom.csv</code></pre></dd></div>
   </div>
 </footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="js/board.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+<script src="js/board.js" defer></script>
 <script src="js/i18n.js"></script>
 <script src="js/main.js"></script>
 </body>
