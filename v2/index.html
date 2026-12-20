@@ -700,6 +700,8 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 }
 </style>
 <style>
+.pr-pic { position: relative; overflow: hidden; isolation: isolate; }
+.m-surface-2.pr-pic .m-surface-3__img { mask-image: linear-gradient(180deg, #000 62%, transparent); }
 .wk-link { color: inherit; text-decoration: none; }
 .wk-link:hover, .wk-link:focus-visible { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .12em; }
 .lb-real { width: 100% !important; margin-left: 0 !important; translate: none !important; transform: none !important; }
@@ -757,7 +759,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 
 <section id="practice" data-8b-section="practice" aria-label="What I do">
   <div class="wrap pr-row" data-8b-items data-8b-fixed="4">
-    <article class="pr-card m-surface" data-8b-box="practice-card" style="--practice-article-pr-card-translate-from: -60vw; --practice-article-pr-card-rotate-from: -8deg">
+    <article class="pr-card m-surface pr-pic" data-8b-box="practice-card" style="--practice-article-pr-card-translate-from: -60vw; --practice-article-pr-card-rotate-from: -8deg"> <img class="m-surface-3__img" src="img/card-pcb.jpg" alt="Fan controller board in KiCad 3D view" width="1200" height="1000">
       <span class="m-badge">PCB</span>
       <div class="pr-foot">
         <span class="m-dot" aria-hidden="true"></span>
@@ -766,7 +768,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       </div>
     </article>
     <article class="pr-card m-surface-3" data-8b-box="practice-card" style="--practice-article-pr-card-translate-from: 60vw; --practice-article-pr-card-rotate-from: 8deg">
-      <img class="m-surface-3__img" src="img/card-cad.jpg" alt="Exploded view of the magnetic pogo connector" width="1200" height="900">
+      <img class="m-surface-3__img" src="img/card-cad.jpg" alt="Exploded view of the magnetic pogo connector" width="1200" height="1000">
       <div class="m-surface-3__body">
         <span class="m-badge-2">CAD</span>
         <div class="pr-foot">
@@ -777,7 +779,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       </div>
     </article>
     <article class="pr-card m-surface-3" data-8b-box="practice-card" style="--practice-article-pr-card-translate-from: -60vw; --practice-article-pr-card-rotate-from: -8deg">
-      <img class="m-surface-3__img" src="img/card-ai.jpg" alt="AI support agent workflow in n8n" width="1200" height="900">
+      <img class="m-surface-3__img" src="img/card-ai.jpg" alt="AI support agent workflow in n8n" width="1200" height="1000">
       <div class="m-surface-3__body">
         <span class="m-badge-2">AI</span>
         <div class="pr-foot">
@@ -787,7 +789,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
         </div>
       </div>
     </article>
-    <article class="pr-card m-surface-2" data-8b-box="practice-card" style="--practice-article-pr-card-translate-from: 60vw; --practice-article-pr-card-rotate-from: 8deg">
+    <article class="pr-card m-surface-2 pr-pic" data-8b-box="practice-card" style="--practice-article-pr-card-translate-from: 60vw; --practice-article-pr-card-rotate-from: 8deg"> <img class="m-surface-3__img" src="img/card-docs.jpg" alt="ESKD parts list sheet" width="1200" height="1000">
       <span class="m-badge">Docs</span>
       <div class="pr-foot">
         <span class="m-dot" aria-hidden="true"></span>
