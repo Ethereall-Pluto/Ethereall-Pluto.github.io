@@ -1,0 +1,1258 @@
+<!doctype html>
+<html lang="en" data-8b-contract="6">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oleksandr Pokryshchuk — electronics and automation engineer</title>
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Oleksandr Pokryshchuk. Electronics and automation engineer">
+<meta property="og:url" content="https://ethereall-pluto.github.io/v2/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta property="og:image" content="https://ethereall-pluto.github.io/assets/og.png">
+<meta name="description" content="Junior electronics and automation engineer in Lüdenscheid, Germany: PCB design in KiCad and Altium, CAD, RISC-V toy electronics, Python, SQL and AI agents in n8n. Open to part-time and freelance work.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..500&amp;family=TikTok+Sans:wdth,wght@75..150,300&amp;display=swap">
+<style data-8b-part="layers">@layer tokens, base, atoms, layout, sections, scenes;</style>
+<style data-8b-part="tokens">
+@layer tokens {
+/*! @tokens
+{
+  "--color-1": "Role: page ground, a cool neutral near-white. Pairs: text in --color-3, --color-4 and --color-7. Keep: the lightest ground, neutral rather than warm.",
+  "--color-2": "Role: the hero panel, light cards and the FAQ band. Pairs: text in --color-3 and --color-4. Keep: a step darker than --color-1, still light and neutral.",
+  "--color-3": "Role: text, dark cards and dark sections. Pairs: text on --color-1, --color-2 and --color-6; carries --color-6 and --color-8 as text. Keep: the darkest colour, strong contrast with --color-1.",
+  "--color-4": "Role: secondary text on light grounds. Pairs: text on --color-1 and --color-2. Keep: between --color-3 and --color-7 in lightness, readable as small text on --color-2.",
+  "--color-5": "Role: light streaks, dots and the starburst, the page's only colour. Keep: the only saturated and the only warm colour; reads as light against --color-3 and --color-2. Avoid: body text.",
+  "--color-6": "Role: white of pills, text on dark and photo cards, the hero wordmark. Pairs: text on --color-3. Keep: lighter than --color-1.",
+  "--color-7": "Role: the quiet half of two-tone display text. Pairs: large text on --color-1 and --color-2. Keep: lighter than --color-4, at least 3:1 on --color-2. Avoid: text under 24 px.",
+  "--color-8": "Role: secondary text on dark grounds. Pairs: text on --color-3. Keep: mid lightness, readable as small text on --color-3.",
+  "--font-1": "Role: the text and heading voice. Keep: a neutral neo-grotesque with tight display spacing at a medium weight. Load: wght 400..500.",
+  "--font-2": "Role: the wide light display voice of the wordmark and the case titles. Keep: a light grotesque with a width axis that motion stretches from condensed to extended. Load: wght 300; wdth 75..150 animated.",
+  "--radius-1": "The panel and large photo frames: soft, large corners that echo the pills.",
+  "--radius-2": "Pills: fully round ends, the shape of a light streak and every button.",
+  "--space-1": "Page gutter shared by every section.",
+  "--space-2": "Vertical padding of ordinary sections."
+}
+*/
+:root {
+  --color-1: #f3f5f1;
+  --color-2: #e4e9e5;
+  --color-3: #15201c;
+  --color-4: #56635d;
+  --color-5: #0d6a4e;
+  --color-6: #ffffff;
+  --color-7: #77837d;
+  --color-8: #9aa8a1;
+  --font-1: "Geist", "Geist Fallback", Arial, sans-serif;
+  --font-2: "TikTok Sans", "TikTok Sans Fallback", Arial, sans-serif;
+  --radius-1: 28px;
+  --radius-2: 999px;
+  --radius-3: 20px;
+  --space-1: clamp(16px, 2.6vw, 40px);
+  --space-2: clamp(96px, 11vw, 168px);
+}
+}
+</style>
+<style data-8b-part="base">
+@layer base {
+  @font-face { font-family: "Geist Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 104.5%; ascent-override: 96.7%; descent-override: 28.7%; line-gap-override: 0%; }
+  @font-face { font-family: "Geist Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 98.2%; ascent-override: 102.8%; descent-override: 30.5%; line-gap-override: 0%; }
+  @font-face { font-family: "TikTok Sans Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 105.6%; ascent-override: 94.7%; descent-override: 28.4%; line-gap-override: 0%; }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; background: var(--color-1); }
+  body { margin: 0; background: var(--color-1); color: var(--color-3); -webkit-font-smoothing: antialiased; }
+  h1, h2, h3, p, figure, blockquote, ul, ol, dl, dd { margin: 0; }
+  ul, ol { padding: 0; list-style: none; }
+  img { display: block; max-width: 100%; }
+  a { color: inherit; }
+  button, input, textarea, select { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+  main > section, footer { overflow-x: clip; }
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+}
+</style>
+<style data-8b-part="8b-style">
+@property --i { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --n { syntax: '<number>'; inherits: true; initial-value: 0; }
+@layer base { [data-8b-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
+</style>
+<style data-8b-part="system">
+@layer atoms {
+/*! @atom {"selector":".m-text","use":"Use: body copy of the page and of longer notes inside sections. Tags: body, p, li, dd. Surfaces: page ground, light cards and light bands; on dark sections it inherits the light text colour of the surface. Limits: paragraphs of up to about seventy words; split longer text. Frequency: the default text of every section. Pairing: under section headings and next to small notes."} */
+.m-text { font-family: var(--font-1); font-size: 16px; font-weight: 400; line-height: 1.55; letter-spacing: 0; text-transform: none; font-style: normal; }
+
+/*! @atom {"selector":".m-text-2","use":"Use: small secondary notes, captions, meta lines and attributions on light grounds. Tags: p, span, figcaption, small. Rank: quieter than .m-text. Surfaces: page ground, light cards and light bands only; on dark grounds use .m-text-7. Limits: one to three short lines. Frequency: one note per block. Avoid: main body copy or anything a reader must study."} */
+.m-text-2 { font-family: var(--font-1); font-size: 14px; font-weight: 400; line-height: 1.5; letter-spacing: 0; text-transform: none; font-style: normal; color: var(--color-4); }
+
+/*! @atom {"selector":".m-text-3","use":"Use: section headings and the first-screen title, set large with tight spacing. Tags: h1, h2, h3. Rank: above .m-text-4 in importance, below the wordmark in scale. Surfaces: any ground; colour comes from the surface. Limits: up to about eight words, two or three lines. Frequency: one per section. Pairing: a two-tone second line may use the quiet display colour."} */
+.m-text-3 { font-family: var(--font-1); font-size: clamp(36px, 4.4vw, 62px); font-weight: 500; line-height: 1; letter-spacing: -0.04em; text-transform: none; font-style: normal; }
+
+/*! @atom {"selector":".m-text-4","use":"Use: a large statement or quote sentence read as display text, often two-tone and with inline picture pills. Tags: h2, p, blockquote. Rank: below .m-text-3, above body copy. Surfaces: page ground and light bands. Contains: .m-pill inline. Limits: one sentence of up to about thirty words. Frequency: once or twice per page. Avoid: lists or small print."} */
+.m-text-4 { font-family: var(--font-1); font-size: clamp(28px, 3.7vw, 52px); font-weight: 500; line-height: 1.12; letter-spacing: -0.035em; text-transform: none; font-style: normal; }
+
+/*! @atom {"selector":".m-text-5","use":"Use: titles of cards, steps, people and plans; short names that head a small block. Tags: h3, p, span. Rank: below .m-text-4, above body copy. Surfaces: any card or ground; colour comes from the surface. Limits: up to about seven words, at most two lines. Frequency: one per card or item."} */
+.m-text-5 { font-family: var(--font-1); font-size: 21px; font-weight: 500; line-height: 1.2; letter-spacing: -0.015em; text-transform: none; font-style: normal; }
+
+/*! @atom {"selector":".m-text-6","use":"Use: the wide light display voice for the wordmark and case titles, sized by its section, with a width that motion may stretch. Tags: span, h3, p. Rank: the largest type on the page. Surfaces: hero panel, page ground, dark footer. Limits: one or two words on one line. Frequency: the wordmark and one list of titles. Avoid: sentences or body text."} */
+.m-text-6 { font-family: var(--font-2); font-size: 1em; font-weight: 300; line-height: .82; letter-spacing: -0.03em; text-transform: none; font-style: normal; font-variation-settings: "wdth" var(--wdth, 100); }
+
+/*! @atom {"selector":".m-text-7","use":"Use: small secondary notes on dark cards, dark sections and photo cards. Tags: p, span, figcaption. Rank: quieter than the surface's main text. Surfaces: dark surfaces and photo cards with their shade only; on light grounds use .m-text-2. Limits: one to three short lines. Frequency: one note per block."} */
+.m-text-7 { font-family: var(--font-1); font-size: 14px; font-weight: 400; line-height: 1.5; letter-spacing: 0; text-transform: none; font-style: normal; color: var(--color-8); }
+
+/*! @atom {"selector":".m-btn","use":"Use: the primary action of a block, a white pill that carries a small light-streak picture. Tags: a with href, or button with type. Surfaces: hero panel, page ground and light bands. Contains: the streak picture first, then a label. Limits: up to three short words. Frequency: one per action group. Pairing: next to an .m-link for a secondary route.","markup":"<a class=\"m-btn\" href=\"{{href}}\"><span class=\"m-btn__streak\"><img src=\"{{src}}\" alt=\"\" width=\"{{width}}\" height=\"{{height}}\"></span><span class=\"m-btn__label\">{{label}}</span></a>"} */
+.m-btn { display: inline-flex; align-items: center; gap: 14px; padding: 6px 24px 6px 6px; border: 0; border-radius: var(--radius-2); background: var(--color-6); color: var(--color-3); font-family: var(--font-1); font-size: 15px; font-weight: 500; line-height: 1; letter-spacing: -0.01em; text-decoration: none; cursor: pointer; }
+.m-btn__streak { display: block; width: 56px; height: 36px; border-radius: var(--radius-2); overflow: hidden; transform-origin: 0 50%; transition: transform .5s cubic-bezier(.2,.9,.1,1); }
+.m-btn__streak img { width: 100%; height: 100%; object-fit: cover; }
+.m-btn__label { display: block; transition: transform .5s cubic-bezier(.2,.9,.1,1); }
+@media (hover: hover) {
+  .m-btn:hover .m-btn__streak { transform: scaleX(1.3); }
+  .m-btn:hover .m-btn__label { transform: translateX(14px); animation: m-btn-brake .55s cubic-bezier(.2,.9,.1,1); }
+}
+@keyframes m-btn-brake { 0% { transform: translateX(0) skewX(0); } 35% { transform: translateX(20px) skewX(-14deg); } 100% { transform: translateX(14px) skewX(0); } }
+
+/*! @atom {"selector":".m-btn-2","use":"Use: a secondary or navigation action, an outlined pill with an orange dot that streaks on hover. Tags: a with href, or button with type. Rank: below .m-btn. Surfaces: hero panel, page ground, light bands. Contains: the dot first, then a label. Limits: up to three short words. Frequency: one per group, the header's contact action.","markup":"<a class=\"m-btn-2\" href=\"{{href}}\"><span class=\"m-btn-2__streak\"></span><span class=\"m-btn-2__label\">{{label}}</span></a>"} */
+.m-btn-2 { display: inline-flex; align-items: center; gap: 12px; padding: 13px 22px 13px 18px; border: 1px solid var(--color-3); border-radius: var(--radius-2); background: transparent; color: var(--color-3); font-family: var(--font-1); font-size: 14px; font-weight: 500; line-height: 1; letter-spacing: -0.01em; text-decoration: none; cursor: pointer; }
+.m-btn-2__streak { display: block; width: 8px; height: 8px; border-radius: var(--radius-2); background: var(--color-5); transform-origin: 0 50%; transition: transform .5s cubic-bezier(.2,.9,.1,1); }
+.m-btn-2__label { display: block; transition: transform .5s cubic-bezier(.2,.9,.1,1); }
+@media (hover: hover) {
+  .m-btn-2:hover .m-btn-2__streak { transform: scaleX(3); }
+  .m-btn-2:hover .m-btn-2__label { transform: translateX(14px); animation: m-btn-brake .55s cubic-bezier(.2,.9,.1,1); }
+}
+
+/*! @atom {"selector":".m-link","use":"Use: a text link to another part of the page, an address or a secondary route. Tags: a with href. Rank: below the button profiles. Surfaces: any ground; colour comes from the surface. Limits: a few words or one address. Frequency: as needed, next to buttons and in lists. Avoid: primary actions."} */
+.m-link { color: inherit; text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1px no-repeat; padding-bottom: 3px; }
+@media (hover: hover) {
+  .m-link:hover { background-image: linear-gradient(90deg, var(--color-5), var(--color-5)); background-size: 100% 2px; animation: m-link-run .5s cubic-bezier(.2,.9,.1,1); }
+}
+@keyframes m-link-run { from { background-size: 0% 2px; } }
+
+/*! @atom {"selector":".m-badge","use":"Use: a small outlined tag naming the kind of a card or the stage of a step. Tags: span, p. Surfaces: any card or ground; the outline and text take the surface colour. Limits: one or two words. Frequency: one per card. Avoid: links or actions."} */
+.m-badge { display: inline-flex; align-items: center; padding: 6px 12px; border: 1px solid currentColor; border-radius: var(--radius-2); font-family: var(--font-1); font-size: 12px; font-weight: 400; line-height: 1; letter-spacing: 0; text-transform: none; font-style: normal; }
+
+/*! @atom {"selector":".m-badge-2","use":"Use: the tag of a photo card, a solid dark pill that stays readable over any picture. Tags: span, p. Rank: the same role as .m-badge. Surfaces: .m-surface-3 and other photo grounds only; on plain grounds use .m-badge. Limits: one or two words. Frequency: one per photo card."} */
+.m-badge-2 { display: inline-flex; align-items: center; padding: 6px 12px; border: 1px solid color-mix(in srgb, var(--color-6) 35%, transparent); border-radius: var(--radius-2); background: var(--color-3); color: var(--color-6); font-family: var(--font-1); font-size: 12px; font-weight: 400; line-height: 1; letter-spacing: 0; text-transform: none; font-style: normal; }
+
+/*! @atom {"selector":".m-pill","use":"Use: a small picture pill set inside a line of display text, as if a light streak ran through the sentence. Tags: span holding an img with empty alt. Surfaces: inside .m-text-4 or .m-text-3. Limits: at most two per sentence, between words. Frequency: statements and quotes only.","markup":"<span class=\"m-pill\"><img src=\"{{src}}\" alt=\"\" width=\"{{width}}\" height=\"{{height}}\"></span>"} */
+.m-pill { display: inline-block; width: 2.3em; height: .8em; border-radius: var(--radius-2); overflow: hidden; vertical-align: -0.04em; }
+.m-pill img { width: 100%; height: 100%; object-fit: cover; }
+
+/*! @atom {"selector":".m-dot","use":"Use: an orange dot that marks the start of a card title, a plan or a heading, like a point of light. Tags: span, empty and aria-hidden. Surfaces: any. Limits: one per block. Frequency: cards, plans, contact heading."} */
+.m-dot { display: inline-block; width: 10px; height: 10px; border-radius: var(--radius-2); background: var(--color-5); }
+
+/*! @atom {"selector":".m-surface","use":"Use: a dark card for a discipline, a quote or a plan that should weigh the most in its group. Tags: article, li, div. Surfaces: on the page ground and light bands. Contains: .m-badge, .m-dot, text profiles with light text and .m-text-7 notes. Frequency: one or two per group, never every card."} */
+.m-surface { background: var(--color-3); color: var(--color-6); border-radius: var(--radius-3); }
+
+/*! @atom {"selector":".m-surface-2","use":"Use: a light grey card or band for quieter items. Tags: article, li, div. Surfaces: on the page ground. Contains: .m-badge, .m-dot, text profiles with dark text and .m-text-2 notes. Frequency: as needed."} */
+.m-surface-2 { background: var(--color-2); color: var(--color-3); border-radius: var(--radius-3); }
+
+/*! @atom {"selector":".m-surface-3","use":"Use: a photo card: its picture fills the upper part and fades into the dark card, where the light text sits. Tags: article, li, a. Contains: one img with the class .m-surface-3__img first, then .m-badge-2, .m-dot, light text profiles and .m-text-7 notes. Limits: a tag over the picture at the top, the text below the picture at the bottom. Frequency: one or two per group.","markup":"<article class=\"m-surface-3\"><img class=\"m-surface-3__img\" src=\"{{src}}\" alt=\"{{alt}}\" width=\"{{width}}\" height=\"{{height}}\"><div class=\"m-surface-3__body\">{{content}}</div></article>"} */
+.m-surface-3 { position: relative; overflow: hidden; isolation: isolate; background: var(--color-3); color: var(--color-6); border-radius: var(--radius-3); }
+.m-surface-3__img { position: absolute; inset: 0 0 auto 0; width: 100%; height: 60%; object-fit: cover; z-index: -2; mask-image: linear-gradient(180deg, var(--color-3) 62%, transparent); }
+.m-surface-3::after { content: ""; position: absolute; inset: 0 0 auto 0; height: 30%; z-index: -1; background: linear-gradient(180deg, color-mix(in srgb, var(--color-3) 30%, transparent), transparent); }
+.m-surface-3__body { position: relative; height: 100%; }
+
+/*! @atom {"selector":".m-field","use":"Use: one labelled form field with an underline, for contact details and a message. Tags: label wrapping a span label and an input, or a textarea for a longer message (the second markup). Surfaces: page ground and light bands. Contains: .m-field__label then .m-field__input. Limits: a short label of up to four words. Frequency: one per field.","markup":["<label class=\"m-field\"><span class=\"m-field__label\">{{label}}</span><input class=\"m-field__input\" name=\"{{name}}\" type=\"{{type}}\"></label>","<label class=\"m-field\"><span class=\"m-field__label\">{{label}}</span><textarea class=\"m-field__input\" name=\"{{name}}\" rows=\"3\"></textarea></label>"]} */
+.m-field { display: grid; gap: 6px; }
+.m-field__label { font-family: var(--font-1); font-size: 13px; font-weight: 400; line-height: 1.3; letter-spacing: 0; color: var(--color-4); }
+.m-field__input { width: 100%; padding: 10px 0 12px; border: 0; border-bottom: 1px solid var(--color-3); border-radius: 0; background: transparent; font-family: var(--font-1); font-size: 19px; font-weight: 400; line-height: 1.35; letter-spacing: -0.01em; resize: vertical; }
+.m-field__input:focus-visible { outline: 2px solid var(--color-3); outline-offset: 4px; }
+}
+</style>
+<style data-8b-part="layout">
+@layer layout {
+  .wrap { width: min(100%, 1400px); margin-inline: auto; }
+}
+</style>
+<style data-8b-part="section:site-nav">
+@layer sections {
+  #site-nav { position: fixed; inset: 0 0 auto; z-index: 50; transition: transform .45s cubic-bezier(.2,.8,.2,1), background-color .3s; }
+  :root #site-nav:where(#site-nav[data-8b-hidden]) { transform: translateY(-110%); }
+  :root #site-nav:where(#site-nav:has(> .site-nav-mark-1):has(> .site-nav-mark-1.is-in)) { background: color-mix(in srgb, var(--color-1) 90%, transparent); }
+  #site-nav .nav__bar { display: flex; align-items: center; gap: 24px; padding: 18px calc(var(--space-1) + 6px); }
+  #site-nav .nav__logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font-family: var(--font-1); font-weight: 500; font-size: 17px; letter-spacing: -0.02em; }
+  #site-nav .nav__logo svg { width: 28px; height: 28px; }
+  #site-nav .nav__links { display: flex; gap: clamp(18px, 2.4vw, 40px); margin-inline: auto; font-size: 15px; }
+  #site-nav .nav__links .m-link { background-size: 0 1px; }
+  @media (hover: hover) {
+    #site-nav .nav__links .m-link:hover { background-size: 100% 2px; }
+  }
+  #site-nav .nav__menu { display: none; }
+  #site-nav .nav__overlay { position: fixed; inset: 0; z-index: 60; background: var(--color-3); color: var(--color-6); padding: 22px var(--space-1) 40px; display: flex; flex-direction: column; overflow-y: auto; }
+  #site-nav .nav__overlay[hidden] { display: none; }
+  #site-nav .nav__overlay nav { margin-top: auto; display: grid; gap: 6px; }
+  #site-nav .nav__overlay nav a { font-family: var(--font-1); font-size: clamp(40px, 12vw, 64px); font-weight: 500; letter-spacing: -0.04em; line-height: 1.08; text-decoration: none; }
+  #site-nav .nav__close { align-self: flex-end; border-color: var(--color-6); color: var(--color-6); }
+  @media (max-width: 860px) {
+    #site-nav .nav__links, #site-nav .nav__cta { display: none; }
+    #site-nav .nav__menu { display: inline-flex; margin-left: auto; padding-block: 11px; }
+  }
+}
+@layer sections {
+#site-nav #menu[popover]:not(:popover-open) { display: none; }
+}
+@layer base { #site-nav :where(#menu[popover]) { position: static; inset: auto; margin: 0; border: 0; padding: 0; width: auto; height: auto; max-width: none; max-height: none; overflow: visible; color: inherit; background-color: transparent; } }
+</style>
+<style data-8b-part="section:opening">
+@layer sections {
+  #opening { position: relative; }
+  #opening .op-hero { height: 100svh; min-height: 620px; padding: 0 clamp(8px, 1vw, 14px); }
+  #opening .op-panel { position: relative; height: 100%; overflow: hidden; isolation: isolate; border-radius: 0 0 var(--radius-1) var(--radius-1); background: radial-gradient(110% 80% at 50% 0%, color-mix(in srgb, var(--color-6) 45%, var(--color-2)) 0%, var(--color-2) 70%); }
+  #opening .op-figure { position: absolute; left: 30%; width: 44%; top: 10%; bottom: 0; z-index: 1; mix-blend-mode: multiply; mask-image: linear-gradient(90deg, transparent, var(--color-3) 20%, var(--color-3) 80%, transparent); }
+  #opening .op-photo { position: absolute; inset: 0; filter: brightness(1.12) contrast(1.12); mask-image: linear-gradient(180deg, transparent, var(--color-3) 16%); }
+  #opening .op-photo__img, #opening .op-slice__img { width: 100%; height: 100%; object-fit: cover; object-position: 22% 18%; }
+  #opening .op-slice { position: absolute; inset: 0; }
+  #opening .op-streak-wrap { position: absolute; left: 24%; width: 52%; top: 47%; height: 84px; z-index: 2; pointer-events: none; }
+  #opening .op-streak { position: absolute; inset: 0; }
+  #opening .op-streak::before, #opening .op-streak::after { content: ""; position: absolute; left: 0; right: 0; border-radius: var(--radius-2); }
+  #opening .op-streak::before { top: 18%; height: 46%; filter: blur(10px); background: linear-gradient(90deg, transparent 0%, color-mix(in srgb, var(--color-5) 55%, transparent) 16%, var(--color-5) 46%, color-mix(in srgb, var(--color-6) 70%, var(--color-5)) 60%, var(--color-5) 72%, transparent 100%); }
+  #opening .op-streak::after { top: 70%; height: 12%; left: 12%; right: 20%; filter: blur(4px); background: linear-gradient(90deg, transparent, var(--color-5) 30%, color-mix(in srgb, var(--color-6) 60%, var(--color-5)) 55%, transparent); }
+  #opening .op-copy { position: absolute; z-index: 3; left: clamp(20px, 3.4vw, 48px); top: clamp(104px, 15vh, 136px); width: min(32vw, 430px); }
+  #opening .op-title { font-size: clamp(40px, 4.2vw, 60px); }
+  #opening .op-line { display: block; }
+  #opening .op-line--quiet { color: var(--color-7); }
+  #opening .op-lead { margin-top: 18px; max-width: 34ch; }
+  #opening .op-actions { margin-top: 28px; display: flex; align-items: center; gap: 22px; flex-wrap: wrap; font-size: 15px; }
+  #opening .op-pile { position: absolute; z-index: 3; right: clamp(20px, 3.4vw, 48px); top: clamp(104px, 15vh, 136px); width: clamp(230px, 21vw, 300px); aspect-ratio: 1.5; }
+  #opening .op-card { position: absolute; inset: 0; display: block; border: 4px solid var(--color-6); text-decoration: none; }
+  #opening .op-card--back { inset: 18% 7% -18% 7%; height: auto; z-index: -1; border-radius: var(--radius-3); }
+  #opening .op-card .m-surface-3__body { display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; padding: 12px 14px 14px; }
+  #opening .op-card__title { font-size: 19px; }
+  #opening .op-card .m-surface-3__img { inset: 0 -10% auto; width: 120%; height: 56%; }
+  #opening .op-word { position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; display: flex; justify-content: center; pointer-events: none; }
+  #opening .op-word__text { display: block; color: var(--color-6); white-space: nowrap; font-kerning: none; font-size: min(52vh, calc((100vw - 2 * clamp(8px, 1vw, 14px) - 24px) / (var(--len) * .39))); translate: 0 9%; }
+  #opening .op-about { min-height: 100svh; display: grid; align-items: center; padding: var(--space-2) var(--space-1); }
+  #opening .op-about__inner { position: relative; width: min(100%, 1240px); margin-inline: auto; display: grid; grid-template-columns: repeat(12, 1fr); column-gap: 20px; }
+  #opening .op-statement { grid-column: 5 / 13; grid-row: 1; text-indent: 3em; }
+  #opening .op-quiet { color: var(--color-7); }
+  #opening .op-statement .m-pill, #opening .op-statement .op-w { text-indent: 0; }
+  #opening .op-star { position: absolute; width: clamp(26px, 2.6vw, 38px); height: auto; color: var(--color-5); left: 0; top: .2em; }
+  #opening .op-star-cell { grid-column: 5 / 13; grid-row: 1; position: relative; pointer-events: none; }
+  #opening .op-note { grid-column: 7 / 12; grid-row: 2; margin-top: 36px; max-width: 46ch; }
+  @keyframes op-rise { from { transform: translateY(26px); } }
+  @keyframes op-settle { from { transform: scale(1.06); } }
+  @keyframes op-lift { from { transform: translateY(26%); } }
+  @keyframes op-sweep { 0% { transform: translateX(-14%) scaleX(.78); } 100% { transform: translateX(12%) scaleX(1.18); } }
+  @keyframes op-pan { 0% { transform: translateX(-6%); } 100% { transform: translateX(6%); } }
+  @media (max-width: 1024px) {
+    #opening .op-copy { width: min(46vw, 430px); }
+    #opening .op-figure { left: 26%; width: 56%; }
+  }
+  @media (max-width: 767.98px) {
+    #opening .op-hero { min-height: 640px; padding: 0 6px; }
+    #opening .op-copy { left: 18px; right: 18px; top: 92px; width: auto; }
+    #opening .op-title { font-size: clamp(38px, 11vw, 46px); }
+    #opening .op-lead { max-width: 32ch; }
+    #opening .op-actions { margin-top: 22px; }
+    #opening .op-figure { left: 2%; width: 96%; top: 46%; }
+    #opening .op-photo__img, #opening .op-slice__img { object-position: 18% 15%; }
+    #opening .op-streak-wrap { left: 4%; width: 92%; top: 62%; height: 64px; }
+    #opening .op-pile { top: auto; bottom: calc(26vw + 36px); right: 16px; width: 46vw; }
+    #opening .op-card__title { font-size: 15px; }
+    #opening .op-card .m-text-7 { display: none; }
+    #opening .op-card .m-surface-3__img { height: 44%; }
+    #opening .op-about__inner { display: block; }
+    #opening .op-statement { text-indent: 1.7em; }
+    #opening .op-star { top: .25em; width: 24px; }
+    #opening .op-star-cell { position: absolute; inset: 0; }
+    #opening .op-note { margin-top: 28px; }
+  }
+  #opening .op-statement, #opening .op-star-cell { grid-column: 2 / 12; }
+  #opening .op-note { grid-column: 5 / 10; }
+  #opening .op-actions { grid-column: 5 / 10; grid-row: 3; }
+}
+</style>
+<style data-8b-part="section:practice">
+@layer sections {
+  #practice { padding: clamp(8px, 2vw, 24px) var(--space-1) var(--space-2); }
+  #practice .pr-row { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(12px, 2vw, 28px); align-items: start; }
+  #practice .pr-card { position: relative; aspect-ratio: 254 / 448; display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; padding: clamp(16px, 1.6vw, 22px); }
+  #practice .pr-card:nth-child(even) { aspect-ratio: 254 / 395; margin-top: clamp(56px, 8.4vw, 118px); }
+  #practice .m-surface-3__body { display: flex; flex-direction: column; justify-content: space-between; align-items: flex-start; }
+  #practice .pr-foot { display: grid; gap: 10px; }
+  #practice .m-surface-3 .pr-foot { background: var(--color-3); }
+  #practice .pr-foot .m-text-5 { max-width: 15ch; }
+  #practice .pr-foot p:last-child { max-width: 30ch; }
+  @media (max-width: 1024px) {
+    #practice .pr-row { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 600px) {
+    #practice .pr-row { grid-template-columns: 1fr; gap: 14px; }
+    #practice .pr-card, #practice .pr-card:nth-child(even) { aspect-ratio: 1 / 1.08; margin-top: 0; }
+    #practice .m-surface-3__img { height: 46%; }
+  }
+}
+</style>
+<style data-8b-part="section:work">
+@layer sections {
+  #work { padding: var(--space-2) var(--space-1); }
+  #work .wk-head { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: end; margin-bottom: clamp(36px, 5vw, 72px); }
+  #work .wk-head .m-text { max-width: 40ch; justify-self: end; }
+  #work .wk-list { border-top: 1px solid var(--color-3); }
+  #work .wk-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 32vw); grid-template-areas: "title shot" "meta shot"; align-items: center; column-gap: clamp(20px, 3vw, 48px); row-gap: 14px; padding: clamp(18px, 2.2vw, 30px) 0; border-bottom: 1px solid color-mix(in srgb, var(--color-3) 22%, transparent); }
+  #work .wk-title { grid-area: title; align-self: end; font-size: clamp(64px, 10vw, 156px); white-space: nowrap; }
+  #work .wk-meta { grid-area: meta; align-self: start; display: flex; flex-wrap: wrap; gap: 6px 22px; }
+  #work .wk-meta span:first-child { color: var(--color-3); }
+  #work .wk-shot { grid-area: shot; aspect-ratio: 16 / 10; overflow: hidden; clip-path: inset(0% 0% 0% 0% round 18px); background: var(--color-2); }
+  #work .wk-shot img { width: 100%; height: 100%; object-fit: cover; }
+  #work .wk-shot img.wk-shot__img--high { object-position: 50% 30%; }
+  @media (max-width: 767.98px) {
+    #work .wk-head { grid-template-columns: 1fr; }
+    #work .wk-head .m-text { justify-self: start; }
+    #work .wk-row { grid-template-columns: 1fr; grid-template-areas: "title" "meta" "shot"; }
+    #work .wk-title { font-size: clamp(56px, 17vw, 84px); }
+  }
+}
+</style>
+<style data-8b-part="section:tempo">
+@layer sections {
+  #tempo { padding: var(--space-2) var(--space-1); background: var(--color-3); color: var(--color-6); }
+  #tempo .tp-head { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: end; margin-bottom: clamp(40px, 6vw, 88px); }
+  #tempo .tp-head .m-text-7 { max-width: 44ch; justify-self: end; font-size: 16px; }
+  #tempo .tp-lane { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 2fr); gap: 32px; align-items: center; padding: clamp(22px, 3vw, 40px) 0; border-top: 1px solid color-mix(in srgb, var(--color-6) 22%, transparent); }
+  #tempo .tp-lane:last-child { border-bottom: 1px solid color-mix(in srgb, var(--color-6) 22%, transparent); }
+  #tempo .tp-label { display: grid; gap: 8px; }
+  #tempo .tp-label .m-text-5 { font-size: clamp(24px, 2.4vw, 34px); }
+  #tempo .tp-track { position: relative; height: 44px; }
+  #tempo .tp-track::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: color-mix(in srgb, var(--color-6) 28%, transparent); }
+  #tempo .tp-run { position: absolute; left: 0; top: 0; bottom: 0; width: calc(100% - 96px); }
+  #tempo .tp-runner { position: absolute; left: 0; top: 50%; width: 96px; height: 26px; margin-top: -13px; border-radius: var(--radius-2); background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--color-5) 60%, transparent) 30%, var(--color-5) 70%, color-mix(in srgb, var(--color-6) 75%, var(--color-5))); transform-origin: 100% 50%; }
+  @keyframes tp-go { from { transform: translateX(0); } to { transform: translateX(100%); } }
+  @keyframes tp-smear { 0%, 100% { transform: scaleX(1); } 30% { transform: scaleX(1.9); } }
+  @keyframes tp-beat { from { transform: scale(1); } to { transform: scale(1.25, .8); } }
+  @media (max-width: 767.98px) {
+    #tempo .tp-head { grid-template-columns: 1fr; }
+    #tempo .tp-head .m-text-7 { justify-self: start; }
+    #tempo .tp-lane { grid-template-columns: 1fr; gap: 18px; }
+    #tempo .tp-run { width: calc(100% - 72px); }
+    #tempo .tp-runner { width: 72px; }
+  }
+}
+</style>
+<style data-8b-part="section:method">
+@layer sections {
+  #method { --mt-w: min(40vw, 540px); position: relative; padding: var(--space-2) 0; }
+  #method .mt-head { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: end; padding: 0 var(--space-1); margin-bottom: clamp(36px, 5vw, 64px); }
+  #method .mt-head .m-text { max-width: 40ch; justify-self: end; }
+  #method .mt-rail { position: relative; }
+  #method .mt-playhead { display: none; }
+  #method .mt-track { display: grid; grid-template-columns: repeat(2, 1fr); gap: 48px 28px; padding: 0 var(--space-1); }
+  #method .mt-step { display: grid; align-content: start; gap: 18px; }
+  #method .mt-shot { aspect-ratio: 16 / 10; border-radius: var(--radius-3); overflow: hidden; background: var(--color-2); }
+  #method .mt-shot img { width: 100%; height: 100%; object-fit: cover; }
+  #method .mt-text { display: grid; grid-template-columns: auto 1fr; gap: 6px 18px; align-items: baseline; }
+  #method .mt-num { grid-row: span 2; }
+  #method .mt-text .m-text-2 { max-width: 44ch; }
+  @media (max-width: 767.98px) {
+    #method { --mt-w: 80vw; }
+    #method .mt-head { grid-template-columns: 1fr; }
+    #method .mt-head .m-text { justify-self: start; }
+    #method .mt-track { grid-template-columns: 1fr; }
+  }
+}
+</style>
+<style data-8b-part="section:voices">
+@layer sections {
+  #voices { padding: var(--space-2) var(--space-1); }
+  #voices .vo-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 96px); align-items: end; }
+  #voices .vo-main { display: grid; gap: 28px; }
+  #voices .vo-quote p { text-indent: 2.4em; }
+  #voices .vo-quiet { color: var(--color-7); }
+  #voices .vo-more { display: grid; gap: 22px; }
+  #voices .vo-small { padding: 24px; display: grid; gap: 16px; }
+  #voices .vo-small blockquote p { font-size: 18px; line-height: 1.4; letter-spacing: -0.01em; }
+  #voices .vo-face { width: 64px; height: 64px; border-radius: var(--radius-2); overflow: hidden; }
+  #voices .vo-face img { width: 124%; max-width: none; height: 100%; margin-left: -12%; object-fit: cover; }
+  #voices .vo-by { display: flex; align-items: center; gap: 14px; }
+  @media (max-width: 860px) {
+    #voices .vo-grid { grid-template-columns: 1fr; }
+  }
+}
+</style>
+<style data-8b-part="section:studio">
+@layer sections {
+  #studio { padding: var(--space-2) var(--space-1); }
+  #studio .st-head { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: end; margin-bottom: clamp(32px, 4vw, 56px); }
+  #studio .st-head .m-text { max-width: 44ch; justify-self: end; }
+  #studio .st-room { position: relative; aspect-ratio: 21 / 9; border-radius: var(--radius-1); overflow: hidden; background: var(--color-2); }
+  #studio .st-room__img, #studio .st-col__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+  #studio .st-col, #studio .st-ground { position: absolute; inset: 0; }
+  #studio .st-ground { background: var(--color-1); }
+  #studio .st-col, #studio .st-ground { display: none; }
+  #studio .st-team { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(12px, 2vw, 28px); margin-top: clamp(20px, 2.4vw, 32px); }
+  #studio .st-person { display: grid; gap: 4px; }
+  #studio .st-face { aspect-ratio: 4 / 5; border-radius: var(--radius-3); overflow: hidden; margin-bottom: 12px; background: var(--color-2); }
+  #studio .st-face img { width: 100%; height: 100%; object-fit: cover; filter: grayscale(1); }
+  @media (max-width: 767.98px) {
+    #studio .st-head { grid-template-columns: 1fr; }
+    #studio .st-head .m-text { justify-self: start; }
+    #studio .st-room { aspect-ratio: 4 / 3; }
+    #studio .st-team { grid-template-columns: repeat(2, 1fr); row-gap: 28px; }
+    #studio .st-person .m-text-5 { font-size: 18px; }
+  }
+}
+</style>
+<style data-8b-part="section:lab">
+@layer sections {
+  #lab { padding: var(--space-2) var(--space-1); background: var(--color-3); color: var(--color-6); }
+  #lab .lb-head { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: end; margin-bottom: clamp(36px, 5vw, 72px); }
+  #lab .lb-head .m-text-7 { max-width: 44ch; justify-self: end; font-size: 16px; }
+  #lab .lb-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(28px, 3vw, 44px) clamp(14px, 2vw, 28px); }
+  #lab .lb-tile { display: grid; gap: 8px; }
+  #lab .lb-tile:nth-child(3n + 2) { transform: translateY(clamp(24px, 4vw, 64px)); }
+  #lab .lb-shot { aspect-ratio: 4 / 5; border-radius: var(--radius-3); overflow: hidden; margin-bottom: 10px; background: var(--color-3); }
+  #lab .lb-shot img { width: 116%; max-width: none; height: 100%; margin-left: -8%; object-fit: cover; }
+  #lab .lb-tile:nth-child(3n + 1) .lb-shot { aspect-ratio: 4 / 4.4; }
+  @media (max-width: 860px) {
+    #lab .lb-head { grid-template-columns: 1fr; }
+    #lab .lb-head .m-text-7 { justify-self: start; }
+    #lab .lb-grid { grid-template-columns: repeat(2, 1fr); }
+    #lab .lb-tile:nth-child(3n + 2) { transform: none; }
+    #lab .lb-tile:nth-child(even) { transform: translateY(40px); }
+    #lab .lb-tile .m-text-5 { font-size: 18px; }
+  }
+}
+</style>
+<style data-8b-part="section:engage">
+@layer sections {
+  #engage { padding: var(--space-2) var(--space-1); }
+  #engage .en-head { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: end; margin-bottom: clamp(36px, 5vw, 72px); }
+  #engage .en-head .m-text { max-width: 42ch; justify-self: end; }
+  #engage .en-plan { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.4fr) minmax(0, .8fr); grid-template-areas: "name what price" "line line line"; gap: 18px clamp(20px, 3vw, 48px); align-items: start; padding: clamp(24px, 3vw, 40px) 0; border-top: 1px solid var(--color-3); }
+  #engage .en-plan:last-child { border-bottom: 1px solid var(--color-3); }
+  #engage .en-name { grid-area: name; display: grid; gap: 10px; }
+  #engage .en-name .m-text-3 { font-size: clamp(34px, 3.6vw, 52px); }
+  #engage .en-what { grid-area: what; display: grid; gap: 10px; }
+  #engage .en-price { grid-area: price; display: grid; gap: 12px; justify-items: start; }
+  #engage .en-line { grid-area: line; position: relative; height: 18px; }
+  #engage .en-line::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: color-mix(in srgb, var(--color-3) 25%, transparent); }
+  #engage .en-runner { position: absolute; right: 0; top: 50%; width: 64px; height: 12px; margin-top: -6px; border-radius: var(--radius-2); background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--color-5) 60%, transparent) 35%, var(--color-5)); }
+  @media (max-width: 860px) {
+    #engage .en-head { grid-template-columns: 1fr; }
+    #engage .en-head .m-text { justify-self: start; }
+    #engage .en-plan { grid-template-columns: 1fr; grid-template-areas: "name" "what" "price" "line"; }
+  }
+}
+</style>
+<style data-8b-part="section:faq">
+@layer sections {
+  #faq { padding: var(--space-2) var(--space-1); }
+  #faq .fq-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
+  #faq .fq-head { display: grid; gap: 20px; }
+  #faq .fq-head .m-text-2 { max-width: 36ch; }
+  #faq .fq-item { border-top: 1px solid var(--color-3); }
+  #faq .fq-item:last-child { border-bottom: 1px solid var(--color-3); }
+  #faq summary { display: flex; justify-content: space-between; gap: 24px; align-items: center; padding: 22px 0; cursor: pointer; list-style: none; }
+  #faq summary::-webkit-details-marker { display: none; }
+  #faq .fq-sign { position: relative; flex: none; width: 34px; height: 34px; border: 1px solid var(--color-3); border-radius: var(--radius-2); }
+  #faq .fq-sign::before, #faq .fq-sign::after { content: ""; position: absolute; left: 50%; top: 50%; width: 12px; height: 1.5px; margin: -0.75px 0 0 -6px; background: currentColor; transition: transform .4s cubic-bezier(.2,.9,.1,1); }
+  #faq .fq-sign::after { transform: rotate(90deg); }
+  #faq details[open] .fq-sign::after { transform: rotate(0deg); }
+  #faq .fq-answer { padding: 0 60px 26px 0; max-width: 62ch; }
+  @media (max-width: 860px) {
+    #faq .fq-grid { grid-template-columns: 1fr; }
+    #faq .fq-answer { padding-right: 0; }
+  }
+}
+</style>
+<style data-8b-part="section:contact">
+@layer sections {
+  #contact { position: relative; padding: var(--space-2) var(--space-1); background: var(--color-2); }
+  #contact .ct-top { position: relative; margin-bottom: clamp(40px, 6vw, 88px); }
+  #contact .ct-title { position: relative; z-index: 1; font-size: clamp(48px, 8vw, 124px); max-width: 12ch; }
+  #contact .ct-title .m-dot { width: .22em; height: .22em; vertical-align: .12em; margin-right: .18em; }
+  #contact .ct-band { position: relative; height: clamp(54px, 7vw, 108px); margin-top: clamp(18px, 2.4vw, 32px); border-radius: var(--radius-2); overflow: hidden; background: var(--color-3); }
+  #contact .ct-band img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 55%; }
+  #contact .ct-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: clamp(32px, 6vw, 96px); }
+  #contact .ct-info { display: grid; align-content: start; gap: 22px; }
+  #contact .ct-mail { font-family: var(--font-1); font-size: clamp(22px, 2.4vw, 34px); font-weight: 500; letter-spacing: -0.03em; justify-self: start; }
+  #contact .ct-info .m-text { color: var(--color-4); }
+  #contact .ct-form { display: grid; gap: 26px; }
+  #contact .ct-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+  #contact .ct-send { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+  #contact .ct-status[hidden] { display: none; }
+  @media (max-width: 860px) {
+    #contact .ct-grid { grid-template-columns: 1fr; }
+    #contact .ct-pair { grid-template-columns: 1fr; }
+  }
+}
+</style>
+<style data-8b-part="section:footer">
+@layer sections {
+  #footer { background: var(--color-3); color: var(--color-6); padding: clamp(56px, 7vw, 96px) var(--space-1) 0; }
+  #footer .ft-top { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 32px; }
+  #footer .ft-top .m-text-7 { max-width: 34ch; }
+  #footer .ft-list { display: grid; gap: 10px; align-content: start; }
+  #footer .ft-word { display: block; margin-top: clamp(40px, 6vw, 80px); color: var(--color-2); font-size: calc((100vw - 2 * var(--space-1)) / (var(--len) * .39)); translate: 0 12%; white-space: nowrap; font-kerning: none; }
+  #footer .ft-legal { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 18px 0 22px; border-top: 1px solid color-mix(in srgb, var(--color-6) 20%, transparent); position: relative; background: var(--color-3); }
+  @media (max-width: 760px) {
+    #footer .ft-top { grid-template-columns: 1fr 1fr; }
+    #footer .ft-top > :first-child { grid-column: 1 / -1; }
+  }
+}
+</style>
+<style data-8b-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+/*! @motion {"brake":{"use":"An element arrives stretched sideways and skewed, as if braking from speed, and settles into its place: headings, quotes and plan names."},"streak":{"use":"An orange dot or picture pill shoots in as a long streak and contracts to its own shape."},"drift":{"use":"A photo slides sideways inside its frame as the page scrolls, so the frame reads as a window onto something passing by. The photo is set wider than its frame."},"mark":{"use":"A point along the scroll inside a trigger: .is-in while its top is past its line (8b.js, toggle); the scene reads it with :has() where GSAP switched a class or an attribute."}} */
+@supports (animation-timeline: view()) and (order: sibling-index()) {
+@layer scenes {
+html { --ease-expo-out: linear(0, 0.086 1.3%, 0.1291 2%, 0.1702 2.7%, 0.2463 4.1%, 0.3201 5.6%, 0.3864 7.1%, 0.4501 8.7%, 0.5071 10.3%, 0.5612 12%, 0.6122 13.8%, 0.6574 15.6%, 0.7016 17.6%, 0.7404 19.6%, 0.776 21.7%, 0.8084 23.9%, 0.8376 26.2%, 0.8648 28.7%, 0.8861 31%, 0.9058 33.5%, 0.9231 36.1%, 0.9385 38.9%, 0.9516 41.8%, 0.9629 44.9%, 0.9723 48.2%, 0.98 51.7%, 0.9903 59%, 0.9964 68%, 0.9991 79.6%, 1); }
+[data-8b-motion~="brake"] { animation-name: motion-brake; animation-duration: 1.05s; animation-delay: 0s; animation-timing-function: var(--ease-expo-out); animation-fill-mode: both; animation-play-state: paused; transform-origin: 0% 50%; }
+[data-8b-motion~="brake"].is-in { animation-play-state: running; }
+@keyframes motion-brake { 0% { transform: translateX(24%) skewX(-16deg) scaleX(1.2); } 100% { transform: translateX(0%) skewX(0deg) scaleX(1); } }
+html { --ease-power4-out: linear(0, 0.0822 1.7%, 0.1632 3.5%, 0.2384 5.3%, 0.3118 7.2%, 0.3794 9.1%, 0.4416 11%, 0.4987 12.9%, 0.5537 14.9%, 0.6061 17%, 0.6535 19.1%, 0.6981 21.3%, 0.738 23.5%, 0.7751 25.8%, 0.8078 28.1%, 0.839 30.6%, 0.866 33.1%, 0.8884 35.5%, 0.9076 37.9%, 0.9248 40.4%, 0.9404 43.1%, 0.9537 45.9%, 0.9648 48.8%, 0.9743 51.9%, 0.9822 55.3%, 0.9921 62%, 0.9976 70.1%, 0.9997 80%, 1); }
+#voices .m-surface-2 > .vo-by > .vo-face, #voices .m-surface > .vo-by > .vo-face, #lab .lb-grid > li:nth-of-type(-n+6) > .lb-shot { view-timeline: --motion-drift block; view-timeline-inset: 0; }
+[data-8b-motion~="drift"] { animation-name: motion-drift-translate; animation-timeline: --motion-drift; animation-range: cover 0% cover 100%; animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+[data-8b-motion~="streak"] { animation-name: motion-streak-scale, motion-streak-translate; animation-duration: 0.9s; animation-delay: 0s; animation-timing-function: var(--ease-power4-out); animation-fill-mode: both; animation-play-state: paused; transform: none; transform-origin: 100% 50%; }
+[data-8b-motion~="streak"].is-in { animation-play-state: running; }
+@keyframes motion-drift-translate { 0% { translate: 5% 0px; } 100% { translate: -5% 0px; } }
+@keyframes motion-streak-scale { 0% { scale: 4.5 1; } 100% { scale: 1; } }
+@keyframes motion-streak-translate { 0% { translate: -160% 0px; } 100% { translate: 0px 0px; } }
+[data-8b-motion~="mark"] { display: block; position: absolute; inset-inline-start: 0; width: 0; height: 0; pointer-events: none; }
+}
+}
+</style>
+<style data-8b-part="scene:practice-deal" data-8b-scene-sections="practice" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+/*! @scene {"use":"The four discipline cards arrive as one pile over the first slot and are dealt out into the staggered row, each tilt settling as it lands and its orange dot streaking in after it: the four practices come out of one studio.","constraints":["Writes transform and z-index of each .pr-card and composes the streak effect on each card's .m-dot.","Wide screens: one scrubbed timeline from the pile to the row. Up to 1024 px: each card is dealt in from alternating sides as it crosses the screen; its trigger is the untransformed row, offset by the card's own position."]} */
+@supports (animation-timeline: view()) and (order: sibling-index()) {
+@layer scenes {
+@media (min-width: 1025px) {
+#practice .wrap > .pr-card { z-index: calc(4 + var(--i) * -1); }
+}
+html { --ease-power3-out: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 8.3%, 0.3555 10.4%, 0.4165 12.6%, 0.4731 14.8%, 0.5277 17.1%, 0.578 19.4%, 0.626 21.8%, 0.6699 24.2%, 0.7097 26.6%, 0.7473 29.1%, 0.7824 31.7%, 0.8137 34.3%, 0.8425 37%, 0.8669 39.6%, 0.8884 42.2%, 0.9085 45%, 0.9258 47.8%, 0.9409 50.7%, 0.9544 53.8%, 0.9658 57%, 0.9752 60.3%, 0.9883 67.1%, 0.9961 75%, 0.9994 84.3%, 1); --ease-power4-out: linear(0, 0.0822 1.7%, 0.1632 3.5%, 0.2384 5.3%, 0.3118 7.2%, 0.3794 9.1%, 0.4416 11%, 0.4987 12.9%, 0.5537 14.9%, 0.6061 17%, 0.6535 19.1%, 0.6981 21.3%, 0.738 23.5%, 0.7751 25.8%, 0.8078 28.1%, 0.839 30.6%, 0.866 33.1%, 0.8884 35.5%, 0.9076 37.9%, 0.9248 40.4%, 0.9404 43.1%, 0.9537 45.9%, 0.9648 48.8%, 0.9743 51.9%, 0.9822 55.3%, 0.9921 62%, 0.9976 70.1%, 0.9997 80%, 1); }
+#practice .wrap > .pr-card { animation-timeline: --practice-t1; animation-fill-mode: both; transform: none; }
+#practice .m-surface > .pr-foot > .m-dot, #practice .wrap > article:is(:nth-of-type(2), :nth-of-type(3)) > .m-surface-3__body > .pr-foot > .m-dot, #practice .m-surface-2 > .pr-foot > .m-dot { animation-name: practice-span-m-dot-scale, practice-span-m-dot-translate; animation-timeline: --practice-t1; animation-timing-function: var(--ease-power4-out); animation-fill-mode: both; transform: none; transform-origin: 100% 50%; }
+@keyframes practice-article-pr-card-translate-d { 0% { translate: 0px 0px; } 0.1664% { translate: 0px 0px; animation-timing-function: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 8.3%, 0.3555 10.4%, 0.4165 12.6%, 0.4731 14.8%, 0.5277 17.1%, 0.578 19.4%, 0.626 21.8%, 0.6699 24.2%, 0.7097 26.6%, 0.7473 29.1%, 0.7824 31.7%, 0.8137 34.3%, 0.8425 37%, 0.8669 39.6%, 0.8884 42.2%, 0.9085 45%, 0.9258 47.8%, 0.9409 50.7%, 0.9544 53.8%, 0.9658 57%, 0.9752 60.3%, 0.9883 67.1%, 0.9961 75%, 0.9994 84.3%, 1); } 100% { translate: 0px 0px; } }
+@keyframes practice-article-pr-card-translate-m { 0% { translate: var(--practice-article-pr-card-translate-from, -60vw) 0px; } 100% { translate: 0px 0px; } }
+@keyframes practice-article-pr-card-rotate-d { 0% { rotate: -5deg; } 0.1664% { rotate: -5deg; } 100% { rotate: 0deg; } }
+@keyframes practice-article-pr-card-rotate-m { 0% { rotate: var(--practice-article-pr-card-rotate-from, -8deg); } 100% { rotate: 0deg; } }
+@keyframes practice-article-pr-card-translate-2 { 0% { translate: calc(-100% - 1 * clamp(12px, 2vw, 28px) + 12px) calc(10px - clamp(56px, 8.4vw, 118px)); } 19.0283% { translate: calc(-100% - 1 * clamp(12px, 2vw, 28px) + 12px) calc(10px - clamp(56px, 8.4vw, 118px)); } 100% { translate: 0px 0px; } }
+@keyframes practice-article-pr-card-rotate-2 { 0% { rotate: 4deg; } 19.0283% { rotate: 4deg; } 100% { rotate: 0deg; } }
+@keyframes practice-article-pr-card-translate-3 { 0% { translate: calc(-200% - 2 * clamp(12px, 2vw, 28px) + 24px) 20px; } 31.8956% { translate: calc(-200% - 2 * clamp(12px, 2vw, 28px) + 24px) 20px; } 100% { translate: 0px 0px; } }
+@keyframes practice-article-pr-card-rotate-3 { 0% { rotate: -3deg; } 31.8956% { rotate: -3deg; } 100% { rotate: 0deg; } }
+@keyframes practice-article-pr-card-translate-4 { 0% { translate: calc(-300% - 3 * clamp(12px, 2vw, 28px) + 36px) calc(30px - clamp(56px, 8.4vw, 118px)); } 41.2341% { translate: calc(-300% - 3 * clamp(12px, 2vw, 28px) + 36px) calc(30px - clamp(56px, 8.4vw, 118px)); } 42.3115% { translate: calc(0.92866 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.92866 * (30px - clamp(56px, 8.4vw, 118px))); } 43.1048% { translate: calc(0.87862 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.87862 * (30px - clamp(56px, 8.4vw, 118px))); } 44.9559% { translate: calc(0.76973 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.76973 * (30px - clamp(56px, 8.4vw, 118px))); } 47.6004% { translate: calc(0.63214 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.63214 * (30px - clamp(56px, 8.4vw, 118px))); } 50.2449% { translate: calc(0.51387 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.51387 * (30px - clamp(56px, 8.4vw, 118px))); } 52.8893% { translate: calc(0.41302 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.41302 * (30px - clamp(56px, 8.4vw, 118px))); } 55.5338% { translate: calc(0.32781 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.32781 * (30px - clamp(56px, 8.4vw, 118px))); } 56.8168% { translate: calc(0.29158 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.29158 * (30px - clamp(56px, 8.4vw, 118px))); } 58.1783% { translate: calc(0.25651 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.25651 * (30px - clamp(56px, 8.4vw, 118px))); } 58.8737% { translate: calc(0.23987 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.23987 * (30px - clamp(56px, 8.4vw, 118px))); } 60.8227% { translate: calc(0.19753 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.19753 * (30px - clamp(56px, 8.4vw, 118px))); } 63.4672% { translate: calc(0.14936 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.14936 * (30px - clamp(56px, 8.4vw, 118px))); } 66.1117% { translate: calc(0.11059 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.11059 * (30px - clamp(56px, 8.4vw, 118px))); } 68.7561% { translate: calc(0.0799 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.0799 * (30px - clamp(56px, 8.4vw, 118px))); } 70.5289% { translate: calc(0.06325 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.06325 * (30px - clamp(56px, 8.4vw, 118px))); } 71.4006% { translate: calc(0.0561 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.0561 * (30px - clamp(56px, 8.4vw, 118px))); } 72.5857% { translate: calc(0.04736 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.04736 * (30px - clamp(56px, 8.4vw, 118px))); } 74.0451% { translate: calc(0.03805 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.03805 * (30px - clamp(56px, 8.4vw, 118px))); } 76.6895% { translate: calc(0.02476 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.02476 * (30px - clamp(56px, 8.4vw, 118px))); } 79.334% { translate: calc(0.01529 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.01529 * (30px - clamp(56px, 8.4vw, 118px))); } 81.9785% { translate: calc(0.00884 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.00884 * (30px - clamp(56px, 8.4vw, 118px))); } 84.6229% { translate: calc(0.00469 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.00469 * (30px - clamp(56px, 8.4vw, 118px))); } 87.2674% { translate: calc(0.00221 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.00221 * (30px - clamp(56px, 8.4vw, 118px))); } 89.9119% { translate: calc(0.00087 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.00087 * (30px - clamp(56px, 8.4vw, 118px))); } 95.2008% { translate: calc(0.00004 * (-300% - 3 * clamp(12px, 2vw, 28px) + 36px)) calc(0.00004 * (30px - clamp(56px, 8.4vw, 118px))); } 100% { translate: 0px 0px; } }
+@keyframes practice-article-pr-card-rotate-4 { 0% { rotate: 6deg; } 41.2341% { rotate: 6deg; } 100% { rotate: 0deg; } }
+@keyframes practice-span-m-dot-scale { 0% { scale: 4.5 1; } 100% { scale: 1; } }
+@keyframes practice-span-m-dot-translate { 0% { translate: -160% 0px; } 100% { translate: 0px 0px; } }
+@media (min-width: 1025px) {
+  #practice { view-timeline: --practice-t1 block; view-timeline-inset: 0; }
+  #practice .wrap > .pr-card { animation-range: cover 18vh cover calc(18.5494% + 4.321% * var(--i) + 10.5802vh - 1.7283vh * var(--i)); }
+  #practice .m-surface { animation-name: practice-article-pr-card-translate-d, practice-article-pr-card-rotate-d; animation-timing-function: linear, var(--ease-power3-out); }
+  #practice .wrap > article:nth-of-type(2) { animation-name: practice-article-pr-card-translate-2, practice-article-pr-card-rotate-2; animation-timing-function: var(--ease-power3-out); }
+  #practice .wrap > article:nth-of-type(3) { animation-name: practice-article-pr-card-translate-3, practice-article-pr-card-rotate-3; animation-timing-function: var(--ease-power3-out); }
+  #practice .m-surface-2 { animation-name: practice-article-pr-card-translate-4, practice-article-pr-card-rotate-4; animation-timing-function: linear, var(--ease-power3-out); }
+  #practice .m-surface > .pr-foot > .m-dot { animation-range: cover calc(9.2593% + 14.2963vh) cover calc(37.037% + 3.1852vh); }
+  #practice .wrap > article:nth-of-type(2) > .m-surface-3__body > .pr-foot > .m-dot { animation-range: cover calc(13.5802% + 12.5679vh) cover calc(41.358% + 1.4568vh); }
+  #practice .wrap > article:nth-of-type(3) > .m-surface-3__body > .pr-foot > .m-dot { animation-range: cover calc(17.9012% + 10.8395vh) cover calc(45.679% - 0.2716vh); }
+  #practice .m-surface-2 > .pr-foot > .m-dot { animation-range: cover calc(22.2222% + 9.1111vh) cover calc(50% - 2vh); }
+}
+@media (max-width: 1024px) {
+  #practice .wrap > .pr-card { animation-name: practice-article-pr-card-translate-m, practice-article-pr-card-rotate-m; animation-range: cover var(--practice-card-y, 0px) cover calc(var(--practice-card-y, 0px) + 37.037vh); animation-timing-function: var(--ease-power3-out); }
+  #practice .wrap > .pr-card .m-dot { animation-range: cover calc(var(--practice-card-y, 0px) + 16.6667vh) cover calc(var(--practice-card-y, 0px) + 50vh); }
+  #practice { view-timeline: --practice-t1 block; view-timeline-inset: 0; }
+}
+}
+}
+</style>
+<style data-8b-part="scene:work-index" data-8b-scene-sections="work" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+/*! @scene {"use":"A speed index: as each case row crosses the middle of the screen its title stretches from condensed to extended on the width axis and its photo opens from a small pill into the full frame, then both fall back as the row moves on, so the list reads like passing traffic.","constraints":["Writes --wdth of each .wk-title, the clip-path of each .wk-shot and the scale of its image; the resting clip-path in CSS is the open frame.","One scrubbed trigger per row, from the row's top at 95% to its bottom at 5%; the open state holds between 40% and 60% of that range."]} */
+@supports (animation-timeline: view()) and (order: sibling-index()) {
+@layer scenes {
+html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.0266 18.8%, 0.0456 22.5%, 0.0703 26%, 0.1006 29.3%, 0.1373 32.5%, 0.1745 35.2%, 0.216 37.8%, 0.2638 40.4%, 0.3158 42.9%, 0.3645 45%, 0.4153 47%, 0.462 48.7%, 0.5521 51.8%, 0.6132 54.1%, 0.6753 56.7%, 0.7303 59.3%, 0.7822 62.1%, 0.8285 65%, 0.8689 68%, 0.9034 71.1%, 0.9289 73.9%, 0.9507 76.9%, 0.968 80%, 0.9814 83.3%, 0.9906 86.7%, 0.9965 90.4%, 0.9993 94.5%, 1); }
+#work .wk-list > .wk-row { view-timeline-inset: 0; }
+#work .wk-list > article:nth-of-type(1) { view-timeline: --work-item block; }
+#work .wk-list > article:nth-of-type(2) { view-timeline: --work-item block, --work-t2 block; }
+#work .wk-list > article:is(:nth-of-type(3), :nth-of-type(4), :nth-of-type(5)) { view-timeline: --work-item block; }
+#work .wk-list > .wk-row > .m-text-6, #work .wk-list > .wk-row > .wk-shot, #work .wk-list > article:nth-of-type(1) > .wk-shot > img, #work .wk-shot__img--high, #work .wk-list > article:is(:nth-of-type(3), :nth-of-type(4), :nth-of-type(5)) > .wk-shot > img { animation-range: cover 5vh cover calc(100% - 5vh); animation-timing-function: var(--ease-power2-inout); animation-fill-mode: both; }
+#work .wk-list > .wk-row > .m-text-6 { animation-name: work-h3-m-text-6-stretch; animation-timeline: --work-item; animation-timing-function: linear; --wdth: 150; transform-origin: 0% 50%; }
+#work .wk-list > .wk-row > .wk-shot { animation-timeline: --work-item; }
+#work .wk-list > article:nth-of-type(1) > .wk-shot > img { animation-name: work-figure-wk-shot-img-scale; animation-timeline: --work-item; transform: none; }
+#work .wk-shot__img--high { animation-name: work-figure-wk-shot-img-scale; animation-timeline: --work-t2; transform: none; }
+#work .wk-list > article:is(:nth-of-type(3), :nth-of-type(4), :nth-of-type(5)) > .wk-shot > img { animation-name: work-figure-wk-shot-img-scale; animation-timeline: --work-item; transform: none; }
+@keyframes work-h3-m-text-6-stretch { 0% { scale: 0.5724 1; } 1.667% { scale: 0.5728 1; } 3.333% { scale: 0.574 1; } 5% { scale: 0.577 1; } 6.667% { scale: 0.583 1; } 8.333% { scale: 0.5928 1; } 10% { scale: 0.6072 1; } 11.667% { scale: 0.6271 1; } 13.333% { scale: 0.6544 1; } 15% { scale: 0.6888 1; } 16.667% { scale: 0.7325 1; } 18.333% { scale: 0.7748 1; } 20% { scale: 0.8173 1; } 21.667% { scale: 0.8594 1; } 23.333% { scale: 0.8942 1; } 25% { scale: 0.9226 1; } 26.667% { scale: 0.9455 1; } 28.333% { scale: 0.9638 1; } 30% { scale: 0.977 1; } 31.667% { scale: 0.9867 1; } 33.333% { scale: 0.9933 1; } 35% { scale: 0.997 1; } 36.667% { scale: 0.999 1; } 38.333% { scale: 0.9998 1; } 40% { scale: 1 1; } 60% { scale: 1 1; } 61.667% { scale: 0.9998 1; } 63.333% { scale: 0.999 1; } 65% { scale: 0.997 1; } 66.667% { scale: 0.9933 1; } 68.333% { scale: 0.9867 1; } 70% { scale: 0.977 1; } 71.667% { scale: 0.9638 1; } 73.333% { scale: 0.9455 1; } 75% { scale: 0.9226 1; } 76.667% { scale: 0.8942 1; } 78.333% { scale: 0.8594 1; } 80% { scale: 0.8173 1; } 81.667% { scale: 0.7748 1; } 83.333% { scale: 0.7325 1; } 85% { scale: 0.6888 1; } 86.667% { scale: 0.6544 1; } 88.333% { scale: 0.6271 1; } 90% { scale: 0.6072 1; } 91.667% { scale: 0.5928 1; } 93.333% { scale: 0.583 1; } 95% { scale: 0.577 1; } 96.667% { scale: 0.574 1; } 98.333% { scale: 0.5728 1; } 100% { scale: 0.5724 1; } }
+@keyframes work-figure-wk-shot-clippath-d { 0% { clip-path: inset(36% 33% round 999px); } 40% { clip-path: inset(0% round 18px); } 60% { clip-path: inset(0% round 18px); } 60.002% { clip-path: inset(0% 2.25% 0% 0%); } 100% { clip-path: inset(36% 33% round 999px); } }
+@keyframes work-figure-wk-shot-clippath-m { 0% { clip-path: inset(36% 33% round 999px); } 40% { clip-path: inset(0% round 18px); } 60% { clip-path: inset(0% round 18px); } 60.002% { clip-path: inset(0% 2.2168% 0% 0%); } 100% { clip-path: inset(36% 33% round 999px); } }
+@keyframes work-figure-wk-shot-img-scale { 0% { scale: 1.35; } 40% { scale: 1; } 60% { scale: 1; } 100% { scale: 1.35; } }
+@media (min-width: 768px) {
+  #work .wk-list > .wk-row > .wk-shot { animation-name: work-figure-wk-shot-clippath-d; }
+}
+@media (max-width: 767px) {
+  #work .wk-list > .wk-row > .wk-shot { animation-name: work-figure-wk-shot-clippath-m; }
+}
+}
+}
+</style>
+<style data-8b-part="scene:method-timeline" data-8b-scene-sections="method" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+/*! @scene {"use":"The method as an edit timeline: the stage holds while the four steps run left under a fixed orange playhead; the step under the head turns from grey to colour and its number lights up, so the scroll plays the project from first call to final frame.","constraints":["Sets data-timeline and --mt-run on #method (removed on revert); the paired scene-style makes the section a sticky stage of 100svh plus the measured run and lays the steps in one row.","Writes the track's x and the is-live class of the steps; --mt-run is re-measured on every refresh.","Without the scene the steps stay a readable grid."]} */
+@property --method-off { syntax: '<number>'; inherits: true; initial-value: 1; }
+@supports (animation-timeline: view()) and (order: sibling-index()) {
+@layer scenes {
+    #method { height: calc(100svh + var(--mt-run, 0px)); padding: 0; }
+    #method .mt-stage { position: sticky; top: 0; height: 100svh; display: flex; flex-direction: column; justify-content: center; overflow: hidden; }
+    #method .mt-head { margin-bottom: clamp(24px, 4vh, 48px); }
+    #method .mt-track { display: flex; width: max-content; gap: clamp(20px, 3vw, 44px); padding: 34px calc(50% - var(--mt-w) / 2) 0; background: repeating-linear-gradient(90deg, color-mix(in srgb, var(--color-3) 35%, transparent) 0 1px, transparent 1px 24px) 0 0 / 100% 12px no-repeat; }
+    #method .mt-step { width: var(--mt-w); flex: none; }
+    #method .mt-playhead { display: block; position: absolute; z-index: 2; left: 50%; top: -6px; width: 2px; height: calc(var(--mt-w) * .625 + 46px); margin-left: -1px; background: var(--color-5); pointer-events: none; }
+    #method .mt-playhead::before { content: ""; position: absolute; left: 50%; top: 0; width: 14px; height: 14px; margin-left: -7px; border-radius: var(--radius-2); background: var(--color-5); }
+    #method .mt-shot img { filter: grayscale(1); transition: filter .5s; }
+    #method .mt-num { transition: background-color .4s, color .4s, border-color .4s; }
+    /* the live step: the one whose centre is nearest the playhead; mark k is the scroll point half way between steps k-1 and k */
+    #method .method-mark-1 { top: calc(var(--mt-run) / 6); }
+    #method .method-mark-2 { top: calc(var(--mt-run) / 2); }
+    #method .method-mark-3 { top: calc(var(--mt-run) * 5 / 6); }
+    #method { --method-at: 0; }
+    #method:has(> .method-mark-1.is-in) { --method-at: 1; }
+    #method:has(> .method-mark-2.is-in) { --method-at: 2; }
+    #method:has(> .method-mark-3.is-in) { --method-at: 3; }
+    #method .mt-track > .mt-step { --method-off: max(var(--i) - var(--method-at), var(--method-at) - var(--i)); }
+    @container style(--method-off: 0) {
+      #method .mt-shot img { filter: none; }
+      #method .mt-num { background: var(--color-5); border-color: var(--color-5); color: var(--color-6); }
+    }
+}
+@layer scenes {
+#method { --mt-run: calc(var(--method-track-w, 0px) - var(--method-rail-w, 0px)); }
+#method .mt-rail { container-type: inline-size; }
+#method { view-timeline: --method-t1 block; view-timeline-inset: 0; }
+#method .mt-track { animation-name: method-ol-mt-track-translate; animation-timeline: --method-t1; animation-range: cover 100vh cover calc(100% - 100vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+@keyframes method-ol-mt-track-translate { 0% { translate: 0px 0px; } 100% { translate: calc(100cqw - 100%) 0px; } }
+}
+}
+</style>
+<style data-8b-part="scene:studio-register" data-8b-scene-sections="studio" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+/*! @scene {"use":"The crew photo arrives cut into four vertical columns out of register, each shifted by a different amount, and lines up into one picture as the section reaches the middle of the screen; the four portraits rise into their row at staggered rates. Fourteen people, one picture.","constraints":["The ground layer and the four clipped copies of the photo are in the markup (hidden at rest); each column carries its index, its shift and its clip.","One scrubbed range on the photo, from its top at 92% of the screen to its centre at the middle: the columns settle over its first 1/1.33, each 0.06 later than the one before; the portraits rise from their own --studio-rise, 0.15 in and 0.06 apart.","Phones: smaller shifts."]} */
+@supports (animation-timeline: view()) and (order: sibling-index()) {
+@layer scenes {
+#studio { timeline-scope: --studio-room; }
+#studio .st-room { view-timeline: --studio-room block; view-timeline-inset: 0; }
+#studio .st-col, #studio .st-ground { display: block; }
+#studio .st-col { --studio-from: var(--studio-shift); animation: studio-col-rise linear both; animation-timeline: --studio-room; animation-range: cover calc(8vh + (50% - 8vh) * var(--i) * 0.06 / 1.33) cover calc(8vh + (50% - 8vh) * (var(--i) * 0.06 + 1) / 1.33); animation-timing-function: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 8.3%, 0.3555 10.4%, 0.4165 12.6%, 0.4731 14.8%, 0.5277 17.1%, 0.578 19.4%, 0.626 21.8%, 0.6699 24.2%, 0.7097 26.6%, 0.7473 29.1%, 0.7824 31.7%, 0.8137 34.3%, 0.8425 37%, 0.8669 39.6%, 0.8884 42.2%, 0.9085 45%, 0.9258 47.8%, 0.9409 50.7%, 0.9544 53.8%, 0.9658 57%, 0.9752 60.3%, 0.9883 67.1%, 0.9961 75%, 0.9994 84.3%, 1); }
+#studio .st-team > .st-person { animation: studio-person-rise linear both; animation-timeline: --studio-room; animation-range: cover calc(8vh + (50% - 8vh) * (0.15 + 0.06 * var(--i)) / 1.33) cover calc(8vh + (50% - 8vh) * (1.15 + 0.06 * var(--i)) / 1.33); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
+@media (max-width: 767.98px) {
+  #studio .st-col { --studio-from: var(--studio-shift-phone); }
+}
+@keyframes studio-col-rise { 0% { translate: 0px var(--studio-from); } 100% { translate: 0px 0px; } }
+@keyframes studio-person-rise { 0% { translate: 0px var(--studio-rise); } 100% { translate: 0px 0px; } }
+}
+}
+</style>
+<style data-8b-part="scene:engage-pace" data-8b-scene-sections="engage" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+/*! @scene {"use":"Pace lines: one scroll through the plans moves each plan's orange runner at that plan's own pace. The sprint runner crosses early and waits, the season runner takes the whole section, the always-on runner laps three times; all three come to rest at the end of their lines.","constraints":["Writes x of each .en-runner from one trigger's progress (quickSetter); the resting place in CSS is the end of the line.","Runners are decorative and aria-hidden; the plans stay readable and comparable at every scroll position."]} */
+@supports (animation-timeline: view()) and (order: sibling-index()) {
+@layer scenes {
+#engage .en-plans { view-timeline: --engage-t1 block; view-timeline-inset: 0; }
+#engage .en-plans > .en-plan > .en-line > .en-runner { animation-name: engage-span-en-runner-translate-2-d; animation-timeline: --engage-t1; animation-range: cover 15vh cover calc(100% - 55vh); animation-timing-function: linear; animation-fill-mode: both; transform: none; }
+#engage .en-plans > .en-plan > .en-line { container-type: inline-size; }
+@keyframes engage-span-en-runner-translate-d { 0% { translate: calc(100% - 100cqw) 0px; } 35% { translate: 0px 0px; } 100% { translate: 0px 0px; } }
+@keyframes engage-span-en-runner-translate-2-d { 0% { translate: calc(100% - 100cqw) 0px; } 100% { translate: 0px 0px; } }
+@keyframes engage-span-en-runner-translate-3-d { 0% { translate: calc(100% - 100cqw) 0px; } 33.3333% { translate: 0px 0px; } 33.3334% { translate: calc(100% - 100cqw) 0px; } 66.6666% { translate: 0px 0px; } 66.6667% { translate: calc(100% - 100cqw) 0px; } 100% { translate: 0px 0px; } }
+#engage .en-plan[data-pace="sprint"] > .en-line > .en-runner { animation-name: engage-span-en-runner-translate-d; }
+#engage .en-plan[data-pace="laps"] > .en-line > .en-runner { animation-name: engage-span-en-runner-translate-3-d; }
+}
+}
+</style>
+<style data-8b-part="scene:contact-streak" data-8b-scene-sections="contact" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+/*! @scene {"use":"The closing echo of the opening: the band of orange light grows from the heading's dot across the whole section while the heading's words brake in from the right one after another.","constraints":["Scales .ct-band and moves the words 8b.js splits out of .ct-title__text (data-8b-split=\"words\"); the form and the contact details never move.","One scrubbed range, the section's top from 82% of the screen to 18%: the band over all of it; word i from 0.12 + 0.08 i for 0.6 of it (the range stretches when the words outlast it)."]} */
+@supports (animation-timeline: view()) and (order: sibling-index()) {
+@layer scenes {
+#contact { view-timeline: --contact-t1 block; view-timeline-inset: 0; }
+#contact .ct-band { transform-origin: 0% 50%; animation: contact-band-grow linear both; animation-timeline: --contact-t1; animation-range: cover 18vh cover 82vh; animation-timing-function: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.0266 18.8%, 0.0456 22.5%, 0.0703 26%, 0.1006 29.3%, 0.1373 32.5%, 0.1745 35.2%, 0.216 37.8%, 0.2638 40.4%, 0.3158 42.9%, 0.3645 45%, 0.4153 47%, 0.462 48.7%, 0.5521 51.8%, 0.6132 54.1%, 0.6753 56.7%, 0.7303 59.3%, 0.7822 62.1%, 0.8285 65%, 0.8689 68%, 0.9034 71.1%, 0.9289 73.9%, 0.9507 76.9%, 0.968 80%, 0.9814 83.3%, 0.9906 86.7%, 0.9965 90.4%, 0.9993 94.5%, 1); }
+#contact .ct-title__text > .w { display: inline-block; transform-origin: 0% 50%; --contact-length: max(1, 0.64 + 0.08 * var(--n)); animation: contact-word-brake linear both; animation-timeline: --contact-t1; animation-range: cover calc(18vh + 64vh * (0.12 + 0.08 * var(--i)) / var(--contact-length)) cover calc(18vh + 64vh * (0.72 + 0.08 * var(--i)) / var(--contact-length)); animation-timing-function: linear(0, 0.0776 2%, 0.1542 4.1%, 0.2259 6.2%, 0.2929 8.3%, 0.3555 10.4%, 0.4165 12.6%, 0.4731 14.8%, 0.5277 17.1%, 0.578 19.4%, 0.626 21.8%, 0.6699 24.2%, 0.7097 26.6%, 0.7473 29.1%, 0.7824 31.7%, 0.8137 34.3%, 0.8425 37%, 0.8669 39.6%, 0.8884 42.2%, 0.9085 45%, 0.9258 47.8%, 0.9409 50.7%, 0.9544 53.8%, 0.9658 57%, 0.9752 60.3%, 0.9883 67.1%, 0.9961 75%, 0.9994 84.3%, 1); }
+@keyframes contact-band-grow { 0% { scale: 0.05 1; } 100% { scale: 1; } }
+@keyframes contact-word-brake { 0% { transform: translateX(50vw) skewX(-18deg) scaleX(1.3); } 100% { transform: translateX(0vw) skewX(0deg) scaleX(1); } }
+}
+}
+</style>
+<style data-8b-part="scene:opening" data-8b-scene-sections="opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+/*! @scene {"use":"What opening does only while motion runs (its loops, its states during the scroll), kept from its section's CSS."} */
+@supports (animation-timeline: view()) and (order: sibling-index()) {
+@layer sections {
+    #opening .op-line, #opening .op-actions, #opening .op-lead { animation: op-rise .95s cubic-bezier(.2,.8,.2,1) backwards; }
+    #opening .op-line--quiet { animation-delay: .08s; }
+    #opening .op-lead { animation-delay: .16s; }
+    #opening .op-actions { animation-delay: .22s; }
+    #opening .op-figure { animation: op-settle 1.1s cubic-bezier(.2,.8,.2,1) backwards; }
+    #opening .op-word { animation: op-lift 1.05s cubic-bezier(.2,.8,.2,1) .05s backwards; }
+    #opening .op-pile { animation: op-rise 1s cubic-bezier(.2,.8,.2,1) .12s backwards; }
+    #opening .op-streak { animation: op-sweep 3.4s ease-in-out infinite alternate; }
+    #opening .op-card .m-surface-3__img { animation: op-pan 7s ease-in-out infinite alternate; }
+    #opening .op-statement, #opening .op-note, #opening .op-actions { animation: op-rise .95s cubic-bezier(.2,.8,.2,1) backwards; }
+    #opening .op-note { animation-delay: .14s; }
+    #opening .op-actions { animation-delay: .22s; }
+    #opening .op-statement .m-pill { transform-origin: 0 50%; animation: opening-pill 1s cubic-bezier(.2,.8,.2,1) .2s backwards; }
+    #opening .op-quiet .m-pill { animation-delay: .34s; }
+    #opening .op-star { animation: opening-star 1.2s cubic-bezier(.2,.8,.2,1) .1s backwards; }
+@keyframes opening-pill { from { transform: scaleX(4); } }
+@keyframes opening-star { from { transform: rotate(-220deg) scale(.4); } }
+}
+}
+</style>
+<style data-8b-part="scene:tempo" data-8b-scene-sections="tempo" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+/*! @scene {"use":"What tempo does only while motion runs (its loops, its states during the scroll), kept from its section's CSS."} */
+@supports (animation-timeline: view()) and (order: sibling-index()) {
+@layer sections {
+    #tempo .tp-run { animation: tp-go 3.6s cubic-bezier(.16,1,.3,1) infinite alternate; }
+    #tempo .tp-runner { animation: tp-smear 3.6s cubic-bezier(.16,1,.3,1) infinite alternate; }
+    #tempo .tp-lane--snap .tp-run, #tempo .tp-lane--snap .tp-runner { animation-duration: 1.5s; animation-timing-function: cubic-bezier(.9,0,.1,1); }
+    #tempo .tp-lane--pulse .tp-run { animation: tp-go 2.4s cubic-bezier(.45,0,.55,1) infinite alternate; }
+    #tempo .tp-lane--pulse .tp-runner { animation: tp-beat .6s ease-in-out infinite alternate; }
+}
+}
+</style>
+<style>
+.pr-pic { position: relative; overflow: hidden; isolation: isolate; }
+.m-surface-2.pr-pic .m-surface-3__img { mask-image: linear-gradient(180deg, #000 62%, transparent); }
+.wk-link { color: inherit; text-decoration: none; }
+.wk-link:hover, .wk-link:focus-visible { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .12em; }
+.lb-real { width: 100% !important; margin-left: 0 !important; translate: none !important; transform: none !important; }
+.ct-links { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--color-3); }
+.ct-links li { border-bottom: 1px solid color-mix(in srgb, var(--color-3) 25%, transparent); }
+.ct-links a { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 18px 0; color: inherit; text-decoration: none; }
+.ct-links a:hover .m-text-5, .ct-links a:focus-visible .m-text-5 { color: var(--color-5); }
+.ct-links .m-text-2 { color: var(--color-4); text-align: right; }
+</style>
+</head>
+<body class="m-text">
+<header id="site-nav" data-8b-section="navigation" data-8b-bar="hide" data-8b-bar-after="152px">
+  <div class="nav__bar">
+    <a class="nav__logo" href="#opening" aria-label="O. Pokryshchuk, back to top">
+      <svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="19" cy="6" r="4" fill="currentColor"/><rect x="11" y="12" width="7" height="14" rx="2" fill="currentColor"/><rect x="1" y="14" width="7" height="2.4" rx="1.2" fill="currentColor" opacity=".55"/><rect x="3" y="19.5" width="5" height="2.4" rx="1.2" fill="currentColor" opacity=".35"/></svg>
+      <span>Oleksandr</span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a class="m-link" href="#practice">Skills</a>
+      <a class="m-link" href="#work">Projects</a>
+      <a class="m-link" href="#method">Process</a>
+      <a class="m-link" href="#studio">Toolbox</a>
+      <a class="m-link" href="#engage">Work with me</a>
+    </nav>
+    <a class="m-btn-2 nav__cta" href="#contact"><span class="m-btn-2__streak"></span><span class="m-btn-2__label">Get in touch</span></a>
+    <button class="m-btn-2 nav__menu" type="button" popovertarget="menu"><span class="m-btn-2__streak"></span><span class="m-btn-2__label">Menu</span></button>
+  </div>
+  <div id="menu" class="nav__overlay" data-8b-page-overlay popover>
+    <button class="m-btn-2 nav__close" type="button" popovertarget="menu" popovertargetaction="hide" autofocus><span class="m-btn-2__streak"></span><span class="m-btn-2__label">Close</span></button>
+    <nav aria-label="Menu">
+      <a href="#practice">Skills</a>
+      <a href="#work">Projects</a>
+      <a href="#method">Process</a>
+      <a href="#studio">Toolbox</a>
+      <a href="#engage">Work with me</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+<span class="mark site-nav-mark-1" data-8b-motion="mark" data-8b-enter="0% toggle" style="top: 40px" aria-hidden="true" hidden></span></header>
+<main id="main">
+<section id="opening" data-8b-section="opening" aria-labelledby="opening-title">
+  
+  <div class="op-about">
+    <div class="op-about__inner">
+      <div class="op-star-cell"><svg class="op-star" viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" d="M20.00 0.00L22.94 10.96L31.76 3.82L27.69 14.42L39.02 13.82L29.50 20.00L39.02 26.18L27.69 25.58L31.76 36.18L22.94 29.04L20.00 40.00L17.06 29.04L8.24 36.18L12.31 25.58L0.98 26.18L10.50 20.00L0.98 13.82L12.31 14.42L8.24 3.82L17.06 10.96Z"/></svg></div>
+      <h1 class="m-text-4 op-statement" id="opening-title">I take <span class="m-pill"><img src="img/pill-fan.jpg" alt="" width="600" height="210"></span> hardware from idea to factory <span class="op-quiet">files: PCBs in KiCad and Altium, CAD models with <span class="m-pill"><img src="img/pill-pogo.jpg" alt="" width="600" height="210"></span> simulations, documents to standard, and Python that automates the routine.</span></h1>
+      <p class="m-text-2 op-note">Electronics graduate, 2026, based in Lüdenscheid, Germany. Eleven open projects on GitHub, from a RISC-V toy module to SQL payment monitoring.</p>
+      <div class="op-actions">
+          <a class="m-btn" href="#contact"><span class="m-btn__streak"><img src="img/pill-fan.jpg" alt="Fan controller board in KiCad 3D view" width="600" height="210"></span><span class="m-btn__label">Get in touch</span></a>
+          <a class="m-link" href="#work">See projects</a> <a class="m-link" href="../assets/Oleksandr_Pokryshchuk_Resume.pdf">CV (PDF)</a>
+        </div>
+    </div>
+  </div>
+</section>
+
+<section id="practice" data-8b-section="practice" aria-label="What I do">
+  <div class="wrap pr-row" data-8b-items data-8b-fixed="4">
+    <article class="pr-card m-surface pr-pic" data-8b-box="practice-card" style="--practice-article-pr-card-translate-from: -60vw; --practice-article-pr-card-rotate-from: -8deg"> <img class="m-surface-3__img" src="img/card-pcb.jpg" alt="Fan controller board in KiCad 3D view" width="1200" height="1000">
+      <span class="m-badge">PCB</span>
+      <div class="pr-foot">
+        <span class="m-dot" aria-hidden="true"></span>
+        <h3 class="m-text-5">Circuit boards ready for the factory</h3>
+        <p class="m-text-7">KiCad and Altium layouts with ERC and DRC clean, Gerber, BOM and pick-and-place files for JLCPCB.</p>
+      </div>
+    </article>
+    <article class="pr-card m-surface-3" data-8b-box="practice-card" style="--practice-article-pr-card-translate-from: 60vw; --practice-article-pr-card-rotate-from: 8deg">
+      <img class="m-surface-3__img" src="img/card-cad.jpg" alt="Exploded view of the magnetic pogo connector" width="1200" height="1000">
+      <div class="m-surface-3__body">
+        <span class="m-badge-2">CAD</span>
+        <div class="pr-foot">
+          <span class="m-dot" aria-hidden="true"></span>
+          <h3 class="m-text-5">Drawings and 3D models with simulations</h3>
+          <p class="m-text-7">AutoCAD drawings, CadQuery models and Python checks of force, fit and heat.</p>
+        </div>
+      </div>
+    </article>
+    <article class="pr-card m-surface-3" data-8b-box="practice-card" style="--practice-article-pr-card-translate-from: -60vw; --practice-article-pr-card-rotate-from: -8deg">
+      <img class="m-surface-3__img" src="img/card-ai.jpg" alt="AI support agent workflow in n8n" width="1200" height="1000">
+      <div class="m-surface-3__body">
+        <span class="m-badge-2">AI</span>
+        <div class="pr-foot">
+          <span class="m-dot" aria-hidden="true"></span>
+          <h3 class="m-text-5">AI agents and automation in n8n</h3>
+          <p class="m-text-7">Claude agents with structured outputs, Telegram bots, SQL rules and Google Sheets reports.</p>
+        </div>
+      </div>
+    </article>
+    <article class="pr-card m-surface-2 pr-pic" data-8b-box="practice-card" style="--practice-article-pr-card-translate-from: 60vw; --practice-article-pr-card-rotate-from: 8deg"> <img class="m-surface-3__img" src="img/card-docs.jpg" alt="ESKD parts list sheet" width="1200" height="1000">
+      <span class="m-badge">Docs</span>
+      <div class="pr-foot">
+        <span class="m-dot" aria-hidden="true"></span>
+        <h3 class="m-text-5">Design documents to ESKD and DSTU</h3>
+        <p class="m-text-2">Schematics, parts lists and explanatory notes another engineer can pick up without me in the room.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="work" data-8b-section="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <div class="wk-head">
+      <h2 id="work-title" class="m-text-3" data-8b-motion="brake">Projects</h2>
+      <p class="m-text">Five main projects, each with a real repository: boards, firmware, CAD and connector design.</p>
+    </div>
+    <div class="wk-list" data-8b-items data-8b-fixed="5">
+      <article class="wk-row">
+        <h3 class="m-text-6 wk-title"><a href="https://github.com/Ethereall-Pluto/svetlyachok-toy-module" class="wk-link">Firefly</a></h3>
+        <p class="m-text-2 wk-meta"><span>RISC-V toy module</span><span>NPI / DFM</span><span>2026</span></p>
+        <figure class="wk-shot"><img src="img/row-firefly.jpg" alt="Firefly toy concept with the board inside, Blender render" width="1400" height="875" loading="lazy"></figure>
+      </article>
+      <article class="wk-row">
+        <h3 class="m-text-6 wk-title"><a href="https://github.com/Ethereall-Pluto/magnetic-pogo-connector" class="wk-link">Pogo</a></h3>
+        <p class="m-text-2 wk-meta"><span>Toy connector</span><span>CAD + simulation</span><span>2026</span></p>
+        <figure class="wk-shot"><img src="img/row-pogo.jpg" alt="Magnetic pogo connector: magnets and pogo pins in a translucent housing" width="1600" height="1000" loading="lazy"></figure>
+      </article>
+      <article class="wk-row">
+        <h3 class="m-text-6 wk-title"><a href="https://github.com/Ethereall-Pluto/fan-controller-kicad" class="wk-link">Fan</a></h3>
+        <p class="m-text-2 wk-meta"><span>Fan controller PCB</span><span>KiCad 9 redesign</span><span>2026</span></p>
+        <figure class="wk-shot"><img src="img/row-fan.jpg" alt="3D view of the fan controller board in KiCad" width="1600" height="1000" loading="lazy"></figure>
+      </article>
+      <article class="wk-row">
+        <h3 class="m-text-6 wk-title"><a href="https://github.com/Ethereall-Pluto/flix-drone-pcb-frame" class="wk-link">Drone</a></h3>
+        <p class="m-text-2 wk-meta"><span>Micro-drone PCB frame</span><span>ESP32</span><span>2026</span></p>
+        <figure class="wk-shot"><img src="img/row-drone.jpg" alt="Micro-drone PCB frame with modules, motors and props" width="1600" height="1000" loading="lazy"></figure>
+      </article>
+      <article class="wk-row">
+        <h3 class="m-text-6 wk-title"><a href="https://github.com/Ethereall-Pluto/support-agent-n8n" class="wk-link">Agent</a></h3>
+        <p class="m-text-2 wk-meta"><span>AI support agent</span><span>n8n + Claude</span><span>2026</span></p>
+        <figure class="wk-shot"><img src="img/row-agent.jpg" alt="AI support agent workflow in n8n" width="1600" height="1000" loading="lazy"></figure>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="tempo" data-8b-section="tempo" aria-labelledby="tempo-title">
+  <div class="wrap">
+    <div class="tp-head">
+      <h2 id="tempo-title" class="m-text-3" data-8b-motion="brake">Three directions</h2>
+      <p class="m-text-7">Projects fall into three tracks, so an employer sees the part that matters for the role: electronics and CAD, AI automation, and technical writing.</p>
+    </div>
+    <ul class="tp-lanes" data-8b-items>
+      <li class="tp-lane tp-lane--glide">
+        <div class="tp-label"><h3 class="m-text-5">CAD</h3><p class="m-text-7">Boards, connectors and drawings. From the schematic to files a factory can build.</p></div>
+        <div class="tp-track" aria-hidden="true"><span class="tp-run"><span class="tp-runner"></span></span></div>
+      </li>
+      <li class="tp-lane tp-lane--snap">
+        <div class="tp-label"><h3 class="m-text-5">AI</h3><p class="m-text-7">Agents and rules. The model extracts, deterministic code decides.</p></div>
+        <div class="tp-track" aria-hidden="true"><span class="tp-run"><span class="tp-runner"></span></span></div>
+      </li>
+      <li class="tp-lane tp-lane--pulse">
+        <div class="tp-label"><h3 class="m-text-5">Texts</h3><p class="m-text-7">Documents and articles. Written for the reader's main question and checked against the facts.</p></div>
+        <div class="tp-track" aria-hidden="true"><span class="tp-run"><span class="tp-runner"></span></span></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="method" data-8b-section="method" aria-labelledby="method-title">
+  <div class="mt-stage">
+    <div class="wrap mt-head">
+      <h2 id="method-title" class="m-text-3">From idea to factory files</h2>
+      <p class="m-text">Four steps I follow on every hardware project, from the Firefly toy module to the fan controller board.</p>
+    </div>
+    <div class="mt-rail" data-8b-box="method-rail@section">
+      <span class="mt-playhead" aria-hidden="true"></span>
+      <ol class="mt-track" data-8b-items data-8b-box="method-track@section">
+        <li class="mt-step">
+          <figure class="mt-shot"><img src="img/step-scenario.jpg" alt="Firefly toy, exploded concept render" width="1600" height="1000" loading="lazy"></figure>
+          <div class="mt-text"><span class="m-badge mt-num">01</span><h3 class="m-text-5">Scenario</h3><p class="m-text-2">Start with what the device must do and the limits: cost, battery life, safety standards.</p></div>
+        </li>
+        <li class="mt-step">
+          <figure class="mt-shot"><img src="img/step-schematic.jpg" alt="Fan controller schematic in KiCad" width="1600" height="1000" loading="lazy"></figure>
+          <div class="mt-text"><span class="m-badge mt-num">02</span><h3 class="m-text-5">Schematic</h3><p class="m-text-2">Choose the parts and draw the circuit, checking currents, protection and boot states.</p></div>
+        </li>
+        <li class="mt-step">
+          <figure class="mt-shot"><img src="img/step-board.jpg" alt="Micro-drone frame PCB layout" width="1600" height="1000" loading="lazy"></figure>
+          <div class="mt-text"><span class="m-badge mt-num">03</span><h3 class="m-text-5">Board</h3><p class="m-text-2">Lay out the PCB in KiCad, run ERC and DRC, and render the assembly in 3D.</p></div>
+        </li>
+        <li class="mt-step">
+          <figure class="mt-shot"><img src="img/step-files.jpg" alt="Fan controller PCB top layer, ready for fabrication" width="1600" height="1000" loading="lazy"></figure>
+          <div class="mt-text"><span class="m-badge mt-num">04</span><h3 class="m-text-5">Files</h3><p class="m-text-2">Gerber, BOM, pick-and-place and documents ready for JLCPCB or PCBWay.</p></div>
+        </li>
+      </ol>
+    </div>
+  </div>
+<span class="mark method-mark-1" data-8b-motion="mark" data-8b-enter="0% toggle" aria-hidden="true" hidden></span><span class="mark method-mark-2" data-8b-motion="mark" data-8b-enter="0% toggle" aria-hidden="true" hidden></span><span class="mark method-mark-3" data-8b-motion="mark" data-8b-enter="0% toggle" aria-hidden="true" hidden></span></section>
+
+<section id="voices" data-8b-section="voices" aria-labelledby="voices-title">
+  <h2 id="voices-title" class="sr-only">How I work</h2>
+  <div class="wrap vo-grid">
+    <figure class="vo-main">
+      <blockquote class="m-text-4 vo-quote" data-8b-motion="brake"><p>“If a task comes back a second time, <span class="m-pill" data-8b-motion="streak" data-8b-enter="92%"><img src="img/pill-drone.jpg" alt="" width="600" height="210"></span> it gets <span class="vo-quiet">a script, a table or a tool.</span>”</p></blockquote>
+      <figcaption class="m-text-2">Principle A: automate what repeats</figcaption>
+    </figure>
+    <ul class="vo-more" data-8b-items>
+      <li class="vo-small m-surface-2" data-8b-motion="brake">
+        <blockquote><p>“In my Vacancy Analyzer the Claude API only pulls structured data. Tested Python makes the decision.”</p></blockquote>
+        <div class="vo-by"><span class="vo-face"><img src="img/quote-pogo.jpg" alt="Mated pair of pogo connectors" width="400" height="320" loading="lazy" data-8b-motion="drift"></span><p class="m-text-2">Principle B: code decides</p></div>
+      </li>
+      <li class="vo-small m-surface" data-8b-motion="brake">
+        <blockquote><p>“Drawings follow ESKD and DSTU, so another engineer can pick them up.”</p></blockquote>
+        <div class="vo-by"><span class="vo-face"><img src="img/quote-eskd.jpg" alt="ESKD parts list sheet" width="400" height="320" loading="lazy" data-8b-motion="drift"></span><p class="m-text-7">Principle C: document to standard</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section id="studio" data-8b-section="studio" aria-labelledby="studio-title">
+  <div class="wrap">
+    <div class="st-head">
+      <h2 id="studio-title" class="m-text-3" data-8b-motion="brake">The toolbox</h2>
+      <p class="m-text">The tools I use every week, from the schematic editor to the automation server.</p>
+    </div>
+    <figure class="st-room"><img class="st-room__img" src="img/room-fan.jpg" alt="Fan controller board in KiCad 3D view" width="1800" height="780" loading="lazy"><div class="st-ground" aria-hidden="true"></div><div class="st-col" aria-hidden="true" style="--i: 0; --studio-shift: -150px; --studio-shift-phone: -70px; clip-path: inset(0% 75.00% 0% 0.00%)"><img class="st-col__img" src="img/room-fan.jpg" alt="Fan controller board in KiCad 3D view" width="1800" height="780" loading="lazy"></div><div class="st-col" aria-hidden="true" style="--i: 1; --studio-shift: 90px; --studio-shift-phone: 45px; clip-path: inset(0% 50.00% 0% 25.00%)"><img class="st-col__img" src="img/room-fan.jpg" alt="Fan controller board in KiCad 3D view" width="1800" height="780" loading="lazy"></div><div class="st-col" aria-hidden="true" style="--i: 2; --studio-shift: -70px; --studio-shift-phone: -35px; clip-path: inset(0% 25.00% 0% 50.00%)"><img class="st-col__img" src="img/room-fan.jpg" alt="Fan controller board in KiCad 3D view" width="1800" height="780" loading="lazy"></div><div class="st-col" aria-hidden="true" style="--i: 3; --studio-shift: 170px; --studio-shift-phone: 85px; clip-path: inset(0% 0.00% 0% 75.00%)"><img class="st-col__img" src="img/room-fan.jpg" alt="Fan controller board in KiCad 3D view" width="1800" height="780" loading="lazy"></div></figure>
+    <ul class="st-team" data-8b-items>
+      <li class="st-person" style="--studio-rise: 90px"><figure class="st-face"><img src="img/tool-kicad.jpg" alt="Fan controller board, KiCad 3D top view" width="800" height="1000" loading="lazy"></figure><p class="m-text-5">KiCad 9</p><p class="m-text-2">PCB design</p></li>
+      <li class="st-person" style="--studio-rise: 150px"><figure class="st-face"><img src="img/tool-autocad.jpg" alt="Parts list drawn from an AutoCAD file" width="800" height="1000" loading="lazy"></figure><p class="m-text-5">AutoCAD</p><p class="m-text-2">Drawings</p></li>
+      <li class="st-person" style="--studio-rise: 70px"><figure class="st-face"><img src="img/tool-python.jpg" alt="PCB BOM Manager output in a terminal" width="800" height="1000" loading="lazy"></figure><p class="m-text-5">Python</p><p class="m-text-2">Scripts and tests</p></li>
+      <li class="st-person" style="--studio-rise: 130px"><figure class="st-face"><img src="img/tool-n8n.jpg" alt="Daily report workflow in n8n" width="800" height="1000" loading="lazy"></figure><p class="m-text-5">n8n</p><p class="m-text-2">AI agents</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="lab" data-8b-section="lab" aria-labelledby="lab-title">
+  <div class="wrap">
+    <div class="lb-head">
+      <h2 id="lab-title" class="m-text-3" data-8b-motion="brake">More projects</h2>
+      <p class="m-text-7">Smaller tools and a writing sample. Every tool is open source on GitHub.</p>
+    </div>
+    <ul class="lb-grid" data-8b-items>
+      <li class="lb-tile"><figure class="lb-shot"><img src="img/lab-eskd.jpg" alt="Generated ESKD parts list on two A4 sheets" width="800" height="880" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/eskd-bom" class="wk-link">ESKD list</a></h3><p class="m-text-7">Parts list from an AutoCAD drawing, to GOST 2.701.</p></li>
+      <li class="lb-tile"><figure class="lb-shot"><img src="img/lab-payments.jpg" alt="Payment monitor daily dashboard on synthetic data" width="800" height="1000" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/payment-monitor" class="wk-link">Payments</a></h3><p class="m-text-7">Five SQL rules that catch suspicious payments.</p></li>
+      <li class="lb-tile"><figure class="lb-shot"><img src="img/lab-thermistor.jpg" alt="3D model of the thermistor sensor board" width="800" height="1000" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/thermistor-sensor-3d" class="wk-link">Thermistor</a></h3><p class="m-text-7">3D model of a sensor board from PDF.</p></li>
+      <li class="lb-tile"><figure class="lb-shot"><img src="img/lab-vacancies.jpg" alt="Vacancy Sheets pipeline and commands from the README" width="800" height="880" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/vacancy-sheets" class="wk-link">Vacancies</a></h3><p class="m-text-7">New job posts from RSS straight into Google Sheets.</p></li>
+      <li class="lb-tile"><figure class="lb-shot"><img src="img/lab-analyzer.jpg" alt="Vacancy Analyzer example report from the README" width="800" height="1000" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/vacancy-analyzer" class="wk-link">Analyzer</a></h3><p class="m-text-7">Claude reads a job post, Python scores the match.</p></li>
+      <li class="lb-tile"><figure class="lb-shot"><img src="img/lab-bom.jpg" alt="PCB BOM Manager demo output from the README" width="800" height="1000" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/pcb-bom-manager" class="wk-link">BOM</a></h3><p class="m-text-7">Bill of materials priced for any batch size.</p></li>
+      <li class="lb-tile"><figure class="lb-shot"><img src="img/lab-jobs.jpg" alt="Job Tracker API example request from the README" width="800" height="880" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/job-tracker-api" class="wk-link">Job tracker</a></h3><p class="m-text-7">REST API that flags applications with no reply after 7 days.</p></li>
+      <li class="lb-tile"><figure class="lb-shot"><img src="img/lab-article.jpg" alt="First page of the Minecraft resource packs article" width="800" height="1000" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="../assets/minecraft-resource-packs.pdf" class="wk-link">Article</a></h3><p class="m-text-7">Technical article on Minecraft resource packs, accepted by the client.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section id="engage" data-8b-section="engage" aria-labelledby="engage-title">
+  <div class="wrap">
+    <div class="en-head">
+      <h2 id="engage-title" class="m-text-3" data-8b-motion="brake">How we can work</h2>
+      <p class="m-text">I am open to part-time and freelance work, remote. Terms are agreed per task.</p>
+    </div>
+    <ol class="en-plans" data-8b-items data-8b-fixed="3">
+      <li class="en-plan" data-pace="sprint">
+        <div class="en-name"><span class="m-dot" aria-hidden="true"></span><h3 class="m-text-3" data-8b-motion="brake">Task</h3><p class="m-text-2">One piece</p></div>
+        <div class="en-what"><p class="m-text">A board, a drawing, a 3D model or a script: one clear task with a result you can check.</p></div>
+        <div class="en-price"><p class="m-text-5">By agreement</p><a class="m-link" href="#contact">Describe a task</a></div>
+        <div class="en-line" aria-hidden="true"><span class="en-runner"></span></div>
+      </li>
+      <li class="en-plan" data-pace="season">
+        <div class="en-name"><span class="m-dot" aria-hidden="true"></span><h3 class="m-text-3" data-8b-motion="brake">Part-time</h3><p class="m-text-2">Ongoing</p></div>
+        <div class="en-what"><p class="m-text">Regular hours in electronics, PCB design, CAD drafting or automation, alongside your team.</p></div>
+        <div class="en-price"><p class="m-text-5">By agreement</p><a class="m-link" href="#contact">Discuss part-time</a></div>
+        <div class="en-line" aria-hidden="true"><span class="en-runner"></span></div>
+      </li>
+      <li class="en-plan" data-pace="laps">
+        <div class="en-name"><span class="m-dot" aria-hidden="true"></span><h3 class="m-text-3" data-8b-motion="brake">Freelance</h3><p class="m-text-2">Project by project</p></div>
+        <div class="en-what"><p class="m-text">A project from brief to delivered files, with documentation.</p></div>
+        <div class="en-price"><p class="m-text-5">By agreement</p><a class="m-link" href="#contact">Start a project</a></div>
+        <div class="en-line" aria-hidden="true"><span class="en-runner"></span></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq" data-8b-section="faq" aria-labelledby="faq-title">
+  <div class="wrap fq-grid">
+    <div class="fq-head">
+      <h2 id="faq-title" class="m-text-3" data-8b-motion="brake">Questions</h2>
+      <p class="m-text-2">Short answers to what employers ask first.</p>
+    </div>
+    <div class="fq-list" data-8b-items>
+      <details class="fq-item"><summary class="m-text-5">Where are you based?<span class="fq-sign" aria-hidden="true"></span></summary><p class="m-text fq-answer">In Lüdenscheid, Germany. I work remotely and speak Ukrainian, Russian, English at B2 and German at A2.</p></details>
+      <details class="fq-item"><summary class="m-text-5">What education do you have?<span class="fq-sign" aria-hidden="true"></span></summary><p class="m-text fq-answer">Professional junior bachelor in Electronics, specialty 171, from the college at Kyiv National Economic University, 2026.</p></details>
+      <details class="fq-item"><summary class="m-text-5">Which PCB tools do you use?<span class="fq-sign" aria-hidden="true"></span></summary><p class="m-text fq-answer">KiCad 9 and Altium Designer, plus Python scripts on the pcbnew API.</p></details>
+      <details class="fq-item"><summary class="m-text-5">Can I see the code?<span class="fq-sign" aria-hidden="true"></span></summary><p class="m-text fq-answer">Yes. Eleven projects are open on GitHub.</p></details>
+      <details class="fq-item"><summary class="m-text-5">Do you have work experience?<span class="fq-sign" aria-hidden="true"></span></summary><p class="m-text fq-answer">About two years of freelance AutoCAD drafting for about ten clients.</p></details>
+      <details class="fq-item"><summary class="m-text-5">What work format do you want?<span class="fq-sign" aria-hidden="true"></span></summary><p class="m-text fq-answer">Part-time or freelance, remote. Terms are agreed per task.</p></details>
+      <details class="fq-item"><summary class="m-text-5">Which languages do you speak?<span class="fq-sign" aria-hidden="true"></span></summary><p class="m-text fq-answer">Ukrainian and Russian are native, English is B2, German is A2 and I am learning it.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="contact" data-8b-section="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <div class="ct-top">
+      <h2 id="contact-title" class="m-text-3 ct-title"><span class="m-dot" aria-hidden="true"></span><span class="ct-title__text" data-8b-split="words">Have a part to draw?</span></h2>
+      <div class="ct-band" aria-hidden="true"><img src="img/band-boards.jpg" alt="Thermistor sensor, fan controller, pogo connector, micro-drone and fan board renders" width="2400" height="200" loading="lazy"></div>
+    </div>
+    <div class="ct-grid">
+      <div class="ct-info">
+        <a class="m-link ct-mail" href="mailto:alexanderpokrischuk@gmail.com">alexanderpokrischuk@gmail.com</a>
+        <p class="m-text">Lüdenscheid<br>Germany<br>Remote work</p>
+        <a class="m-link" href="https://t.me/WaSuper">Telegram @WaSuper</a>
+      </div>
+      <ul class="ct-links"><li><a href="https://github.com/Ethereall-Pluto"><span class="m-text-5">GitHub</span><span class="m-text-2">github.com/Ethereall-Pluto</span></a></li><li><a href="https://www.linkedin.com/in/oleksandr-pokryshchuk-4723ab3b6/"><span class="m-text-5">LinkedIn</span><span class="m-text-2">in/oleksandr-pokryshchuk</span></a></li><li><a href="https://djinni.co/q/1cada6efc0/"><span class="m-text-5">Djinni</span><span class="m-text-2">djinni.co</span></a></li><li><a href="../assets/Oleksandr_Pokryshchuk_Resume.pdf"><span class="m-text-5">CV (PDF)</span><span class="m-text-2">Resume, English</span></a></li></ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer id="footer" data-8b-section="footer">
+  <div class="wrap">
+    <div class="ft-top">
+      <div><p class="m-text-5">Oleksandr</p><p class="m-text-7">Electronics and automation engineer. Lüdenscheid, Germany.</p></div>
+      <ul class="ft-list" data-8b-items>
+        <li><a class="m-link" href="#practice">Skills</a></li>
+        <li><a class="m-link" href="#work">Projects</a></li>
+        <li><a class="m-link" href="#method">Process</a></li>
+        <li><a class="m-link" href="#contact">Contact</a></li>
+      </ul>
+      <ul class="ft-list" data-8b-items>
+        <li><a class="m-link" href="https://t.me/WaSuper">Telegram</a></li>
+        <li><a class="m-link" href="https://github.com/Ethereall-Pluto">GitHub</a></li>
+        <li><a class="m-link" href="https://www.linkedin.com/in/oleksandr-pokryshchuk-4723ab3b6/">LinkedIn</a></li> <li><a class="m-link" href="https://djinni.co/q/1cada6efc0/">Djinni</a></li>
+      </ul>
+    </div>
+    <span class="m-text-6 ft-word" aria-hidden="true" style="--len:9">oleksandr</span>
+    <div class="ft-legal"><p class="m-text-7">© 2026 Oleksandr Pokryshchuk</p><p class="m-text-7">Open to work</p></div>
+  </div>
+</footer>
+
+
+
+<script data-8b-part="8b">
+// 8b.js 2 — the one script of a format 6 page, the same on every template. Pages carry no script of their own: they ask
+(() => {
+const root = document.documentElement;
+const live = matchMedia('(prefers-reduced-motion: no-preference)').matches
+&& CSS.supports('animation-timeline: view()') && CSS.supports('order: sibling-index()');
+const ready = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn, { once: true }) : fn();
+const sheet = css => { const s = new CSSStyleSheet(); s.replaceSync(css); document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]; };
+const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[8b] ${name} failed`, error); } };
+const measures = new Set();
+let queued = false;
+const measure = fn => { measures.add(fn); guard('measure', fn); };
+const remeasure = () => { if (queued) return; queued = true; requestAnimationFrame(() => { queued = false; measures.forEach(fn => guard('measure', fn)); }); };
+const box = element => {
+if (!(element instanceof HTMLElement)) { const r = element.getBoundingClientRect(); return { x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height }; }
+let x = 0, y = 0, node = element;
+while (node) { x += node.offsetLeft; y += node.offsetTop; node = node.offsetParent; }
+return { x, y, w: element.offsetWidth, h: element.offsetHeight };
+};
+let settled;
+window.motionReady = new Promise(resolve => { settled = resolve; });
+
+ready(() => {
+if (live) guard('copies', () => document.querySelectorAll('[data-8b-copies]').forEach(element => {
+const [count, mode] = element.getAttribute('data-8b-copies').trim().split(/\s+/);
+const n = Math.max(0, parseInt(count, 10) || 0);
+const sources = mode === 'children' ? [...element.children] : [element];
+const clean = copy => {
+copy.removeAttribute('data-8b-copies');
+copy.setAttribute('aria-hidden', 'true');
+copy.setAttribute('inert', '');
+copy.classList.add('is-copy');
+[copy, ...copy.querySelectorAll('[id]')].forEach(node => node.removeAttribute('id'));
+[copy, ...copy.querySelectorAll('[data-8b-box]')].forEach(node => node.removeAttribute('data-8b-box'));
+copy.querySelectorAll('img').forEach(img => { img.alt = ''; img.removeAttribute('fetchpriority'); });
+if (copy.tagName === 'IMG') { copy.alt = ''; copy.removeAttribute('fetchpriority'); }
+};
+sources.forEach(source => { source.style.setProperty('--copy', 0); source.style.setProperty('--copies', n); });
+let anchor = element;
+for (let k = 1; k <= n; k++) {
+const made = sources.map(source => { const copy = source.cloneNode(true); clean(copy); copy.style.setProperty('--copy', k); return copy; });
+if (mode === 'children') element.append(...made);
+else { anchor.after(made[0]); anchor = made[0]; }
+}
+}));
+
+new ResizeObserver(remeasure).observe(document.body);
+document.fonts.ready.then(remeasure);
+addEventListener('load', remeasure);
+
+guard('box', () => {
+const boxes = [...document.querySelectorAll('[data-8b-box]')];
+measure(() => {
+const writes = [[root, '--doc-h', root.scrollHeight + 'px']], bases = new Map();
+for (const element of boxes) {
+const section = element.closest('[data-8b-section]') || root;
+if (!bases.has(section)) bases.set(section, box(section));
+const own = box(element), base = bases.get(section);
+const values = { x: own.x - base.x, y: own.y - base.y, px: own.x, py: own.y, w: own.w, h: own.h, cw: element.clientWidth, ch: element.clientHeight, sw: element.scrollWidth, sh: element.scrollHeight };
+for (const token of element.getAttribute('data-8b-box').trim().split(/\s+/)) {
+const [name, where] = token.split('@');
+const target = where === 'section' ? section : where === 'html' ? root : element;
+for (const [key, value] of Object.entries(values)) {
+const rounded = Math.round(value * 100) / 100;
+writes.push([target, `--${name}-${key}`, rounded + 'px'], [target, `--${name}-${key}-n`, rounded]);
+}
+}
+}
+for (const [target, name, value] of writes) target.style.setProperty(name, value);
+});
+});
+
+if (live && matchMedia('(pointer: fine)').matches) guard('wheel', () => {
+let target = scrollY, current = scrollY, last = 0, running = false;
+const inner = (node, dy) => {
+for (; node && node !== document.body && node !== root; node = node.parentElement) {
+if (!/(auto|scroll)/.test(getComputedStyle(node).overflowY) || node.scrollHeight <= node.clientHeight) continue;
+if (dy > 0 ? node.scrollTop + node.clientHeight < node.scrollHeight - 1 : node.scrollTop > 0) return true;
+}
+return false;
+};
+const step = now => {
+current += (target - current) * (1 - Math.exp(-5.3 * Math.min(0.05, (now - last) / 1000)));
+last = now;
+if (Math.abs(target - current) < 0.5) current = target;
+scrollTo({ top: current, behavior: 'instant' });
+if (current !== target) requestAnimationFrame(step); else running = false;
+};
+addEventListener('wheel', event => {
+if (event.ctrlKey || document.querySelector(':popover-open') || Math.abs(event.deltaX) > Math.abs(event.deltaY) || inner(event.target, event.deltaY)) return;
+event.preventDefault();
+if (!running) target = current = scrollY;
+const unit = event.deltaMode === 1 ? 40 : event.deltaMode === 2 ? innerHeight : 1;
+target = Math.max(0, Math.min(root.scrollHeight - innerHeight, target + event.deltaY * unit * 0.95));
+if (!running) { running = true; last = performance.now(); requestAnimationFrame(step); }
+}, { passive: false });
+});
+
+if (live) guard('enter', () => {
+const at = element => { const own = parseFloat(element.getAttribute('data-8b-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
+let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-8b-enter')) }));
+let checking = false;
+const check = () => {
+checking = false;
+pending = pending.filter(item => { const out = item.y >= scrollY + innerHeight * item.at; item.element.classList.toggle('is-in', !out); return out || item.back; });
+};
+const queue = () => { if (!checking) { checking = true; requestAnimationFrame(check); } };
+measure(() => { pending.forEach(item => { item.y = box(item.element).y; }); queue(); });
+addEventListener('scroll', queue, { passive: true });
+});
+
+if (live) guard('split', () => {
+sheet('[data-8b-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-8b-split=lines]>.line:not(:last-child){margin-bottom:0}[data-8b-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-8b-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
+const sources = new WeakMap(), widths = new WeakMap(), segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
+const span = (className, text) => { const element = document.createElement('span'); element.className = className; if (text != null) element.textContent = text; return element; };
+const split = element => {
+const mode = element.getAttribute('data-8b-split'), again = sources.has(element);
+if (again) element.innerHTML = sources.get(element); else sources.set(element, element.innerHTML);
+const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT), texts = [];
+while (walker.nextNode()) texts.push(walker.currentNode);
+let index = 0;
+for (const node of texts) {
+const fragment = document.createDocumentFragment();
+for (const piece of node.data.split(/(\s+)/)) {
+if (!piece) continue;
+if (/^\s+$/.test(piece)) { fragment.append(piece); continue; }
+const word = span('w');
+if (mode === 'chars') {
+word.setAttribute('aria-hidden', 'true');
+for (const part of segmenter.segment(piece)) { const c = span('c', part.segment); c.style.setProperty('--i', index++); word.append(c); }
+} else { word.textContent = piece; if (mode === 'words') word.style.setProperty('--i', index++); }
+fragment.append(word);
+}
+node.replaceWith(fragment);
+}
+if (mode === 'chars') element.append(span('kit-sr', element.textContent.replace(/\s+/g, ' ').trim()));
+if (mode === 'lines') {
+const lines = [];
+let top = null;
+for (const child of [...element.childNodes]) {
+const probe = child.nodeType === 1 ? child : null;
+const y = probe ? probe.getBoundingClientRect().top : top;
+if (probe && (top === null || Math.abs(y - top) > 2)) { lines.push([]); top = y; }
+if (!lines.length) lines.push([]);
+lines.at(-1).push(child);
+}
+lines.forEach((nodes, i) => { const line = span('line'), inner = span('line__in'); line.style.setProperty('--i', i); nodes[0].before(line); inner.append(...nodes); line.append(inner); });
+index = lines.length;
+widths.set(element, element.clientWidth);
+}
+element.style.setProperty('--n', index);
+if (again) element.getAnimations({ subtree: true }).forEach(animation => { if (animation.timeline === document.timeline) try { animation.finish(); } catch {} });
+};
+const pending = [];
+let busy = false;
+const drain = () => {
+if (busy) return;
+const element = pending.shift();
+if (!element) return;
+busy = true;
+setTimeout(() => { guard('split', () => split(element)); busy = false; drain(); }, 0);
+};
+const near = new IntersectionObserver(entries => entries.forEach(entry => { if (!entry.isIntersecting) return; near.unobserve(entry.target); pending.push(entry.target); drain(); }), { rootMargin: '100% 0px' });
+document.fonts.ready.then(() => document.querySelectorAll('[data-8b-split]').forEach(element => near.observe(element)));
+measures.add(() => document.querySelectorAll('[data-8b-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
+});
+
+if (live) guard('loops', () => {
+sheet('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+const seen = new Set(), loops = new Map(), started = new Set();
+let looking = false;
+const watch = new IntersectionObserver(entries => {
+entries.forEach(entry => entry.isIntersecting ? seen.add(entry.target) : seen.delete(entry.target));
+loops.forEach((section, element) => element.toggleAttribute('data-8b-off', !seen.has(element) && !seen.has(section)));
+});
+const look = animations => animations.forEach(animation => {
+const element = animation.effect?.target;
+if (!element || loops.has(element) || animation.timeline !== document.timeline || animation.effect.getTiming().iterations !== Infinity) return;
+const section = element.closest('[data-8b-section],section,header,footer') || element;
+loops.set(element, section); watch.observe(element); watch.observe(section);
+});
+look(document.getAnimations());
+addEventListener('load', () => look(document.getAnimations()));
+document.addEventListener('animationstart', event => {
+started.add(event.target);
+if (!looking) { looking = true; requestAnimationFrame(() => { looking = false; started.forEach(element => look(element.getAnimations({ subtree: true }))); started.clear(); }); }
+}, true);
+});
+
+document.querySelectorAll('[data-8b-bar~="hide"]').forEach(bar => guard('bar', () => {
+let after = 0, last = scrollY, travel = 0, frame = 0;
+measure(() => {
+const value = (bar.getAttribute('data-8b-bar-after') || '0px').trim();
+if (/h$/.test(value)) after = parseFloat(value) * bar.offsetHeight;
+else if (/px$|^\d/.test(value)) after = parseFloat(value);
+else { const element = document.querySelector(value); after = element ? box(element).y + element.offsetHeight - bar.offsetHeight : 0; }
+});
+const update = () => {
+frame = 0;
+const y = scrollY, dy = y - last;
+last = y;
+if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-8b-hidden'); travel = 0; return; }
+if (Math.sign(dy) !== Math.sign(travel)) travel = 0;
+travel += dy;
+if (travel > 6) bar.setAttribute('data-8b-hidden', '');
+else if (travel < -6) bar.removeAttribute('data-8b-hidden');
+};
+addEventListener('scroll', () => { if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
+bar.addEventListener('focusin', () => bar.removeAttribute('data-8b-hidden'));
+update();
+}));
+
+document.addEventListener('click', event => {
+const link = event.target.closest?.('a[href]');
+const open = link?.closest(':popover-open');
+if (open) open.hidePopover();
+});
+
+if (live) document.fonts.ready.then(() => requestAnimationFrame(() => requestAnimationFrame(settled))); else settled();
+});
+})();
+</script>
+</body>
+</html>
