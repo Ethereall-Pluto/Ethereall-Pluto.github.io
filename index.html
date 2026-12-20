@@ -1,681 +1,135 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Oleksandr Pokryshchuk Portfolio</title>
-<meta property="og:type" content="website">
-<meta property="og:title" content="Oleksandr Pokryshchuk. Electronics and automation engineer">
-<meta property="og:description" content="PCB design in KiCad and Altium, CAD, toy electronics on RISC-V, Python, SQL and AI automation.">
+<title>Oleksandr Pokryshchuk | PCB Design &amp; Automation Engineer</title>
+<meta name="description" content="Electronics engineer in Germany available for remote projects. Explore PCB layouts, CAD models, embedded firmware and Python automation.">
+<link rel="canonical" href="https://ethereall-pluto.github.io/">
 <meta property="og:url" content="https://ethereall-pluto.github.io/">
 <meta property="og:image" content="https://ethereall-pluto.github.io/assets/og.png">
+<meta property="og:title" content="Oleksandr Pokryshchuk | PCB Design &amp; Automation Engineer">
+<meta property="og:description" content="Electronics engineer in Germany available for remote projects. Explore PCB layouts, CAD models, embedded firmware and Python automation.">
+<meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="description" content="Oleksandr Pokryshchuk. Junior Electronics &amp; Automation Engineer. PCB design in KiCad and Altium, CAD, connector and toy electronics design, Python and SQL automation, AI agents in n8n, electronics design documentation.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="styles.css">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..600&amp;family=TikTok+Sans:wdth,wght@100..125,300&amp;display=optional">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Oleksandr Pokryshchuk","jobTitle":"Junior Electronics & Automation Engineer","sameAs":["https://github.com/Ethereall-Pluto","https://www.linkedin.com/in/oleksandr-pokryshchuk-4723ab3b6/"],"url":"https://ethereall-pluto.github.io/"}</script>
+<script defer src="site.js"></script>
+<link rel="alternate" hreflang="en" href="https://ethereall-pluto.github.io/">
+<link rel="alternate" hreflang="de" href="https://ethereall-pluto.github.io/index.de.html">
+<link rel="alternate" hreflang="x-default" href="https://ethereall-pluto.github.io/">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
-
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="#top" aria-label="Oleksandr Pokryshchuk, back to top">O<span>.</span>Pokryshchuk</a>
-    <div class="nav-area">
-      <nav class="nav" id="site-nav" aria-label="Sections">
-        <ul>
-          <li><a href="#about" data-i18n="nav.about">About</a></li>
-          <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
-          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
-          <li><a href="#experience" data-i18n="nav.exp">Experience</a></li>
-          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
-        </ul>
-      </nav>
-      <button class="icon-btn lang-btn mono" id="lang-btn" type="button" aria-label="Перемкнути на українську">UA</button>
-      <button class="icon-btn" id="theme-btn" type="button" aria-label="Switch between light and dark theme">
-        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="7.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 1.75a7.25 7.25 0 0 1 0 14.5z" fill="currentColor"/></svg>
-      </button>
-      <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu">
-        <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 9h14M2 13h14" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
-      </button>
-    </div>
-  </div>
-</header>
-
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="#opening"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="19" cy="6" r="4" fill="currentColor"/><rect x="11" y="12" width="7" height="14" rx="2" fill="currentColor"/><rect x="1" y="14" width="7" height="2.4" rx="1.2" fill="currentColor" opacity=".55"/><rect x="3" y="19.5" width="5" height="2.4" rx="1.2" fill="currentColor" opacity=".35"/></svg>O. Pokryshchuk</a>
+<button id="menu" aria-expanded="false" aria-controls="nav" hidden>Menu</button>
+<nav id="nav" aria-label="Main"><a href="#work">Projects</a>
+<a href="#practice">Services</a>
+<a href="#about">About</a>
+<a href="#method">Process</a>
+<a href="#contact">Contact</a></nav>
+<a class="lang" href="index.de.html" lang="de" hreflang="de" aria-label="Deutsch">DE</a>
+<a class="cv" href="assets/Oleksandr_Pokryshchuk_Resume.pdf" download>CV ↓</a>
+</div></header>
 <main id="main">
+<section class="wrap" id="opening">
+<p class="label"><i></i> Available for remote work · Lüdenscheid, Germany</p>
+<h1>I design <img src="img/pill-fan.jpg" srcset="img/pill-fan-sm.webp 180w, img/pill-fan.jpg 600w" sizes="100px" width="600" height="210" alt="" loading="eager" decoding="async"> electronics<br><span>and automate <img src="img/pill-pogo.jpg" srcset="img/pill-pogo-sm.webp 180w, img/pill-pogo.jpg 600w" sizes="100px" width="600" height="210" alt="" loading="eager" decoding="async"> engineering workflows.</span></h1>
+<div class="intro"><p><strong>Oleksandr Pokryshchuk</strong> · Junior Electronics &amp; Automation Engineer</p>
+<p>I turn circuit ideas into PCB layouts, write embedded C and build Python tools for repetitive engineering work.</p></div>
+<div class="links"><a class="primary" href="#work">View projects ↓</a><a href="assets/Oleksandr_Pokryshchuk_Resume.pdf" download>Download CV</a><a href="#contact">Let’s talk ↗</a></div>
+<dl class="stats"><div><dt>Freelance CAD</dt><dd>2 years</dd></div>
+<div><dt>CAD clients</dt><dd>~10</dd></div>
+<div><dt>GitHub projects</dt><dd>12</dd></div>
+<div><dt>English</dt><dd>B2</dd></div></dl>
+</section>
+<section class="wrap" id="work">
+<h2>Selected projects</h2>
+<div id="filters" hidden role="group" aria-label="Filter selected and additional projects">
+<button data-filter="All" aria-pressed="true">All</button>
+<button data-filter="Electronics" aria-pressed="false">Electronics</button>
+<button data-filter="CAD" aria-pressed="false">CAD</button>
+<button data-filter="Automation" aria-pressed="false">Automation</button>
+<button data-filter="Writing" aria-pressed="false">Writing</button>
+<a href="#lab" id="more-link">More work ↓</a></div>
+<p role="status" id="count"></p>
+<article data-category="Electronics">
+<div><p class="label">Diploma redesign</p>
+<h3><a href="cases/fan.html">Fan ↗</a></h3>
+<strong>Analog fan controller</strong><p>I corrected seven design issues in a 5–12 V fan controller. The revised board passes ERC and DRC.</p>
+<small>KiCad 9 · LM358 · PCB review</small><div class="links"><a href="cases/fan.html">Read Fan case</a><a href="cases/fan.html#model">View 3D model</a><a href="https://github.com/Ethereall-Pluto/fan-controller-kicad" aria-label="Fan on GitHub">GitHub ↗</a></div></div>
+<a class="visual" href="cases/fan.html" tabindex="-1" aria-hidden="true"><img src="img/row-fan.jpg" srcset="img/row-fan-sm.webp 480w, img/row-fan-md.webp 864w, img/row-fan.jpg 1600w" sizes="(max-width: 760px) 90vw, 430px" width="1600" height="1000" alt="3D view of the fan controller board in KiCad" loading="lazy" decoding="async"></a></article>
+<article data-category="Electronics">
+<div><p class="label">Rev A · unbuilt</p>
+<h3><a href="cases/firefly.html">Firefly ↗</a></h3>
+<strong>Interactive toy module</strong><p>I designed a 30 × 30 mm board and wrote about 1.6 KB of firmware for a light and sound sequence.</p>
+<small>Embedded C · KiCad · RISC-V</small><div class="links"><a href="cases/firefly.html">Read Firefly case</a><a href="https://github.com/Ethereall-Pluto/svetlyachok-toy-module" aria-label="Firefly on GitHub">GitHub ↗</a></div></div>
+<a class="visual" href="cases/firefly.html" tabindex="-1" aria-hidden="true"><img src="img/row-firefly.jpg" srcset="img/row-firefly-sm.webp 480w, img/row-firefly-md.webp 864w, img/row-firefly.jpg 1400w" sizes="(max-width: 760px) 90vw, 430px" width="1400" height="875" alt="Firefly toy concept with the board inside, Blender render" loading="lazy" decoding="async"></a></article>
+<article data-category="CAD">
+<div><p class="label">Hiring exercise · simulation</p>
+<h3><a href="cases/pogo.html">Pogo ↗</a></h3>
+<strong>Magnetic tile connector</strong><p>I compared two connector designs. The lower estimated parts cost was $0.27 per unit at 50,000 units.</p>
+<small>CadQuery · Python · STEP</small><div class="links"><a href="cases/pogo.html">Read Pogo case</a><a href="https://github.com/Ethereall-Pluto/magnetic-pogo-connector" aria-label="Pogo on GitHub">GitHub ↗</a></div></div>
+<a class="visual" href="cases/pogo.html" tabindex="-1" aria-hidden="true"><img src="img/row-pogo.jpg" srcset="img/row-pogo-sm.webp 480w, img/row-pogo-md.webp 864w, img/row-pogo.jpg 1600w" sizes="(max-width: 760px) 90vw, 430px" width="1600" height="1000" alt="Magnetic pogo connector: magnets and pogo pins in a translucent housing" loading="lazy" decoding="async"></a></article>
+<article data-category="Electronics">
+<div><p class="label">Layout · pre-flight</p>
+<h3><a href="cases/drone.html">Drone ↗</a></h3>
+<strong>Micro-drone PCB frame</strong><p>I designed a 98.6 mm square circuit board that doubles as the airframe for four motors.</p>
+<small>ESP32 · KiCad · FR-4</small><div class="links"><a href="cases/drone.html">Read Drone case</a><a href="https://github.com/Ethereall-Pluto/flix-drone-pcb-frame" aria-label="Drone on GitHub">GitHub ↗</a></div></div>
+<a class="visual" href="cases/drone.html" tabindex="-1" aria-hidden="true"><img src="img/row-drone.jpg" srcset="img/row-drone-sm.webp 480w, img/row-drone-md.webp 864w, img/row-drone.jpg 1600w" sizes="(max-width: 760px) 90vw, 430px" width="1600" height="1000" alt="Micro-drone PCB frame with modules, motors and props" loading="lazy" decoding="async"></a></article>
+<article data-category="Automation">
+<div><p class="label">Demo store</p>
+<h3><a href="cases/agent.html">Agent ↗</a></h3>
+<strong>Telegram support workflow</strong><p>I built an FAQ assistant that hands order questions to a person and reports support activity daily.</p>
+<small>n8n · Claude · Google Sheets</small><div class="links"><a href="cases/agent.html">Read Agent case</a><a href="https://github.com/Ethereall-Pluto/support-agent-n8n" aria-label="Agent on GitHub">GitHub ↗</a></div></div>
+<a class="visual" href="cases/agent.html" tabindex="-1" aria-hidden="true"><img src="img/row-agent.jpg" srcset="img/row-agent-sm.webp 480w, img/row-agent-md.webp 864w, img/row-agent.jpg 1600w" sizes="(max-width: 760px) 90vw, 430px" width="1600" height="1000" alt="AI support agent workflow in n8n" loading="lazy" decoding="async"></a></article>
+</section>
+<section class="dark" id="practice"><div class="wrap"><h2>Work with me</h2>
+<p>One task or ongoing part-time work. We agree on the scope, fee and delivery date before I start.</p>
+<div class="grid"><div><small>01 / Service</small><h3>PCB design</h3><p>Schematics, two-layer layouts and ERC/DRC review in KiCad or Altium.</p><strong>Gerbers, BOM and pick-and-place files</strong>
+<a href="mailto:alexanderpokrischuk@gmail.com?subject=PCB%20design%20inquiry&amp;body=Project%20description%3A%0D%0ABoard%20dimensions%2C%20supply%20voltage%20and%20interfaces%3A%0D%0ADeadline%3A%0D%0ABudget%3A">Discuss a board ↗</a></div>
+<div><small>02 / Service</small><h3>CAD &amp; drawings</h3><p>AutoCAD drawings and parametric models in CadQuery from a sketch or specification.</p><strong>DXF drawings, STEP models and parts lists</strong>
+<a href="mailto:alexanderpokrischuk@gmail.com?subject=CAD%20%26%20drawings%20inquiry&amp;body=Project%20description%3A%0D%0ADimensions%2C%20tolerances%20and%20file%20formats%3A%0D%0ADeadline%3A%0D%0ABudget%3A">Request a drawing ↗</a></div>
+<div><small>03 / Service</small><h3>Automation</h3><p>Python tools, SQL reports and n8n workflows for repetitive tasks.</p><strong>Scripts, workflow exports and setup notes</strong>
+<a href="mailto:alexanderpokrischuk@gmail.com?subject=Automation%20inquiry&amp;body=Project%20description%3A%0D%0AInput%20sources%2C%20tools%20and%20expected%20output%3A%0D%0ADeadline%3A%0D%0ABudget%3A">Automate a task ↗</a></div></div></div></section>
+<section class="wrap split" id="about"><div><h2>About me</h2></div><div>
+<p>I’m Oleksandr, an electronics graduate from Ukraine based in Germany. I wrote a Python tool to extract components directly from DXF files.</p>
+<h3>2022–2024 · Freelance CAD</h3><p>Alongside my studies, I delivered AutoCAD drawings and 3D models of simple parts for about ten clients.</p>
+<h3>2026 · Electronics</h3><p>Professional junior bachelor, Professional College of Information Systems and Technologies at Kyiv National Economic University. My diploma project was an analog fan controller.</p>
+<h3>Languages</h3><p>Ukrainian and Russian (native), English B2, German A2 (learning).</p></div></section>
+<section id="method" class="wrap"><h2>From idea to factory files</h2>
+<img src="img/band-boards.jpg"  width="2400" height="200" alt="Thermistor sensor, fan controller, pogo connector, micro-drone and fan board renders" loading="lazy" decoding="async">
+<div class="grid"><div><h3>01 / Define</h3><p>Set the size, power budget, interfaces and cost target.</p></div>
+<div><h3>02 / Design</h3><p>Choose components, draw the schematic and check protection and startup states.</p></div>
+<div><h3>03 / Layout</h3><p>Route the PCB, check clearances and review the 3D assembly.</p></div>
+<div><h3>04 / Handoff</h3><p>Export fabrication files, parts and placement data. Flag what still needs bench testing.</p></div></div></section>
+<section class="dark" id="lab"><div class="wrap"><h2>More projects</h2><a href="#work">Change filter ↑</a>
+<div class="grid"><a data-category="CAD" href="https://github.com/Ethereall-Pluto/eskd-bom"><img src="img/lab-eskd.jpg" srcset="img/lab-eskd-sm.webp 480w, img/lab-eskd.jpg 800w" sizes="(max-width: 760px) 42vw, 260px" width="800" height="880" alt="Generated ESKD parts list on two A4 sheets" loading="lazy" decoding="async"><h3>ESKD parts list ↗</h3><p>Convert DXF schematics into parts lists and spreadsheets.</p></a>
+<a data-category="Automation" href="https://github.com/Ethereall-Pluto/payment-monitor"><img src="img/lab-payments.jpg" srcset="img/lab-payments-sm.webp 480w, img/lab-payments.jpg 800w" sizes="(max-width: 760px) 42vw, 260px" width="800" height="1000" alt="Payment monitor daily dashboard on synthetic data" loading="lazy" decoding="async"><h3>Payment monitor ↗</h3><p>Flag suspicious payments with five SQL rules on synthetic data.</p></a>
+<a data-category="CAD" href="https://github.com/Ethereall-Pluto/thermistor-sensor-3d"><img src="img/lab-thermistor.jpg" srcset="img/lab-thermistor-sm.webp 480w, img/lab-thermistor.jpg 800w" sizes="(max-width: 760px) 42vw, 260px" width="800" height="1000" alt="3D model of the thermistor sensor board" loading="lazy" decoding="async"><h3>Thermistor board ↗</h3><p>Reconstruct a sensor board in 3D from a PDF.</p></a>
+<a data-category="Automation" href="https://github.com/Ethereall-Pluto/vacancy-sheets"><img src="img/lab-vacancies.jpg" srcset="img/lab-vacancies-sm.webp 480w, img/lab-vacancies.jpg 800w" sizes="(max-width: 760px) 42vw, 260px" width="800" height="880" alt="Vacancy Sheets pipeline and commands from the README" loading="lazy" decoding="async"><h3>Vacancy Sheets ↗</h3><p>Collect job listings from RSS in Google Sheets.</p></a>
+<a data-category="Automation" href="https://github.com/Ethereall-Pluto/vacancy-analyzer"><img src="img/lab-analyzer.jpg" srcset="img/lab-analyzer-sm.webp 480w, img/lab-analyzer.jpg 800w" sizes="(max-width: 760px) 42vw, 260px" width="800" height="1000" alt="Vacancy Analyzer example report from the README" loading="lazy" decoding="async"><h3>Vacancy Analyzer ↗</h3><p>Extract job requirements with Claude and score matches in Python.</p></a>
+<a data-category="Electronics" href="https://github.com/Ethereall-Pluto/pcb-bom-manager"><img src="img/lab-bom.jpg" srcset="img/lab-bom-sm.webp 480w, img/lab-bom.jpg 800w" sizes="(max-width: 760px) 42vw, 260px" width="800" height="1000" alt="PCB BOM Manager demo output from the README" loading="lazy" decoding="async"><h3>PCB BOM Manager ↗</h3><p>Estimate component costs for different batch sizes.</p></a>
+<a data-category="Automation" href="https://github.com/Ethereall-Pluto/job-tracker-api"><img src="img/lab-jobs.jpg" srcset="img/lab-jobs-sm.webp 480w, img/lab-jobs.jpg 800w" sizes="(max-width: 760px) 42vw, 260px" width="800" height="880" alt="Job Tracker API example request from the README" loading="lazy" decoding="async"><h3>Job tracker API ↗</h3><p>Find applications with no reply after seven days.</p></a>
+<a data-category="Writing" href="assets/minecraft-resource-packs.pdf"><img src="img/lab-article.jpg" srcset="img/lab-article-sm.webp 480w, img/lab-article.jpg 800w" sizes="(max-width: 760px) 42vw, 260px" width="800" height="1000" alt="First page of the Minecraft resource packs article" loading="lazy" decoding="async"><h3>Technical writing ↗</h3><p>Read a client article on Minecraft resource packs (PDF).</p></a></div></div></section>
 
-  <!-- Hero -->
-  <section class="hero" id="top" aria-labelledby="hero-title">
-    <div class="wrap">
-      <div>
-        <p class="role mono">Junior Electronics &amp; Automation Engineer · PCB design, CAD, Python</p>
-        <h1 id="hero-title">Oleksandr Pokryshchuk</h1>
-        <p class="lead" data-i18n="h.lead">Electronics graduate who <strong>takes hardware from idea to factory files</strong>: PCBs in KiCad and Altium, CAD models with simulations, documentation to standard, and automates the routine with Python, SQL and AI agents.</p>
-        <div class="actions">
-          <a class="btn primary" href="#contact" data-i18n="b.touch">Get in touch</a>
-          <a class="btn" href="#projects" data-i18n="b.projects">See projects</a>
-          <a class="btn" href="assets/Oleksandr_Pokryshchuk_Resume.pdf" data-i18n="b.cv">CV (PDF)</a>
-        </div>
-      </div>
-
-      <div class="hero-side">
-      <figure class="board3d" id="board3d">
-        <canvas id="board-canvas" role="img" aria-label="Interactive 3D model of the fan control board: LM358 comparator, SI2302 MOSFET, trimmer, diodes, status LED and three JST XH connectors"></canvas>
-        <div class="board-tip mono" id="board-tip" hidden></div>
-        <figcaption class="mono" data-i18n="fig.cap">Fan control board, 30 × 12.5 mm. Parts from the project BOM, placement illustrative. Drag to rotate, point at a part to identify it.</figcaption>
-      </figure>
-      <div class="title-block" role="group" aria-label="Profile summary">
-        <div class="tb-label" data-i18n="tb.name">Name</div><div class="tb-value" data-i18n="tb.namev">Pokryshchuk O. S.</div>
-        <div class="tb-label" data-i18n="tb.role">Role</div><div class="tb-value" data-i18n="tb.rolev">Electronics, PCB, automation</div>
-        <div class="tb-label" data-i18n="tb.field">Field</div><div class="tb-value" data-i18n="tb.fieldv">Electronics, specialty 171</div>
-        <div class="tb-label" data-i18n="tb.loc">Location</div><div class="tb-value" data-i18n="tb.locv">Lüdenscheid, Germany</div>
-        <div class="tb-label" data-i18n="tb.fmt">Format</div><div class="tb-value" data-i18n="tb.fmtv">Part-time & freelance, remote</div>
-        <div class="tb-label" data-i18n="tb.lang">Languages</div><div class="tb-value">UK, RU, EN B2, DE A2</div>
-        <div class="tb-label" data-i18n="tb.status">Status</div><div class="tb-value"><span class="status" data-i18n="tb.statusv">Open to work</span></div>
-      </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- About -->
-  <section class="section" id="about" aria-labelledby="about-title">
-    <div class="wrap">
-      <div class="section-head"><span class="num mono">01</span><h2 id="about-title" data-i18n="nav.about">About</h2></div>
-
-      <div class="about-grid">
-        <div class="prose reveal">
-          <p data-i18n="a.p1">I trained as an electronics engineer and graduated in 2026 from the Professional College of Information Systems and Technologies at Kyiv National Economic University. My diploma project was a complete design documentation set for an analog fan control device: schematics, PCB, assembly drawing, parts list and specification.</p>
-          <p data-i18n="a.p2">Alongside my studies I spent about two years as a freelance CAD drafter, delivering AutoCAD drawings and 3D models of simple parts for about 10 clients. Automation is the thing I look for in every task.</p>
-          <p data-i18n="a.p3">Today I write Python tools, build AI agents in n8n and work with Claude regularly: structured prompts, the Claude API with structured outputs, SQL rules and tables laid out so AI tools can read them. I am learning Linux in parallel.</p>
-        </div>
-
-        <ol class="principles reveal" aria-label="How I work">
-          <li>
-            <span class="n mono">A</span>
-            <h3 data-i18n="pr.1h">Automate what repeats</h3>
-            <p data-i18n="pr.1p">If a task comes back a second time, it gets a script, a table or a tool. Vacancy Sheets started exactly that way: I stopped checking job boards by hand.</p>
-          </li>
-          <li>
-            <span class="n mono">B</span>
-            <h3 data-i18n="pr.2h">The model extracts, code decides</h3>
-            <p data-i18n="pr.2p">In my Vacancy Analyzer the Claude API only pulls structured data. The decision is made by deterministic, unit-tested Python.</p>
-          </li>
-          <li>
-            <span class="n mono">C</span>
-            <h3 data-i18n="pr.3h">Document to the standard</h3>
-            <p data-i18n="pr.3p">Drawings and design documents follow ESKD and DSTU, so another engineer can pick them up without me in the room.</p>
-          </li>
-        </ol>
-      </div>
-
-      <dl class="facts reveal">
-        <div><dt>~10</dt><dd data-i18n="f.1">freelance clients for AutoCAD drawings and 3D models</dd></div>
-        <div><dt>11</dt><dd data-i18n="f.2">projects published on GitHub</dd></div>
-        <div><dt data-i18n="f.3n">769,000&nbsp;h</dt><dd data-i18n="f.3">calculated MTTF of the diploma device</dd></div>
-        <div><dt>B2</dt><dd data-i18n="f.4">English, with Ukrainian and Russian native</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <!-- Skills -->
-  <section class="section" id="skills" aria-labelledby="skills-title">
-    <div class="wrap">
-      <div class="section-head"><span class="num mono">02</span><h2 id="skills-title" data-i18n="s.title">Skills and tools</h2></div>
-
-      <div class="skills reveal">
-        <article class="skill">
-          <h3 data-i18n="s.1">Automation and data</h3>
-          <ul class="chips"><li>n8n</li><li>Python</li><li>JavaScript</li><li data-i18n="c.scripts">Scripts</li><li>Excel</li><li>Google Sheets</li><li>Sheets API</li></ul>
-          <p class="note" data-i18n="s.1n">Structured tables and data layouts that AI tools can pull from.</p>
-        </article>
-        <article class="skill">
-          <h3 data-i18n="s.2">Python projects</h3>
-          <ul class="chips"><li>FastAPI</li><li>SQLite</li><li>Pydantic</li><li>ezdxf</li><li>pytest</li><li>OOP</li><li>Docker</li><li>GitHub Actions</li></ul>
-          <p class="note" data-i18n="s.2n">Validation, database access and business rules kept in separate layers.</p>
-        </article>
-        <article class="skill">
-          <h3>SQL</h3>
-          <ul class="chips"><li>SQLite</li><li>CTE</li><li data-i18n="c.window">Window functions</li><li>JOIN</li><li data-i18n="c.agg">Aggregates</li></ul>
-          <p class="note" data-i18n="s.8n">Monitoring rules and reports written in plain SQL.</p>
-        </article>
-        <article class="skill">
-          <h3 data-i18n="s.3">AI tools</h3>
-          <ul class="chips"><li>Claude</li><li>Claude API</li><li>Structured outputs</li><li data-i18n="c.agents">AI agents in n8n</li><li>Prompt engineering</li></ul>
-          <p class="note" data-i18n="s.3n">Agents with memory, output parsers and handover to a human.</p>
-        </article>
-        <article class="skill">
-          <h3 data-i18n="s.4">CAD and drawing</h3>
-          <ul class="chips"><li>AutoCAD</li><li>KiCad</li><li>Altium Designer</li><li data-i18n="c.td">Technical drawings</li><li data-i18n="c.3d">3D models of parts</li></ul>
-        </article>
-        <article class="skill">
-          <h3 data-i18n="s.5">Electronics</h3>
-          <ul class="chips"><li data-i18n="c.sch">Circuit schematics</li><li data-i18n="c.pcb">PCB layout</li><li data-i18n="c.smt">SMT / THT documentation</li><li>Gerber / BOM / CPL</li><li data-i18n="c.fw">MCU firmware in C</li></ul>
-        </article>
-        <article class="skill">
-          <h3 data-i18n="s.6">Technical writing</h3>
-          <ul class="chips"><li data-i18n="c.eskd">ESKD</li><li data-i18n="c.dstu">DSTU</li><li data-i18n="c.dd">Design documentation</li></ul>
-        </article>
-        <article class="skill">
-          <h3 data-i18n="s.7">Networking</h3>
-          <ul class="chips"><li>Cisco Packet Tracer</li></ul>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects -->
-  <section class="section" id="projects" aria-labelledby="projects-title">
-    <div class="wrap">
-      <div class="section-head"><span class="num mono">03</span><h2 id="projects-title" data-i18n="nav.projects">Projects</h2></div>
-
-      <article class="project featured reveal">
-        <header class="project-head">
-          <h3 data-i18n="p.fan">Fan control device</h3>
-          <span class="tag mono" data-i18n="p.fantag">Diploma project / ФКІСІТ 171.005.026 ПЗ</span>
-        </header>
-        <div class="project-body">
-          <dl class="pfields">
-            <div>
-              <dt data-i18n="d.task">Task</dt>
-              <dd data-i18n="p.fantask">Design a device that switches a cooling fan on when the temperature passes a set threshold, with a calculated operating life of at least 10,000 hours, and produce its full design documentation.</dd>
-            </div>
-            <div>
-              <dt data-i18n="d.part">My part</dt>
-              <dd>
-                <ul>
-                  <li data-i18n="p.fl1">Chose an analog design with no microcontroller and no firmware.</li>
-                  <li data-i18n="p.fl2">Circuit: LM358 comparator reading an NTC thermistor divider, SI2302 MOSFET switching the fan, flyback diode and gate zener for protection, LED status indicator.</li>
-                  <li data-i18n="p.fl3">Laid out a 30 × 12.5 mm board with SMD components to GOST 23751-86 and IPC-2221.</li>
-                  <li data-i18n="p.fl4">Calculated reliability and unit cost, and wrote the 77-sheet explanatory note.</li>
-                  <li data-i18n="p.fl5">Produced structural and principal schematics, PCB drawing, assembly drawing, parts list and specification.</li>
-                </ul>
-              </dd>
-            </div>
-            <div>
-              <dt data-i18n="d.stack">Stack</dt>
-              <dd><ul class="chips"><li>Altium Designer</li><li>AutoCAD</li><li data-i18n="c.eskd2">ESKD / DSTU</li><li>IPC-2221</li></ul></dd>
-            </div>
-            <div>
-              <dt data-i18n="d.result">Result</dt>
-              <dd data-i18n="p.fanres">The supervisor's review recommended the grade “Excellent”.</dd>
-            </div>
-            <div>
-              <dt data-i18n="d.rev">Revision</dt>
-              <dd data-i18n="p.fanrev">Redrawn in KiCad 9 in 2026 with seven design issues fixed, including the hysteresis and the board size. See <a href="#fan-kicad">Fan controller in KiCad</a> below.</dd>
-            </div>
-          </dl>
-
-          <div>
-            <ol class="chain" aria-label="Signal chain of the device">
-              <li><b data-i18n="ch.1">NTC divider</b><span data-i18n="ch.1s">senses temperature</span></li>
-              <li><b>LM358</b><span data-i18n="ch.2s">compares with threshold</span></li>
-              <li><b>SI2302</b><span data-i18n="ch.3s">MOSFET switch</span></li>
-              <li><b data-i18n="ch.4">Fan</b><span data-i18n="ch.4s">5–12 V, up to 1 A</span></li>
-            </ol>
-            <p class="chain-note" data-i18n="ch.note">Structural diagram of the signal path, simplified.</p>
-            <dl class="spec" style="margin-top:20px">
-              <div><dt data-i18n="sp.1">Board</dt><dd data-i18n="sp.1v">30 × 12.5 mm, SMD</dd></div>
-              <div><dt data-i18n="sp.2">Load</dt><dd data-i18n="sp.2v">5–12 V fan, ≤ 1 A</dd></div>
-              <div><dt data-i18n="sp.3">MTTF, calculated</dt><dd data-i18n="sp.3v">≈ 769,000 h</dd></div>
-              <div><dt data-i18n="sp.4">P(50,000 h), calculated</dt><dd>93.7 %</dd></div>
-              <div><dt data-i18n="sp.5">Unit cost, estimated</dt><dd data-i18n="sp.5v">≈ 900 UAH</dd></div>
-              <div><dt data-i18n="sp.6">MCU-based equivalent</dt><dd data-i18n="sp.6v">≈ 1,200 UAH</dd></div>
-            </dl>
-          </div>
-        </div>
-        <details class="case">
-          <summary><span data-i18n="cs.open">Read the full case study</span></summary>
-          <div class="case-body">
-            <section>
-              <h4 data-i18n="cs.1">Why an analog circuit</h4>
-              <ul class="ticks">
-                <li data-i18n="cs.1a">No microcontroller, firmware or digital parts to program and support.</li>
-                <li data-i18n="cs.1b">The comparator reacts at once, with no software processing delay.</li>
-                <li data-i18n="cs.1c">Idle current is 7.33 mA at 5 V and 22.88 mA at 12 V.</li>
-                <li data-i18n="cs.1d">Every part is a standard SMD or through-hole component suited to automated assembly.</li>
-              </ul>
-            </section>
-            <section>
-              <h4 data-i18n="cs.2">How it works</h4>
-              <p data-i18n="cs.2p">An external NTC thermistor and R1 form a divider whose voltage follows the temperature. The trimmer R2 sets the reference voltage, which is the switch-on temperature. When the sensed voltage passes the reference, the LM358 output goes high and opens the SI2302 MOSFET through R3. The MOSFET closes the fan circuit on the ground side, and the red LED shows that the fan is running. A 4.7 V zener limits the gate voltage and a 1N4007 diode absorbs the voltage spike from the motor winding at switch-off.</p>
-            </section>
-            <section class="wide">
-              <h4 data-i18n="cs.3">Six functional blocks</h4>
-              <div class="table-scroll">
-                <table>
-                  <thead><tr><th>#</th><th data-i18n="t.b">Block</th><th data-i18n="t.p">Parts</th><th data-i18n="t.f">Function</th></tr></thead>
-                  <tbody>
-                    <tr><td>1</td><td data-i18n="t.1">Power and filtering</td><td class="mono">X1, C1, C2, C3</td><td data-i18n="t.1f">Takes 5–12 V DC and feeds the VCC rail</td></tr>
-                    <tr><td>2</td><td data-i18n="t.2">Temperature sensor</td><td class="mono">X2, R1 + NTC</td><td data-i18n="t.2f">Sense voltage to the IN+ input</td></tr>
-                    <tr><td>3</td><td data-i18n="t.3">Threshold setter</td><td class="mono">R5, R2</td><td data-i18n="t.3f">Reference voltage to the IN− input</td></tr>
-                    <tr><td>4</td><td data-i18n="t.4">Comparator</td><td class="mono">DA1</td><td data-i18n="t.4f">On / off control signal</td></tr>
-                    <tr><td>5</td><td data-i18n="t.5">Drive and indication</td><td class="mono">R3, VD2, VT1, VD3, R4</td><td data-i18n="t.5f">Gate voltage for the switch, status LED</td></tr>
-                    <tr><td>6</td><td data-i18n="t.6">Fan switching</td><td class="mono">X3, VD1</td><td data-i18n="t.6f">Switches the fan on the ground side, protects the MOSFET</td></tr>
-                  </tbody>
-                </table>
-              </div>
-            </section>
-            <section>
-              <h4 data-i18n="cs.4">Requirements against results</h4>
-              <dl class="spec">
-                <div><dt data-i18n="r.1">MTTF, required ≥ 700,000 h</dt><dd data-i18n="r.1v">769,231 h</dd></div>
-                <div><dt data-i18n="r.2">P(50,000 h), required ≥ 0.90</dt><dd data-i18n="r.2v">0.937</dd></div>
-                <div><dt data-i18n="r.3">Unit cost, required ≤ 1,000 UAH</dt><dd data-i18n="r.3v">902.45 UAH</dd></div>
-                <div><dt data-i18n="r.4">Automated assembly coefficient</dt><dd data-i18n="r.4v">0.733</dd></div>
-                <div><dt data-i18n="r.5">Operating temperature</dt><dd>−40…+85 °C</dd></div>
-                <div><dt data-i18n="r.6">PCB</dt><dd data-i18n="r.6v">FR-4, 1.6 mm</dd></div>
-              </dl>
-            </section>
-            <section>
-              <h4 data-i18n="cs.5">What I would improve next</h4>
-              <p data-i18n="cs.5p">Two remarks from the external review that I agree with. The second channel of the LM358 is unused and could buffer the thermistor signal or serve as a second threshold with emergency shutdown. The explanatory note would also benefit from an analytical estimate of the temperature hysteresis.</p>
-            </section>
-          </div>
-        </details>
-      </article>
-
-      <article class="project wide-card reveal">
-        <header class="project-head">
-          <h3 data-i18n="p12.h">Firefly: electronics module for a wooden toy</h3>
-          <span class="tag mono" data-i18n="p12.tag">NPI / DFM · RISC-V · KiCad</span>
-        </header>
-        <div class="project-body">
-          <dl class="pfields">
-            <div><dt data-i18n="d.task">Task</dt><dd data-i18n="p12.task">Take an interactive wooden toy from a play scenario to files a factory can build: a child presses a button, three yellow “fireflies” flicker to a short tune, then the module goes to sleep until the next press. No switch needed.</dd></div>
-            <div><dt data-i18n="d.part">My part</dt><dd>
-              <ul>
-                <li data-i18n="p12.l1">Chose a WCH CH32V003 RISC-V microcontroller in SOP-8 at about $0.10 instead of an analog timer circuit, and wrote the firmware in C on ch32fun: 1.6 KB with the light show, software PWM, deep sleep and a factory self-test.</li>
-                <li data-i18n="p12.l2">Sleep current is about 9 µA, so 3 × AAA last about 22 months at 100 presses a day. Button wakes the MCU through EXTI, the piezo runs through a 2N7002, an SS14 diode protects against reversed batteries.</li>
-                <li data-i18n="p12.l3">30 × 30 mm two-layer board in KiCad, all SMD on one side, 12 BOM lines and only two resistor values, pogo-pin pads for programming. DRC 0 errors; Gerber, BOM and CPL in JLCPCB format.</li>
-                <li data-i18n="p12.l4">Showed the same logic on Arduino Nano and in Wokwi, rendered the board and the toy concept in Blender, and wrote a presentation with cost, battery life and a certification plan (EN 71, EN 62115).</li>
-              </ul>
-            </dd></div>
-            <div><dt data-i18n="d.stack">Stack</dt><dd><ul class="chips"><li>CH32V003</li><li>RISC-V</li><li>C</li><li>KiCad</li><li>Python</li><li>Arduino</li><li>Wokwi</li><li>Blender</li></ul></dd></div>
-            <div><dt data-i18n="d.status">Status</dt><dd data-i18n="p12.status">Prototype rev A: the board is not manufactured yet, the case is a concept.</dd></div>
-          </dl>
-          <figure class="sheet-shot">
-            <a href="assets/svetlyachok.jpg" class="sheet-link"><img src="assets/svetlyachok.jpg" width="1400" height="875" loading="lazy" decoding="async" alt="Wooden firefly toy concept with a frosted acrylic lantern over three yellow LEDs, rendered in Blender"></a>
-            <figcaption class="mono" data-i18n="p12.cap">Case concept with the board inside, Blender render. <span class="cap-hint">Click to open full size.</span></figcaption>
-          </figure>
-        </div>
-        <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/svetlyachok-toy-module" rel="noopener">github.com/Ethereall-Pluto/svetlyachok-toy-module</a></footer>
-      </article>
-
-      <article class="project wide-card reveal" id="magnetic-connector">
-        <header class="project-head">
-          <h3 data-i18n="p13.h">Genderless magnetic pogo connector for modular toy tiles</h3>
-          <span class="tag mono" data-i18n="p13.tag">Connector design · CadQuery · Simulation</span>
-        </header>
-        <div class="project-body">
-          <dl class="pfields">
-            <div><dt data-i18n="d.task">Task</dt><dd data-i18n="p13.task">Design a connector for a modular toy city (ages 3+): tiles snap together on any side, carry 5 V power and a data line, 1 A continuous and 2 A peak, under $0.40 per piece at 50,000 units.</dd></div>
-            <div><dt data-i18n="d.part">My part</dt><dd>
-              <ul>
-                <li data-i18n="p13.l1">Two genderless variants: 3 pogo pins + 3 oval pads (≈ $0.27) and 5 pogo pins (≈ $0.40). Pinouts are mirrored so a one-step misalignment never shorts VCC to GND.</li>
-                <li data-i18n="p13.l2">Parametric CadQuery model with STEP export and automatic checks for interference, contact alignment and wall thickness.</li>
-                <li data-i18n="p13.l3">Python simulations: magnet vs spring force over the full travel, Monte-Carlo mating with tolerances (100 % success), inrush current, data bus timing and contact heating. The magnet model is validated against manufacturer data.</li>
-                <li data-i18n="p13.l4">Cost breakdown, production technology and a toy-safety review (EN 71, magnet flux index, lead in contacts).</li>
-              </ul>
-            </dd></div>
-            <div><dt data-i18n="d.stack">Stack</dt><dd><ul class="chips"><li>CadQuery</li><li>Python</li><li>NumPy</li><li>STEP</li><li>VTK</li></ul></dd></div>
-            <div><dt data-i18n="d.status">Status</dt><dd data-i18n="p13.status">Concept with CAD and simulations; not manufactured. Made as a hiring test task.</dd></div>
-          </dl>
-          <figure class="sheet-shot">
-            <a href="assets/magnetic-connector.jpg" class="sheet-link"><img src="assets/magnetic-connector.jpg" width="1400" height="875" loading="lazy" decoding="async" alt="Translucent connector housing with two magnets and a row of pogo pins, CadQuery model render"></a>
-            <figcaption class="mono" data-i18n="p13.cap">Variant A: magnets and pogo pins inside a translucent housing. <span class="cap-hint">Click to open full size.</span></figcaption>
-          </figure>
-        </div>
-        <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/magnetic-pogo-connector" rel="noopener">github.com/Ethereall-Pluto/magnetic-pogo-connector</a></footer>
-      </article>
-
-      <article class="project wide-card reveal" id="fan-kicad">
-        <header class="project-head">
-          <h3 data-i18n="p9.h">Fan controller in KiCad</h3>
-          <span class="tag mono" data-i18n="p9.tag">KiCad 9 / diploma redesign</span>
-        </header>
-        <div class="project-body">
-          <dl class="pfields">
-            <div><dt data-i18n="d.task">Task</dt><dd data-i18n="p9.task">Turn the diploma board, drawn in Altium, into an open KiCad project that can go straight to a PCB factory, and review the design once more.</dd></div>
-            <div><dt data-i18n="d.part">My part</dt><dd>
-              <ul>
-                <li data-i18n="p9.l1">Rebuilt the schematic and the 2-layer PCB in KiCad 9 with Python scripts on the pcbnew API: GND poured on both layers, 0.8 mm power tracks, the flyback diode right at the MOSFET.</li>
-                <li data-i18n="p9.l2">Found and fixed seven issues of the diploma version: the NTC divider worked in reverse, the set-point range did not match the sensor, there was no real hysteresis, zener and LED currents were too high, and the parts did not fit on 30 × 12.5 mm.</li>
-                <li data-i18n="p9.l3">Added hysteresis with a 220 kΩ feedback resistor, about 1.4 °C at 12 V, so the fan does not chatter at the threshold. The board grew to 36 × 23 mm with mounting holes.</li>
-                <li data-i18n="p9.l4">ERC and DRC pass with no errors and full schematic-to-PCB parity. Gerbers, BOM, pick-and-place and a STEP model are ready for JLCPCB or PCBWay.</li>
-              </ul>
-            </dd></div>
-            <div><dt data-i18n="d.stack">Stack</dt><dd><ul class="chips"><li>KiCad 9</li><li>Python</li><li>pcbnew API</li><li>kicad-cli</li><li>Gerber</li><li>IPC-2221</li></ul></dd></div>
-          </dl>
-          <figure class="sheet-shot">
-            <a href="assets/fan-controller-kicad.jpg" class="sheet-link"><img src="assets/fan-controller-kicad.jpg" width="1400" height="950" loading="lazy" decoding="async" alt="3D view of the fan controller board: three JST XH connectors, blue trimmer, LM358 comparator and SMD parts"></a>
-            <figcaption class="mono" data-i18n="p9.cap">3D view of the 36 × 23 mm board in KiCad. <span class="cap-hint">Click to open full size.</span></figcaption>
-          </figure>
-        </div>
-        <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/fan-controller-kicad" rel="noopener">github.com/Ethereall-Pluto/fan-controller-kicad</a></footer>
-      </article>
-
-      <article class="project wide-card reveal">
-        <header class="project-head">
-          <h3 data-i18n="p10.h">Micro-drone PCB frame</h3>
-          <span class="tag mono" data-i18n="p10.tag">KiCad 9 / ESP32</span>
-        </header>
-        <div class="project-body">
-          <dl class="pfields">
-            <div><dt data-i18n="d.task">Task</dt><dd data-i18n="p10.task">Design a micro quadcopter of about 100 mm whose frame is the circuit board itself, built from cheap modules with no fine-pitch soldering.</dd></div>
-            <div><dt data-i18n="d.part">My part</dt><dd>
-              <ul>
-                <li data-i18n="p10.l1">The board carries an ESP32 D1 mini as the flight controller, a GY-521 (MPU-6050) IMU, four brushed 8520 motors and four AO3400A low-side switches. Firmware is the open-source Flix, flown from a phone over Wi-Fi.</li>
-                <li data-i18n="p10.l2">Used only boot-safe GPIOs, added 10 kΩ gate pull-downs so the motors stay off while the ESP32 boots, and bulk capacitors against motor start-up spikes.</li>
-                <li data-i18n="p10.l3">Top layer is one +BATT pour feeding all four arms, bottom is solid GND, with a copper keep-out under the ESP32 antenna. Generated the frame outline with Shapely and part models with CadQuery.</li>
-                <li data-i18n="p10.l4">98.6 × 98.6 mm, so it fits the cheapest 100 × 100 mm PCB tier. ERC and DRC are clean, Gerbers, BOM and STEP are ready. Design v1.0, not manufactured yet.</li>
-              </ul>
-            </dd></div>
-            <div><dt data-i18n="d.stack">Stack</dt><dd><ul class="chips"><li>KiCad 9</li><li>ESP32</li><li>Python</li><li>pcbnew API</li><li>Shapely</li><li>CadQuery</li></ul></dd></div>
-          </dl>
-          <figure class="sheet-shot">
-            <a href="assets/flix-drone-frame.jpg" class="sheet-link"><img src="assets/flix-drone-frame.jpg" width="1400" height="1020" loading="lazy" decoding="async" alt="3D view of the drone frame board with ESP32 module, IMU module, four motors and propellers"></a>
-            <figcaption class="mono" data-i18n="p10.cap">Full assembly with modules, motors and props. <span class="cap-hint">Click to open full size.</span></figcaption>
-          </figure>
-        </div>
-        <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/flix-drone-pcb-frame" rel="noopener">github.com/Ethereall-Pluto/flix-drone-pcb-frame</a></footer>
-      </article>
-
-      <article class="project wide-card reveal">
-        <header class="project-head">
-          <h3>ESKD Parts List Generator</h3>
-          <span class="tag mono" data-i18n="p4.tag">AutoCAD → ESKD document</span>
-        </header>
-        <div class="project-body">
-          <dl class="pfields">
-            <div><dt data-i18n="d.task">Task</dt><dd data-i18n="p4.task">A parts list written by hand means copying every designator from the schematic, merging R1, R2, R3 into one row, grouping by element type and redrawing the table when a sheet runs out. The list has to match the schematic exactly.</dd></div>
-            <div><dt data-i18n="d.part">My part</dt><dd>
-              <ul>
-                <li data-i18n="p4.l1">Reads every component block and its attributes straight from the AutoCAD DXF, including Cyrillic tag names such as ПОЗ and НАИМ.</li>
-                <li data-i18n="p4.l2">Applies GOST 2.701 and 2.710: sorts by letter code, merges R1…R3 into one row, adds group headings such as “Резисторы”.</li>
-                <li data-i18n="p4.l3">Draws A4 sheets to GOST 2.104 with title block form 2 on the first sheet and 2a on the rest, and never leaves a group heading at the bottom of a sheet.</li>
-                <li data-i18n="p4.l4">Exports the component list to CSV or Excel for checking, and stops with a clear message on a duplicate or malformed designator.</li>
-              </ul>
-            </dd></div>
-            <div><dt data-i18n="d.stack">Stack</dt><dd><ul class="chips"><li>Python</li><li>ezdxf</li><li>openpyxl</li><li>matplotlib</li><li>pytest</li><li>GitHub Actions</li></ul></dd></div>
-            <div><dt data-i18n="d.ex">Example</dt><dd><pre class="term" tabindex="0"><code><span class="cmd">python -m eskd_bom build schematic.dxf \</span>
-<span class="cmd cont">  -o parts_list.dxf \</span>
-<span class="cmd cont">  --code "АБВГ.468157.001ПЭ3" \</span>
-<span class="cmd cont">  --title "Блок управления вентилятором" \</span>
-<span class="cmd cont">  --preview parts_list.png</code></pre></dd></div></span>
-          </dl>
-          <figure class="sheet-shot">
-            <a href="assets/eskd-parts-list.png" class="sheet-link"><img src="assets/eskd-parts-list.png" width="1428" height="960" loading="lazy" decoding="async" alt="Generated parts list on two A4 sheets: capacitors, resistors, diodes and transistors grouped by letter code, with ESKD title blocks"></a>
-            <figcaption class="mono" data-i18n="p4.cap">Output of the tool for a 35-element sample schematic, two A4 sheets. <span class="cap-hint">Click to open full size.</span></figcaption>
-          </figure>
-        </div>
-        <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/eskd-bom" rel="noopener">github.com/Ethereall-Pluto/eskd-bom</a></footer>
-      </article>
-
-      <article class="project wide-card reveal">
-        <header class="project-head">
-          <h3>AI Support Agent</h3>
-          <span class="tag mono" data-i18n="p6.tag">n8n + Claude</span>
-        </header>
-        <div class="project-body">
-          <dl class="pfields">
-            <div><dt data-i18n="d.task">Task</dt><dd data-i18n="p6.task">A small online store gets the same questions about delivery, payment and returns every day. Customers want an answer at night too, and questions about a specific order still need a person.</dd></div>
-            <div><dt data-i18n="d.part">My part</dt><dd>
-              <ul>
-                <li data-i18n="p6.l1">Built a Telegram assistant in n8n: an AI agent on Claude answers from the company FAQ in the customer's language and remembers the last messages of each chat.</li>
-                <li data-i18n="p6.l2">The model returns structured JSON (answer, category, hand over or not), so routing is a plain condition. Order questions, complaints and anything outside the FAQ go to the operator chat, and the operator replies with /reply.</li>
-                <li data-i18n="p6.l3">Every conversation is logged to Google Sheets; a second workflow sends a daily report: questions, share answered by the assistant, top categories.</li>
-                <li data-i18n="p6.l4">Ships as a template: docker-compose with automatic HTTPS, a step-by-step setup guide, tests for the JavaScript in the Code nodes, and a free Gemini option.</li>
-              </ul>
-            </dd></div>
-            <div><dt data-i18n="d.stack">Stack</dt><dd><ul class="chips"><li>n8n</li><li>AI Agent</li><li>Claude</li><li>Telegram Bot API</li><li>Google Sheets</li><li>JavaScript</li><li>Docker</li><li>Caddy</li><li>GitHub Actions</li></ul></dd></div>
-          </dl>
-          <figure class="sheet-shot">
-            <a href="assets/support-agent-workflow.png" class="sheet-link"><img src="assets/support-agent-workflow.png" width="1600" height="785" loading="lazy" decoding="async" alt="n8n workflow: Telegram trigger, routing, AI agent with Claude, memory and output parser, reply, Google Sheets log and operator handover"></a>
-            <figcaption class="mono" data-i18n="p6.cap">The agent workflow in n8n. <span class="cap-hint">Click to open full size.</span></figcaption>
-          </figure>
-        </div>
-        <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/support-agent-n8n" rel="noopener">github.com/Ethereall-Pluto/support-agent-n8n</a></footer>
-      </article>
-
-      <article class="project wide-card reveal">
-        <header class="project-head">
-          <h3>Payment Monitor</h3>
-          <span class="tag mono" data-i18n="p7.tag">SQL monitoring</span>
-        </header>
-        <div class="project-body">
-          <dl class="pfields">
-            <div><dt data-i18n="d.task">Task</dt><dd data-i18n="p7.task">Spot suspicious card payments in a stream of transactions and tell the team right away, without false alarms on normal traffic.</dd></div>
-            <div><dt data-i18n="d.part">My part</dt><dd>
-              <ul>
-                <li data-i18n="p7.l1">Wrote five monitoring rules in plain SQL: unusually large payment, burst of declined attempts (card testing), too many payments per hour, IP country different from the card's, double charge.</li>
-                <li data-i18n="p7.l2">Used CTEs, window functions with a sliding time frame and self-joins; each rule is one .sql file, so a new rule needs no code changes.</li>
-                <li data-i18n="p7.l3">Alerts go to Telegram and are stored once per rule and payment, so the check can run every few minutes without duplicates. A daily HTML dashboard shows volume, approval rate and alerts.</li>
-                <li data-i18n="p7.l4">A generator plants known suspicious cases in a synthetic day; tests check that exactly those are caught across several seeds, plus window edges for every rule.</li>
-              </ul>
-            </dd></div>
-            <div><dt data-i18n="d.stack">Stack</dt><dd><ul class="chips"><li>SQL</li><li>SQLite</li><li>Python</li><li>Telegram Bot API</li><li>pytest</li><li>GitHub Actions</li></ul></dd></div>
-          </dl>
-          <figure class="sheet-shot">
-            <a href="assets/payment-monitor-dashboard.png" class="sheet-link"><img src="assets/payment-monitor-dashboard.png" width="1600" height="1209" loading="lazy" decoding="async" alt="Daily dashboard: payments, approval rate, volume, alerts by rule and the list of flagged payments"></a>
-            <figcaption class="mono" data-i18n="p7.cap">Daily dashboard on synthetic data. <span class="cap-hint">Click to open full size.</span></figcaption>
-          </figure>
-        </div>
-        <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/payment-monitor" rel="noopener">github.com/Ethereall-Pluto/payment-monitor</a></footer>
-      </article>
-
-      <div class="project-grid">
-        <article class="project reveal">
-          <header class="project-head">
-            <h3 data-i18n="p11.h">Thermistor sensor: 3D model</h3>
-            <span class="tag mono" data-i18n="p11.tag">KiCad 9 / 3D</span>
-          </header>
-          <dl class="project-body pfields">
-            <div><dt data-i18n="d.task">Task</dt><dd data-i18n="p11.task">Build a 3D model of a 60 × 25 mm thermistor sensor board that existed only as Altium drawings in PDF. The board itself was designed by Yurii Boiko.</dd></div>
-            <div><dt data-i18n="d.part">My part</dt><dd data-i18n="p11.part">Extracted the outline, copper and drill marks from the vector PDF with PyMuPDF, so the geometry matches the drawing exactly. Assembled the board in KiCad 9 through the Python API, modelled the missing Hirose DF12 connector in CadQuery, and exported STEP for any CAD and GLB for web viewers.</dd></div>
-            <div><dt data-i18n="d.stack">Stack</dt><dd><ul class="chips"><li>KiCad 9</li><li>Python</li><li>PyMuPDF</li><li>CadQuery</li><li>STEP</li></ul></dd></div>
-          </dl>
-          <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/thermistor-sensor-3d" rel="noopener">github.com/Ethereall-Pluto/thermistor-sensor-3d</a></footer>
-        </article>
-        <article class="project reveal">
-          <header class="project-head">
-            <h3>Vacancy Sheets</h3>
-            <span class="tag mono" data-i18n="p5.tag">Google Sheets automation</span>
-          </header>
-          <dl class="project-body pfields">
-            <div><dt data-i18n="d.task">Task</dt><dd data-i18n="p5.task">Stop scrolling job boards every day: collect only new, relevant vacancies into a table I already use to track applications.</dd></div>
-            <div><dt data-i18n="d.part">My part</dt><dd data-i18n="p5.part">Built a tool that reads Djinni RSS feeds, filters them by keywords and stop words, and appends only new rows through the Sheets API. Status dropdown, ARRAYFORMULA columns and highlighting are created automatically, with formulas built for the sheet's locale (; in uk_UA, , in en_US). Tests use a fake worksheet and run offline.</dd></div>
-            <div><dt data-i18n="d.stack">Stack</dt><dd><ul class="chips"><li>Python</li><li>gspread</li><li>Sheets API</li><li>Babel</li><li>pytest</li><li>GitHub Actions</li></ul></dd></div>
-            <div><dt data-i18n="d.ex">Example</dt><dd><pre class="term" tabindex="0"><code><span class="cmd">python -m vacancy_sheets config.toml</span>
-
- 20 items  djinni.co/jobs/rss/?all_keywords=AutoCAD
- 20 items  djinni.co/jobs/rss/?primary_keyword=Python
-Added 4 new vacancies</code></pre></dd></div>
-          </dl>
-          <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/vacancy-sheets" rel="noopener">github.com/Ethereall-Pluto/vacancy-sheets</a></footer>
-        </article>
-
-        <article class="project reveal">
-          <header class="project-head">
-            <h3>Job Application Tracker API</h3>
-            <span class="tag mono">REST API</span>
-          </header>
-          <dl class="project-body pfields">
-            <div><dt data-i18n="d.task">Task</dt><dd data-i18n="p1.task">Keep track of job applications and flag the ones that need a follow-up: no reply after 7 days.</dd></div>
-            <div><dt data-i18n="d.part">My part</dt><dd data-i18n="p1.part">Built the API with validation, database access and the follow-up rule in separate layers. Tests run in GitHub Actions on every push, and the service ships as a Docker image.</dd></div>
-            <div><dt data-i18n="d.stack">Stack</dt><dd><ul class="chips"><li>Python</li><li>FastAPI</li><li>SQLite</li><li>Pydantic</li><li>pytest</li><li>Docker</li><li>GitHub Actions</li></ul></dd></div>
-            <div><dt data-i18n="d.ex">Example</dt><dd><pre class="term" tabindex="0"><code><span class="cmd">curl -X POST localhost:8000/applications \</span>
-<span class="cmd cont">  -H "content-type: application/json" \</span>
-<span class="cmd cont">  -d '{"company": "Acme", "position": "CAD Specialist",</span>
-<span class="cmd cont">       "source": "Djinni", "applied_on": "2026-10-20"}'</span>
-
-{"company": "Acme", "position": "CAD Specialist",
- "source": "Djinni", "applied_on": "2026-10-20",
- "id": 1, "status": "applied"}</code></pre></dd></div>
-          </dl>
-          <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/job-tracker-api" rel="noopener">github.com/Ethereall-Pluto/job-tracker-api</a></footer>
-        </article>
-
-        <article class="project reveal">
-          <header class="project-head">
-            <h3>Vacancy Analyzer</h3>
-            <span class="tag mono" data-i18n="p2.tag">CLI tool</span>
-          </header>
-          <dl class="project-body pfields">
-            <div><dt data-i18n="d.task">Task</dt><dd data-i18n="p2.task">Read a job posting and report how well it matches a skills profile: match score, missing skills, salary, red flags and stop keywords.</dd></div>
-            <div><dt data-i18n="d.part">My part</dt><dd data-i18n="p2.part">Built a command-line tool where the Claude API extracts requirements as structured output and deterministic, unit-tested Python makes the decision.</dd></div>
-            <div><dt data-i18n="d.stack">Stack</dt><dd><ul class="chips"><li>Python</li><li>Anthropic SDK</li><li>Structured outputs</li><li>Pydantic</li><li>pytest</li></ul></dd></div>
-            <div><dt data-i18n="d.ex">Example</dt><dd><pre class="term" tabindex="0"><code><span class="cmd">python -m analyzer examples/posting.txt \</span>
-<span class="cmd cont">  --profile examples/profile.json</span>
-
-Junior CAD Drafter (Electrical)
-Seniority: Junior | Remote: yes | Salary: $700–900
-
-Match score: 50%
-  Have:     AutoCAD, English
-  Missing:  Revit, Electrical Schematics
-  Bonus:    Python
-
-Warnings:
-  - Unpaid test task of 4-6 hours</code></pre></dd></div>
-          </dl>
-          <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/vacancy-analyzer" rel="noopener">github.com/Ethereall-Pluto/vacancy-analyzer</a></footer>
-        </article>
-
-        <article class="project reveal">
-          <header class="project-head">
-            <h3>PCB BOM Manager</h3>
-            <span class="tag mono" data-i18n="p3.tag">OOP utility</span>
-          </header>
-          <dl class="project-body pfields">
-            <div><dt data-i18n="d.task">Task</dt><dd data-i18n="p3.task">Manage the bill of materials of a circuit board.</dd></div>
-            <div><dt data-i18n="d.part">My part</dt><dd data-i18n="p3.part">Built an object-oriented tool that merges identical parts into BOM lines, prices a board for any batch size and exports the result to CSV. Money is counted in Decimal, and wrong input fails at once.</dd></div>
-            <div><dt data-i18n="d.stack">Stack</dt><dd><ul class="chips"><li>Python</li><li>OOP</li><li>Decimal</li><li>CSV</li><li>pytest</li></ul></dd></div>
-            <div><dt data-i18n="d.ex">Example</dt><dd><pre class="term" tabindex="0"><code><span class="cmd">python demo.py</span>
-
-100n     0603    x1  C2
-10k      0805    x2  R1 R2
-10u      0805    x1  C1
-330      0805    x1  R3
-LED red  0805    x1  D1
-NE555    SOIC-8  x1  U1
-Cost per board: 0.60
-Cost for 100 boards: 60.00
-Saved bom.csv</code></pre></dd></div>
-          </dl>
-          <footer class="project-foot"><a class="project-link" href="https://github.com/Ethereall-Pluto/pcb-bom-manager" rel="noopener">github.com/Ethereall-Pluto/pcb-bom-manager</a></footer>
-        </article>
-        <article class="project reveal">
-          <header class="project-head">
-            <h3 data-i18n="p8.h">Technical article: Minecraft resource packs</h3>
-            <span class="tag mono" data-i18n="p8.tag">Technical writing</span>
-          </header>
-          <dl class="project-body pfields">
-            <div><dt data-i18n="d.task">Task</dt><dd data-i18n="p8.task">Test assignment for a freelance copywriter role: a practical guide to installing and using resource packs in Minecraft. The client accepted it.</dd></div>
-            <div><dt data-i18n="d.part">My part</dt><dd data-i18n="p8.part">Started with a brief: the reader's main question, what to include and leave out, which facts to verify. Planned every section around the question it answers, then wrote the guide: Java, Bedrock, mobile and console, server setup through server.properties, safe download sources, a troubleshooting table and an FAQ.</dd></div>
-            <div><dt data-i18n="d.stack">Stack</dt><dd><ul class="chips"><li data-i18n="c.tw">Technical writing</li><li data-i18n="c.brief">Content brief</li><li>FAQ</li><li data-i18n="c.ts">Troubleshooting</li></ul></dd></div>
-          </dl>
-          <footer class="project-foot"><a class="project-link" href="assets/minecraft-resource-packs.pdf" data-i18n="p8.link">Read the article (PDF, 9 pages)</a></footer>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Experience and education -->
-  <section class="section" id="experience" aria-labelledby="experience-title">
-    <div class="wrap">
-      <div class="section-head"><span class="num mono">04</span><h2 id="experience-title" data-i18n="e.title">Experience and education</h2></div>
-
-      <div class="exp-grid">
-        <div class="reveal">
-          <h3 class="sub" data-i18n="nav.exp">Experience</h3>
-          <ol class="timeline">
-            <li>
-              <span class="when mono">2026</span>
-              <h4 data-i18n="e.0h">Personal projects</h4>
-              <p class="where" data-i18n="e.0o">Self-directed, open source on GitHub</p>
-              <p class="what" data-i18n="e.0p">Built 11 projects: a RISC-V toy module from play scenario to factory files, KiCad boards ready for manufacturing, an AI support agent in n8n with Claude, payment monitoring with SQL rules, an AutoCAD-to-ESKD parts list generator and Python tools with tests and CI.</p>
-            </li>
-            <li>
-              <span class="when mono" data-i18n="e.1w">2022 – 2024 / about 2 years, alongside studies</span>
-              <h4 data-i18n="e.1h">CAD Drafter / 3D Modeler</h4>
-              <p class="where" data-i18n="e.1o">Freelance</p>
-              <p class="what" data-i18n="e.1p">Delivered AutoCAD drawings and 3D models of simple parts for about 10 clients.</p>
-            </li>
-            <li>
-              <span class="when mono" data-i18n="e.2w">College project</span>
-              <h4 data-i18n="e.2h">Student records automation</h4>
-              <p class="where" data-i18n="e.2o">VSP FKISIT KNEU</p>
-              <p class="what" data-i18n="e.2p">Built a student records and grading system with scripts and Excel to systematize data and simplify access to academic statistics.</p>
-            </li>
-          </ol>
-        </div>
-
-        <div class="side reveal">
-          <div>
-            <h3 class="sub" data-i18n="e.edu">Education</h3>
-            <ol class="timeline">
-              <li>
-                <span class="when mono">2026</span>
-                <h4 data-i18n="e.3h">Professional junior bachelor, Electronics</h4>
-                <p class="where" data-i18n="e.3o">Specialty 171. Professional College of Information Systems and Technologies (FKISIT), Kyiv National Economic University named after Vadym Hetman</p>
-              </li>
-            </ol>
-          </div>
-          <div>
-            <h3 class="sub" data-i18n="tb.lang">Languages</h3>
-            <ul class="langs">
-              <li><span data-i18n="l.uk">Ukrainian</span><span data-i18n="l.nat">Native</span></li>
-              <li><span data-i18n="l.ru">Russian</span><span data-i18n="l.nat">Native</span></li>
-              <li><span data-i18n="l.en">English</span><span>B2</span></li>
-              <li><span data-i18n="l.de">German</span><span data-i18n="l.dev">A2, learning</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section class="section contact" id="contact" aria-labelledby="contact-title">
-    <div class="wrap">
-      <div class="section-head"><span class="num mono">05</span><h2 id="contact-title" data-i18n="nav.contact">Contact</h2></div>
-
-      <div class="contact-grid">
-        <div class="reveal">
-          <p class="cta" data-i18n="ct.cta">Have a routine to automate or a part to draw?</p>
-          <p class="lead" data-i18n="ct.lead">I am open to part-time and freelance projects in electronics, PCB design, CAD drafting and automation. Write to me and I will reply with how I would approach it.</p>
-          <div class="email-row">
-            <a class="btn primary" href="mailto:alexanderpokrischuk@gmail.com" data-i18n="ct.mail">Write an email</a>
-          <a class="btn" href="assets/Oleksandr_Pokryshchuk_Resume.pdf" data-i18n="b.cv">CV (PDF)</a>
-            <span class="addr" id="email-text">alexanderpokrischuk@gmail.com</span>
-            <button class="btn" id="copy-btn" type="button" data-i18n="ct.copy">Copy address</button>
-          </div>
-          <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
-        </div>
-
-        <ul class="links reveal" aria-label="Profiles">
-          <li><a href="https://t.me/WaSuper" rel="noopener"><span>Telegram</span><span class="handle">@WaSuper</span></a></li>
-          <li><a href="https://github.com/Ethereall-Pluto" rel="noopener"><span>GitHub</span><span class="handle">github.com/Ethereall-Pluto</span></a></li>
-          <li><a href="https://www.linkedin.com/in/oleksandr-pokryshchuk-4723ab3b6/" rel="noopener"><span>LinkedIn</span><span class="handle">in/oleksandr-pokryshchuk</span></a></li>
-          <li><a href="https://djinni.co/q/1cada6efc0/" rel="noopener"><span>Djinni</span><span class="handle">djinni.co/q/1cada6efc0</span></a></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-footer">
-  <div class="wrap mono">
-    <span>© <span id="year">2026</span> Oleksandr Pokryshchuk</span>
-    <span data-i18n="tb.locv">Lüdenscheid, Germany</span>
-  </div>
-</footer>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="js/board.js"></script>
-<script src="js/i18n.js"></script>
-<script src="js/main.js"></script>
-</body>
-</html>
+<section class="wrap split" id="faq"><h2>Questions</h2><div>
+<details><summary>Can I review the source files?</summary><p>Yes. The cases link to the repositories, including design files and reports. Check each repository’s licence before reuse.</p></details>
+<details><summary>Have the boards been built?</summary><p>Each case states its verification stage. A render or a clean design check does not confirm operation on hardware.</p></details>
+<details><summary>What should I send for a quote?</summary><p>A brief description, constraints, desired file formats and timing. For a drawing, include a sketch with key dimensions.</p></details>
+</div></section><section id="contact"><div class="wrap">
+<p class="label">Remote · Germany · Part-time &amp; freelance</p>
+<h2>Have a project in mind?</h2>
+<p>Send me the task, your deadline and the files you need. I’ll reply with an approach and questions about the scope.</p>
+<a class="ct-mail" href="mailto:alexanderpokrischuk@gmail.com">alexanderpokrischuk@gmail.com</a>
+<button hidden id="copy">Copy email</button><span id="feedback" role="status"></span>
+<div class="links"><a href="https://t.me/WaSuper">Telegram ↗</a><a href="https://github.com/Ethereall-Pluto">GitHub ↗</a>
+<a href="https://www.linkedin.com/in/oleksandr-pokryshchuk-4723ab3b6/">LinkedIn ↗</a>
+<a href="https://djinni.co/q/1cada6efc0/">Djinni ↗</a><a href="assets/Oleksandr_Pokryshchuk_Resume.pdf">English CV (PDF)</a></div>
+</div></section></main>
+<footer class="wrap"><span>© 2026 Oleksandr Pokryshchuk</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

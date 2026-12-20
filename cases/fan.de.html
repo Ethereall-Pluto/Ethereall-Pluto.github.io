@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analoge Lüftersteuerung | Oleksandr Pokryshchuk</title>
+<meta name="description" content="Ich habe sieben Fehler im Entwurf einer Lüftersteuerung für 5–12 V behoben. Die überarbeitete Platine besteht ERC und DRC.">
+<link rel="canonical" href="https://ethereall-pluto.github.io/cases/fan.de.html">
+<meta property="og:url" content="https://ethereall-pluto.github.io/cases/fan.de.html">
+<meta property="og:image" content="https://ethereall-pluto.github.io/assets/og.png">
+<meta property="og:title" content="Analoge Lüftersteuerung | Oleksandr Pokryshchuk">
+<meta property="og:description" content="Ich habe sieben Fehler im Entwurf einer Lüftersteuerung für 5–12 V behoben. Die überarbeitete Platine besteht ERC und DRC.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../styles.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..600&amp;family=TikTok+Sans:wdth,wght@100..125,300&amp;display=optional">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Oleksandr Pokryshchuk","jobTitle":"Junior-Entwickler für Elektronik und Automatisierung","sameAs":["https://github.com/Ethereall-Pluto","https://www.linkedin.com/in/oleksandr-pokryshchuk-4723ab3b6/"],"url":"https://ethereall-pluto.github.io/"}</script>
+<script defer src="../site.js"></script>
+<link rel="alternate" hreflang="en" href="https://ethereall-pluto.github.io/cases/fan.html">
+<link rel="alternate" hreflang="de" href="https://ethereall-pluto.github.io/cases/fan.de.html">
+<link rel="alternate" hreflang="x-default" href="https://ethereall-pluto.github.io/cases/fan.html">
+</head>
+<body>
+<a href="#main" class="skip">Zum Inhalt</a>
+<header><div class="wrap bar">
+<a class="brand" href="../index.de.html#opening"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="19" cy="6" r="4" fill="currentColor"/><rect x="11" y="12" width="7" height="14" rx="2" fill="currentColor"/><rect x="1" y="14" width="7" height="2.4" rx="1.2" fill="currentColor" opacity=".55"/><rect x="3" y="19.5" width="5" height="2.4" rx="1.2" fill="currentColor" opacity=".35"/></svg>O. Pokryshchuk</a>
+<button id="menu" aria-expanded="false" aria-controls="nav" hidden>Menü</button>
+<nav id="nav" aria-label="Hauptnavigation"><a href="../index.de.html#work">Projekte</a>
+<a href="../index.de.html#practice">Leistungen</a>
+<a href="../index.de.html#about">Über mich</a>
+<a href="../index.de.html#method">Ablauf</a>
+<a href="../index.de.html#contact">Kontakt</a></nav>
+<a class="lang" href="fan.html" lang="en" hreflang="en" aria-label="English">EN</a>
+<a class="cv" href="../assets/Oleksandr_Pokryshchuk_Resume.pdf" download>CV ↓</a>
+</div></header>
+<main id="main">
+<section class="wrap case"><a href="../index.de.html#work">← Alle Projekte</a>
+<p class="label">Überarbeitung meiner Abschlussarbeit</p><h1>Analoge Lüftersteuerung</h1><p>KiCad 9 · LM358 · Layoutprüfung</p>
+<div class="split"><div><h2>Aufgabe</h2><p>Einen Lüfter bei steigender Temperatur ab einer einstellbaren Schwelle einschalten, ohne Firmware.</p><h2>Mein Beitrag</h2><p>Ich habe meine Abschlussarbeit aus Altium in KiCad neu gezeichnet und die Schaltungsfunktion vor dem Routing der zweilagigen Platine überprüft.</p></div>
+<a href="../img/row-fan.jpg"><img src="../img/row-fan.jpg" srcset="../img/row-fan-sm.webp 480w, ../img/row-fan-md.webp 864w, ../img/row-fan.jpg 1600w" sizes="(max-width: 760px) 90vw, 620px" width="1600" height="1000" alt="KiCad-Ansicht der Platine für die Lüftersteuerung" loading="eager" decoding="async"></a></div>
+<div class="split"><div><h2>Technische Entscheidung</h2><p>Ursprünglich sank die Sensorspannung bei Erwärmung. Ich versetzte den NTC in den oberen Zweig des Spannungsteilers, erweiterte den Einstellbereich und ergänzte eine Mitkopplung mit 220 kΩ, um häufiges Schalten an der Schwelle zu vermeiden.</p><h2>Ergebnis und Grenzen</h2><p>Das Repository enthält Schaltplan, Layout, Gerber- und Bohrdaten, Stückliste, Bestückungsdaten und STEP-Modell. Alle Netze sind verbunden. Das thermische Verhalten muss noch am Gerät geprüft werden.</p></div>
+<a href="../img/step-schematic.jpg"><img src="../img/step-schematic.jpg"  width="1600" height="1000" alt="KiCad-Schaltplan der Lüftersteuerung" loading="lazy" decoding="async"></a></div>
+<section id="model" data-root="../">
+<h2>Die ursprüngliche Platine in 3D ansehen</h2>
+<p>Ursprünglicher Entwurf der Abschlussarbeit mit beispielhafter Bauteilanordnung. Die KiCad-Überarbeitung oben verwendet andere Werte.</p>
+<button id="load3d" hidden>3D-Modell laden</button>
+<p id="model-status" role="status"></p>
+<div id="board3d" hidden>
+<canvas id="board-canvas" role="img" aria-label="Lüftersteuerung im ursprünglichen Entwurf"></canvas>
+<div id="board-tip" hidden></div></div>
+<div id="controls" hidden><p>Zum Drehen ziehen. Bauteil auswählen, um seine Funktion zu sehen.</p>
+<button id="left">Nach links drehen</button> <button id="right">Nach rechts drehen</button> <button id="reset">Ansicht zurücksetzen</button>
+<details><summary>Bauteile</summary><ul id="parts"></ul></details></div>
+</section>
+<div class="links"><a class="primary" href="https://github.com/Ethereall-Pluto/fan-controller-kicad">Zum Repository ↗</a><a href="../index.de.html#contact">Projekt besprechen</a><a href="firefly.de.html">Weiter · Firefly →</a></div></section></main>
+<footer class="wrap"><span>© 2026 Oleksandr Pokryshchuk</span><a href="#main">Nach oben ↑</a></footer>
+</body></html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analog fan controller | Oleksandr Pokryshchuk</title>
+<meta name="description" content="I corrected seven design issues in a 5–12 V fan controller. The revised board passes ERC and DRC.">
+<link rel="canonical" href="https://ethereall-pluto.github.io/cases/fan.html">
+<meta property="og:url" content="https://ethereall-pluto.github.io/cases/fan.html">
+<meta property="og:image" content="https://ethereall-pluto.github.io/assets/og.png">
+<meta property="og:title" content="Analog fan controller | Oleksandr Pokryshchuk">
+<meta property="og:description" content="I corrected seven design issues in a 5–12 V fan controller. The revised board passes ERC and DRC.">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg">
+<link rel="stylesheet" href="../styles.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..600&amp;family=TikTok+Sans:wdth,wght@100..125,300&amp;display=optional">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Oleksandr Pokryshchuk","jobTitle":"Junior Electronics & Automation Engineer","sameAs":["https://github.com/Ethereall-Pluto","https://www.linkedin.com/in/oleksandr-pokryshchuk-4723ab3b6/"],"url":"https://ethereall-pluto.github.io/"}</script>
+<script defer src="../site.js"></script>
+<link rel="alternate" hreflang="en" href="https://ethereall-pluto.github.io/cases/fan.html">
+<link rel="alternate" hreflang="de" href="https://ethereall-pluto.github.io/cases/fan.de.html">
+<link rel="alternate" hreflang="x-default" href="https://ethereall-pluto.github.io/cases/fan.html">
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="../index.html#opening"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="19" cy="6" r="4" fill="currentColor"/><rect x="11" y="12" width="7" height="14" rx="2" fill="currentColor"/><rect x="1" y="14" width="7" height="2.4" rx="1.2" fill="currentColor" opacity=".55"/><rect x="3" y="19.5" width="5" height="2.4" rx="1.2" fill="currentColor" opacity=".35"/></svg>O. Pokryshchuk</a>
+<button id="menu" aria-expanded="false" aria-controls="nav" hidden>Menu</button>
+<nav id="nav" aria-label="Main"><a href="../index.html#work">Projects</a>
+<a href="../index.html#practice">Services</a>
+<a href="../index.html#about">About</a>
+<a href="../index.html#method">Process</a>
+<a href="../index.html#contact">Contact</a></nav>
+<a class="lang" href="fan.de.html" lang="de" hreflang="de" aria-label="Deutsch">DE</a>
+<a class="cv" href="../assets/Oleksandr_Pokryshchuk_Resume.pdf" download>CV ↓</a>
+</div></header>
+<main id="main">
+<section class="wrap case"><a href="../index.html#work">← All projects</a>
+<p class="label">Diploma redesign</p><h1>Analog fan controller</h1><p>KiCad 9 · LM358 · PCB review</p>
+<div class="split"><div><h2>The task</h2><p>Switch a cooling fan on as the temperature rises, with an adjustable threshold and no firmware.</p><h2>My role</h2><p>I redrew my Altium diploma project in KiCad and checked the circuit against its intended behaviour before routing the two-layer board.</p></div>
+<a href="../img/row-fan.jpg"><img src="../img/row-fan.jpg" srcset="../img/row-fan-sm.webp 480w, ../img/row-fan-md.webp 864w, ../img/row-fan.jpg 1600w" sizes="(max-width: 760px) 90vw, 620px" width="1600" height="1000" alt="3D view of the fan controller board in KiCad" loading="eager" decoding="async"></a></div>
+<div class="split"><div><h2>Design decision</h2><p>The original sensor voltage fell as the board warmed up. Moving the NTC to the top of the divider reversed that response. I widened the set-point range and added 220 kΩ feedback to prevent rapid switching near the threshold.</p><h2>Result &amp; limitations</h2><p>The repository includes the schematic, layout, Gerbers, drill files, BOM, placement data and STEP model. The reports show zero unconnected nets. Electrical checks do not establish thermal performance on hardware.</p></div>
+<a href="../img/step-schematic.jpg"><img src="../img/step-schematic.jpg"  width="1600" height="1000" alt="Fan controller schematic in KiCad" loading="lazy" decoding="async"></a></div>
+<section id="model" data-root="../">
+<h2>Explore the original board in 3D</h2>
+<p>Original diploma design · illustrative component placement. The KiCad revision above uses different values.</p>
+<button id="load3d" hidden>Load interactive model</button>
+<p id="model-status" role="status"></p>
+<div id="board3d" hidden>
+<canvas id="board-canvas" role="img" aria-label="Fan controller, original design"></canvas>
+<div id="board-tip" hidden></div></div>
+<div id="controls" hidden><p>Drag to rotate. Select a component to identify it.</p>
+<button id="left">Rotate left</button> <button id="right">Rotate right</button> <button id="reset">Reset view</button>
+<details><summary>Components</summary><ul id="parts"></ul></details></div>
+</section>
+<div class="links"><a class="primary" href="https://github.com/Ethereall-Pluto/fan-controller-kicad">View repository ↗</a><a href="../index.html#contact">Discuss a project</a><a href="firefly.html">Next case · Firefly →</a></div></section></main>
+<footer class="wrap"><span>© 2026 Oleksandr Pokryshchuk</span><a href="#main">Back to top ↑</a></footer>
+</body></html>

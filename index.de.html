@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oleksandr Pokryshchuk | Leiterplattenentwicklung und Automatisierung</title>
+<meta name="description" content="Elektronikentwicklung aus Lüdenscheid für Remote-Projekte. Leiterplatten, CAD-Modelle, Embedded-Software und Automatisierung mit Python.">
+<link rel="canonical" href="https://ethereall-pluto.github.io/index.de.html">
+<meta property="og:url" content="https://ethereall-pluto.github.io/index.de.html">
+<meta property="og:image" content="https://ethereall-pluto.github.io/assets/og.png">
+<meta property="og:title" content="Oleksandr Pokryshchuk | Leiterplattenentwicklung und Automatisierung">
+<meta property="og:description" content="Elektronikentwicklung aus Lüdenscheid für Remote-Projekte. Leiterplatten, CAD-Modelle, Embedded-Software und Automatisierung mit Python.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..600&amp;family=TikTok+Sans:wdth,wght@100..125,300&amp;display=optional">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Oleksandr Pokryshchuk","jobTitle":"Junior-Entwickler für Elektronik und Automatisierung","sameAs":["https://github.com/Ethereall-Pluto","https://www.linkedin.com/in/oleksandr-pokryshchuk-4723ab3b6/"],"url":"https://ethereall-pluto.github.io/"}</script>
+<script defer src="site.js"></script>
+<link rel="alternate" hreflang="en" href="https://ethereall-pluto.github.io/">
+<link rel="alternate" hreflang="de" href="https://ethereall-pluto.github.io/index.de.html">
+<link rel="alternate" hreflang="x-default" href="https://ethereall-pluto.github.io/">
+</head>
+<body>
+<a href="#main" class="skip">Zum Inhalt</a>
+<header><div class="wrap bar">
+<a class="brand" href="#opening"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="19" cy="6" r="4" fill="currentColor"/><rect x="11" y="12" width="7" height="14" rx="2" fill="currentColor"/><rect x="1" y="14" width="7" height="2.4" rx="1.2" fill="currentColor" opacity=".55"/><rect x="3" y="19.5" width="5" height="2.4" rx="1.2" fill="currentColor" opacity=".35"/></svg>O. Pokryshchuk</a>
+<button id="menu" aria-expanded="false" aria-controls="nav" hidden>Menü</button>
+<nav id="nav" aria-label="Hauptnavigation"><a href="#work">Projekte</a>
+<a href="#practice">Leistungen</a>
+<a href="#about">Über mich</a>
+<a href="#method">Ablauf</a>
+<a href="#contact">Kontakt</a></nav>
+<a class="lang" href="index.html" lang="en" hreflang="en" aria-label="English">EN</a>
+<a class="cv" href="assets/Oleksandr_Pokryshchuk_Resume.pdf" download>CV ↓</a>
+</div></header>
+<main id="main">
+<section class="wrap" id="opening">
+<p class="label"><i></i> Remote verfügbar · Lüdenscheid, Deutschland</p>
+<h1>Ich entwickle <img src="img/pill-fan.jpg" srcset="img/pill-fan-sm.webp 180w, img/pill-fan.jpg 600w" sizes="100px" width="600" height="210" alt="" loading="eager" decoding="async"> Elektronik<br><span>und automatisiere <img src="img/pill-pogo.jpg" srcset="img/pill-pogo-sm.webp 180w, img/pill-pogo.jpg 600w" sizes="100px" width="600" height="210" alt="" loading="eager" decoding="async"> technische Abläufe.</span></h1>
+<div class="intro"><p><strong>Oleksandr Pokryshchuk</strong> · Junior-Entwickler für Elektronik und Automatisierung</p>
+<p>Ich entwerfe Leiterplatten, programmiere Mikrocontroller in C und automatisiere wiederkehrende Aufgaben mit Python.</p></div>
+<div class="links"><a class="primary" href="#work">Projekte ansehen ↓</a><a href="assets/Oleksandr_Pokryshchuk_Resume.pdf" download>Lebenslauf (EN)</a><a href="#contact">Kontakt aufnehmen ↗</a></div>
+<dl class="stats"><div><dt>Freiberuflich im CAD-Bereich</dt><dd>2 Jahre</dd></div>
+<div><dt>CAD-Kunden</dt><dd>~10</dd></div>
+<div><dt>GitHub-Projekte</dt><dd>12</dd></div>
+<div><dt>Englisch</dt><dd>B2</dd></div></dl>
+</section>
+<section class="wrap" id="work">
+<h2>Ausgewählte Projekte</h2>
+<div id="filters" hidden role="group" aria-label="Alle Projekte filtern">
+<button data-filter="All" aria-pressed="true">Alle</button>
+<button data-filter="Electronics" aria-pressed="false">Elektronik</button>
+<button data-filter="CAD" aria-pressed="false">CAD</button>
+<button data-filter="Automation" aria-pressed="false">Automatisierung</button>
+<button data-filter="Writing" aria-pressed="false">Fachtexte</button>
+<a href="#lab" id="more-link">Weitere Arbeiten ↓</a></div>
+<p role="status" id="count"></p>
+<article data-category="Electronics">
+<div><p class="label">Überarbeitung meiner Abschlussarbeit</p>
+<h3><a href="cases/fan.de.html">Fan ↗</a></h3>
+<strong>Analoge Lüftersteuerung</strong><p>Ich habe sieben Fehler im Entwurf einer Lüftersteuerung für 5–12 V behoben. Die überarbeitete Platine besteht ERC und DRC.</p>
+<small>KiCad 9 · LM358 · Layoutprüfung</small><div class="links"><a href="cases/fan.de.html">Zum Projekt Fan</a><a href="cases/fan.de.html#model">3D-Modell ansehen</a><a href="https://github.com/Ethereall-Pluto/fan-controller-kicad" aria-label="Fan auf GitHub">GitHub ↗</a></div></div>
+<a class="visual" href="cases/fan.de.html" tabindex="-1" aria-hidden="true"><img src="img/row-fan.jpg" srcset="img/row-fan-sm.webp 480w, img/row-fan-md.webp 864w, img/row-fan.jpg 1600w" sizes="(max-width: 760px) 90vw, 430px" width="1600" height="1000" alt="KiCad-Ansicht der Platine für die Lüftersteuerung" loading="lazy" decoding="async"></a></article>
+<article data-category="Electronics">
+<div><p class="label">Revision A · noch nicht gefertigt</p>
+<h3><a href="cases/firefly.de.html">Firefly ↗</a></h3>
+<strong>Interaktives Spielzeugmodul</strong><p>Für ein Licht- und Tonspiel habe ich eine 30 × 30 mm große Platine entworfen und rund 1,6 KB Firmware geschrieben.</p>
+<small>Embedded C · KiCad · RISC-V</small><div class="links"><a href="cases/firefly.de.html">Zum Projekt Firefly</a><a href="https://github.com/Ethereall-Pluto/svetlyachok-toy-module" aria-label="Firefly auf GitHub">GitHub ↗</a></div></div>
+<a class="visual" href="cases/firefly.de.html" tabindex="-1" aria-hidden="true"><img src="img/row-firefly.jpg" srcset="img/row-firefly-sm.webp 480w, img/row-firefly-md.webp 864w, img/row-firefly.jpg 1400w" sizes="(max-width: 760px) 90vw, 430px" width="1400" height="875" alt="Spielzeug mit integrierter Platine, in Blender gerendert" loading="lazy" decoding="async"></a></article>
+<article data-category="CAD">
+<div><p class="label">Bewerbungsaufgabe · Simulation</p>
+<h3><a href="cases/pogo.de.html">Pogo ↗</a></h3>
+<strong>Magnetischer Steckverbinder</strong><p>Ich habe zwei Varianten verglichen. Bei 50.000 Stück liegen die geschätzten Materialkosten der günstigeren Variante bei 0,27 US-Dollar pro Stück.</p>
+<small>CadQuery · Python · STEP</small><div class="links"><a href="cases/pogo.de.html">Zum Projekt Pogo</a><a href="https://github.com/Ethereall-Pluto/magnetic-pogo-connector" aria-label="Pogo auf GitHub">GitHub ↗</a></div></div>
+<a class="visual" href="cases/pogo.de.html" tabindex="-1" aria-hidden="true"><img src="img/row-pogo.jpg" srcset="img/row-pogo-sm.webp 480w, img/row-pogo-md.webp 864w, img/row-pogo.jpg 1600w" sizes="(max-width: 760px) 90vw, 430px" width="1600" height="1000" alt="Magnetischer Steckverbinder mit Federkontakten im transparenten Gehäuse" loading="lazy" decoding="async"></a></article>
+<article data-category="Electronics">
+<div><p class="label">Platinenlayout · Flugtest steht aus</p>
+<h3><a href="cases/drone.de.html">Drone ↗</a></h3>
+<strong>Leiterplatte als Drohnenrahmen</strong><p>Meine quadratische Platine mit 98,6 mm Kantenlänge dient zugleich als Rahmen einer Drohne mit vier Motoren.</p>
+<small>ESP32 · KiCad · FR-4</small><div class="links"><a href="cases/drone.de.html">Zum Projekt Drone</a><a href="https://github.com/Ethereall-Pluto/flix-drone-pcb-frame" aria-label="Drone auf GitHub">GitHub ↗</a></div></div>
+<a class="visual" href="cases/drone.de.html" tabindex="-1" aria-hidden="true"><img src="img/row-drone.jpg" srcset="img/row-drone-sm.webp 480w, img/row-drone-md.webp 864w, img/row-drone.jpg 1600w" sizes="(max-width: 760px) 90vw, 430px" width="1600" height="1000" alt="Drohnenrahmen mit Modulen, Motoren und Propellern" loading="lazy" decoding="async"></a></article>
+<article data-category="Automation">
+<div><p class="label">Demo-Shop</p>
+<h3><a href="cases/agent.de.html">Agent ↗</a></h3>
+<strong>Telegram-Kundensupport</strong><p>Mein FAQ-Assistent übergibt Fragen zu Bestellungen an das Supportteam und erstellt täglich einen Bericht.</p>
+<small>n8n · Claude · Google Sheets</small><div class="links"><a href="cases/agent.de.html">Zum Projekt Agent</a><a href="https://github.com/Ethereall-Pluto/support-agent-n8n" aria-label="Agent auf GitHub">GitHub ↗</a></div></div>
+<a class="visual" href="cases/agent.de.html" tabindex="-1" aria-hidden="true"><img src="img/row-agent.jpg" srcset="img/row-agent-sm.webp 480w, img/row-agent-md.webp 864w, img/row-agent.jpg 1600w" sizes="(max-width: 760px) 90vw, 430px" width="1600" height="1000" alt="Ablauf des Kundensupports in n8n" loading="lazy" decoding="async"></a></article>
+</section>
+<section class="dark" id="practice"><div class="wrap"><h2>Zusammenarbeit</h2>
+<p>Ich übernehme einzelne Aufträge und arbeite in Teilzeit. Umfang, Honorar und Termin klären wir vorab.</p>
+<div class="grid"><div><small>01 / Leistung</small><h3>Leiterplattenentwicklung</h3><p>Schaltpläne, zweilagige Layouts sowie ERC- und DRC-Prüfungen in KiCad oder Altium.</p><strong>Gerber-Dateien, Stücklisten und Bestückungsdaten</strong>
+<a href="mailto:alexanderpokrischuk@gmail.com?subject=Anfrage%20zur%20Entwicklung%3A%20Leiterplatte&amp;body=Projektbeschreibung%3A%0D%0AAbmessungen%2C%20Versorgungsspannung%20und%20Schnittstellen%3A%0D%0ATermin%3A%0D%0ABudget%3A">Platine besprechen ↗</a></div>
+<div><small>02 / Leistung</small><h3>CAD und Zeichnungen</h3><p>Aus Skizzen oder Vorgaben erstelle ich AutoCAD-Zeichnungen und parametrische Modelle in CadQuery.</p><strong>DXF-Zeichnungen, STEP-Modelle und Stücklisten</strong>
+<a href="mailto:alexanderpokrischuk@gmail.com?subject=Anfrage%20zur%20Entwicklung%3A%20CAD-Zeichnung&amp;body=Projektbeschreibung%3A%0D%0AMa%C3%9Fe%2C%20Toleranzen%20und%20Dateiformate%3A%0D%0ATermin%3A%0D%0ABudget%3A">Zeichnung anfragen ↗</a></div>
+<div><small>03 / Leistung</small><h3>Automatisierung</h3><p>Python-Tools, SQL-Berichte und n8n-Workflows für wiederkehrende Aufgaben.</p><strong>Skripte, Workflow-Exporte und Anleitungen</strong>
+<a href="mailto:alexanderpokrischuk@gmail.com?subject=Anfrage%20zur%20Entwicklung%3A%20Automatisierung&amp;body=Projektbeschreibung%3A%0D%0ADatenquellen%2C%20Werkzeuge%20und%20gew%C3%BCnschte%20Ausgabe%3A%0D%0ATermin%3A%0D%0ABudget%3A">Aufgabe automatisieren ↗</a></div></div></div></section>
+<section class="wrap split" id="about"><div><h2>Über mich</h2></div><div>
+<p>Ich bin Oleksandr, komme aus der Ukraine und lebe in Deutschland. Nach meiner Ausbildung im Bereich Elektronik verbinde ich Hardwareentwicklung mit Programmierung. Mit einem meiner Python-Tools lassen sich Bauteile direkt aus DXF-Dateien auslesen.</p>
+<h3>2022–2024 · Freiberufliche CAD-Arbeit</h3><p>Neben dem Studium habe ich für rund zehn Kunden AutoCAD-Zeichnungen und 3D-Modelle einfacher Bauteile erstellt.</p>
+<h3>2026 · Elektronik</h3><p>Professional Junior Bachelor in Elektronik am Professional College of Information Systems and Technologies der Nationalen Wirtschaftsuniversität Kyjiw. In meiner Abschlussarbeit entwickelte ich eine analoge Lüftersteuerung.</p>
+<h3>Sprachen</h3><p>Ukrainisch und Russisch (Muttersprachen), Englisch B2, Deutsch A2 (im Aufbau).</p></div></section>
+<section id="method" class="wrap"><h2>Von der Idee bis zu den Fertigungsdaten</h2>
+<img src="img/band-boards.jpg"  width="2400" height="200" alt="Sensor, Lüftersteuerung, Steckverbinder und Drohnenrahmen" loading="lazy" decoding="async">
+<div class="grid"><div><h3>01 / Anforderungen</h3><p>Abmessungen, Leistungsbedarf, Schnittstellen und Kostenziel festlegen.</p></div>
+<div><h3>02 / Schaltung</h3><p>Bauteile auswählen, Schaltplan erstellen und Schutzschaltungen sowie Startverhalten prüfen.</p></div>
+<div><h3>03 / Layout</h3><p>Leiterbahnen verlegen, Abstände prüfen und die Baugruppe in 3D kontrollieren.</p></div>
+<div><h3>04 / Übergabe</h3><p>Fertigungsdaten, Stückliste und Bestückungsdaten exportieren und offene Prüfungen am Prototyp dokumentieren.</p></div></div></section>
+<section class="dark" id="lab"><div class="wrap"><h2>Weitere Projekte</h2><a href="#work">Filter ändern ↑</a>
+<div class="grid"><a data-category="CAD" href="https://github.com/Ethereall-Pluto/eskd-bom"><img src="img/lab-eskd.jpg" srcset="img/lab-eskd-sm.webp 480w, img/lab-eskd.jpg 800w" sizes="(max-width: 760px) 42vw, 260px" width="800" height="880" alt="ESKD-Stückliste auf zwei A4-Seiten" loading="lazy" decoding="async"><h3>ESKD-Stückliste ↗</h3><p>DXF-Schaltpläne in Stücklisten und Tabellen umwandeln.</p></a>
+<a data-category="Automation" href="https://github.com/Ethereall-Pluto/payment-monitor"><img src="img/lab-payments.jpg" srcset="img/lab-payments-sm.webp 480w, img/lab-payments.jpg 800w" sizes="(max-width: 760px) 42vw, 260px" width="800" height="1000" alt="Zahlungsübersicht mit synthetischen Daten" loading="lazy" decoding="async"><h3>Zahlungsmonitor ↗</h3><p>Fünf SQL-Regeln markieren auffällige Zahlungen in synthetischen Testdaten.</p></a>
+<a data-category="CAD" href="https://github.com/Ethereall-Pluto/thermistor-sensor-3d"><img src="img/lab-thermistor.jpg" srcset="img/lab-thermistor-sm.webp 480w, img/lab-thermistor.jpg 800w" sizes="(max-width: 760px) 42vw, 260px" width="800" height="1000" alt="3D-Modell der Sensorplatine" loading="lazy" decoding="async"><h3>Thermistorplatine ↗</h3><p>Eine Sensorplatine nach PDF-Vorlage in 3D rekonstruieren.</p></a>
+<a data-category="Automation" href="https://github.com/Ethereall-Pluto/vacancy-sheets"><img src="img/lab-vacancies.jpg" srcset="img/lab-vacancies-sm.webp 480w, img/lab-vacancies.jpg 800w" sizes="(max-width: 760px) 42vw, 260px" width="800" height="880" alt="Datenfluss und Befehle von Vacancy Sheets" loading="lazy" decoding="async"><h3>Vacancy Sheets ↗</h3><p>Stellenangebote aus RSS-Feeds in Google Sheets sammeln.</p></a>
+<a data-category="Automation" href="https://github.com/Ethereall-Pluto/vacancy-analyzer"><img src="img/lab-analyzer.jpg" srcset="img/lab-analyzer-sm.webp 480w, img/lab-analyzer.jpg 800w" sizes="(max-width: 760px) 42vw, 260px" width="800" height="1000" alt="Beispielbericht aus Vacancy Analyzer" loading="lazy" decoding="async"><h3>Vacancy Analyzer ↗</h3><p>Claude liest Anforderungen aus Stellenanzeigen aus. Python bewertet die Übereinstimmung.</p></a>
+<a data-category="Electronics" href="https://github.com/Ethereall-Pluto/pcb-bom-manager"><img src="img/lab-bom.jpg" srcset="img/lab-bom-sm.webp 480w, img/lab-bom.jpg 800w" sizes="(max-width: 760px) 42vw, 260px" width="800" height="1000" alt="Beispielausgabe des PCB BOM Managers" loading="lazy" decoding="async"><h3>PCB BOM Manager ↗</h3><p>Bauteilkosten für verschiedene Losgrößen schätzen.</p></a>
+<a data-category="Automation" href="https://github.com/Ethereall-Pluto/job-tracker-api"><img src="img/lab-jobs.jpg" srcset="img/lab-jobs-sm.webp 480w, img/lab-jobs.jpg 800w" sizes="(max-width: 760px) 42vw, 260px" width="800" height="880" alt="Beispielanfrage an die Job-Tracker-API" loading="lazy" decoding="async"><h3>Bewerbungs-API ↗</h3><p>Bewerbungen finden, die seit sieben Tagen unbeantwortet sind.</p></a>
+<a data-category="Writing" href="assets/minecraft-resource-packs.pdf"><img src="img/lab-article.jpg" srcset="img/lab-article-sm.webp 480w, img/lab-article.jpg 800w" sizes="(max-width: 760px) 42vw, 260px" width="800" height="1000" alt="Erste Seite des Artikels über Minecraft-Ressourcenpakete" loading="lazy" decoding="async"><h3>Technische Redaktion ↗</h3><p>Fachartikel über Minecraft-Ressourcenpakete im Kundenauftrag (PDF).</p></a></div></div></section>
+
+<section class="wrap split" id="faq"><h2>Häufige Fragen</h2><div>
+<details><summary>Kann ich die Projektdateien einsehen?</summary><p>Ja. Die Projektseiten verlinken auf die Repositories mit Entwürfen und Prüfberichten. Bitte vor der Weiterverwendung die jeweilige Lizenz beachten.</p></details>
+<details><summary>Wurden die Platinen schon gefertigt?</summary><p>Auf jeder Projektseite steht der Prüfstand. Eine 3D-Ansicht und ein fehlerfreier Layoutcheck belegen noch keine Funktion am realen Gerät.</p></details>
+<details><summary>Was brauchen Sie für ein Angebot?</summary><p>Eine kurze Beschreibung, die Anforderungen, gewünschte Dateiformate und den Zeitrahmen. Für Zeichnungen hilft eine Skizze mit den wichtigsten Maßen.</p></details>
+</div></section><section id="contact"><div class="wrap">
+<p class="label">Remote · Deutschland · Teilzeit und freiberuflich</p>
+<h2>Sie planen ein Projekt?</h2>
+<p>Schreiben Sie mir, was Sie brauchen, bis wann und in welchen Dateiformaten. Ich melde mich mit einem Vorschlag zum Vorgehen und kläre offene Fragen.</p>
+<a class="ct-mail" href="mailto:alexanderpokrischuk@gmail.com">alexanderpokrischuk@gmail.com</a>
+<button hidden id="copy">E-Mail kopieren</button><span id="feedback" role="status"></span>
+<div class="links"><a href="https://t.me/WaSuper">Telegram ↗</a><a href="https://github.com/Ethereall-Pluto">GitHub ↗</a>
+<a href="https://www.linkedin.com/in/oleksandr-pokryshchuk-4723ab3b6/">LinkedIn ↗</a>
+<a href="https://djinni.co/q/1cada6efc0/">Djinni ↗</a><a href="assets/Oleksandr_Pokryshchuk_Resume.pdf">Lebenslauf auf Englisch (PDF)</a></div>
+</div></section></main>
+<footer class="wrap"><span>© 2026 Oleksandr Pokryshchuk</span><a href="#main">Nach oben ↑</a></footer>
+</body></html>
