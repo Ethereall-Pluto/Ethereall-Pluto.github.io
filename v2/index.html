@@ -702,7 +702,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
 <style>
 .wk-link { color: inherit; text-decoration: none; }
 .wk-link:hover, .wk-link:focus-visible { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .12em; }
-.lb-real { object-fit: contain !important; background: #fff; width: 100% !important; margin-left: 0 !important; translate: none !important; transform: none !important; }
+.lb-real { width: 100% !important; margin-left: 0 !important; translate: none !important; transform: none !important; }
 .ct-links { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--color-3); }
 .ct-links li { border-bottom: 1px solid color-mix(in srgb, var(--color-3) 25%, transparent); }
 .ct-links a { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 18px 0; color: inherit; text-decoration: none; }
@@ -745,10 +745,10 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   <div class="op-about">
     <div class="op-about__inner">
       <div class="op-star-cell"><svg class="op-star" viewBox="0 0 40 40" aria-hidden="true"><path fill="currentColor" d="M20.00 0.00L22.94 10.96L31.76 3.82L27.69 14.42L39.02 13.82L29.50 20.00L39.02 26.18L27.69 25.58L31.76 36.18L22.94 29.04L20.00 40.00L17.06 29.04L8.24 36.18L12.31 25.58L0.98 26.18L10.50 20.00L0.98 13.82L12.31 14.42L8.24 3.82L17.06 10.96Z"/></svg></div>
-      <h1 class="m-text-4 op-statement" id="opening-title">I take <span class="m-pill"><img src="img/fan-3d.jpg" alt="" width="1568" height="1064"></span> hardware from idea to factory <span class="op-quiet">files: PCBs in KiCad and Altium, CAD models with <span class="m-pill"><img src="img/pogo-exploded.jpg" alt="" width="1600" height="1000"></span> simulations, documents to standard, and Python that automates the routine.</span></h1>
+      <h1 class="m-text-4 op-statement" id="opening-title">I take <span class="m-pill"><img src="img/pill-fan.jpg" alt="" width="600" height="210"></span> hardware from idea to factory <span class="op-quiet">files: PCBs in KiCad and Altium, CAD models with <span class="m-pill"><img src="img/pill-pogo.jpg" alt="" width="600" height="210"></span> simulations, documents to standard, and Python that automates the routine.</span></h1>
       <p class="m-text-2 op-note">Electronics graduate, 2026, based in Lüdenscheid, Germany. Eleven open projects on GitHub, from a RISC-V toy module to SQL payment monitoring.</p>
       <div class="op-actions">
-          <a class="m-btn" href="#contact"><span class="m-btn__streak"><img src="img/fan-3d.jpg" alt="Fan controller board in KiCad 3D view" width="1568" height="1064"></span><span class="m-btn__label">Get in touch</span></a>
+          <a class="m-btn" href="#contact"><span class="m-btn__streak"><img src="img/pill-fan.jpg" alt="Fan controller board in KiCad 3D view" width="600" height="210"></span><span class="m-btn__label">Get in touch</span></a>
           <a class="m-link" href="#work">See projects</a> <a class="m-link" href="../assets/Oleksandr_Pokryshchuk_Resume.pdf">CV (PDF)</a>
         </div>
     </div>
@@ -766,7 +766,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       </div>
     </article>
     <article class="pr-card m-surface-3" data-8b-box="practice-card" style="--practice-article-pr-card-translate-from: 60vw; --practice-article-pr-card-rotate-from: 8deg">
-      <img class="m-surface-3__img" src="img/pogo-exploded.jpg" alt="Exploded view of the magnetic pogo connector" width="1600" height="1000">
+      <img class="m-surface-3__img" src="img/card-cad.jpg" alt="Exploded view of the magnetic pogo connector" width="1200" height="900">
       <div class="m-surface-3__body">
         <span class="m-badge-2">CAD</span>
         <div class="pr-foot">
@@ -777,7 +777,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       </div>
     </article>
     <article class="pr-card m-surface-3" data-8b-box="practice-card" style="--practice-article-pr-card-translate-from: -60vw; --practice-article-pr-card-rotate-from: -8deg">
-      <img class="m-surface-3__img" src="img/agent-workflow.jpg" alt="AI support agent workflow in n8n" width="1600" height="785">
+      <img class="m-surface-3__img" src="img/card-ai.jpg" alt="AI support agent workflow in n8n" width="1200" height="900">
       <div class="m-surface-3__body">
         <span class="m-badge-2">AI</span>
         <div class="pr-foot">
@@ -808,27 +808,27 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       <article class="wk-row">
         <h3 class="m-text-6 wk-title"><a href="https://github.com/Ethereall-Pluto/svetlyachok-toy-module" class="wk-link">Firefly</a></h3>
         <p class="m-text-2 wk-meta"><span>RISC-V toy module</span><span>NPI / DFM</span><span>2026</span></p>
-        <figure class="wk-shot"><img src="../assets/svetlyachok.jpg" alt="Firefly toy concept with the board inside, Blender render" width="1400" height="875" loading="lazy"></figure>
+        <figure class="wk-shot"><img src="img/row-firefly.jpg" alt="Firefly toy concept with the board inside, Blender render" width="1400" height="875" loading="lazy"></figure>
       </article>
       <article class="wk-row">
         <h3 class="m-text-6 wk-title"><a href="https://github.com/Ethereall-Pluto/magnetic-pogo-connector" class="wk-link">Pogo</a></h3>
         <p class="m-text-2 wk-meta"><span>Toy connector</span><span>CAD + simulation</span><span>2026</span></p>
-        <figure class="wk-shot"><img src="../assets/magnetic-connector.jpg" alt="Magnetic pogo connector: magnets and pogo pins in a translucent housing" width="1400" height="875" loading="lazy"></figure>
+        <figure class="wk-shot"><img src="img/row-pogo.jpg" alt="Magnetic pogo connector: magnets and pogo pins in a translucent housing" width="1600" height="1000" loading="lazy"></figure>
       </article>
       <article class="wk-row">
         <h3 class="m-text-6 wk-title"><a href="https://github.com/Ethereall-Pluto/fan-controller-kicad" class="wk-link">Fan</a></h3>
         <p class="m-text-2 wk-meta"><span>Fan controller PCB</span><span>KiCad 9 redesign</span><span>2026</span></p>
-        <figure class="wk-shot"><img src="../assets/fan-controller-kicad.jpg" alt="3D view of the fan controller board in KiCad" width="1400" height="950" loading="lazy"></figure>
+        <figure class="wk-shot"><img src="img/row-fan.jpg" alt="3D view of the fan controller board in KiCad" width="1600" height="1000" loading="lazy"></figure>
       </article>
       <article class="wk-row">
         <h3 class="m-text-6 wk-title"><a href="https://github.com/Ethereall-Pluto/flix-drone-pcb-frame" class="wk-link">Drone</a></h3>
         <p class="m-text-2 wk-meta"><span>Micro-drone PCB frame</span><span>ESP32</span><span>2026</span></p>
-        <figure class="wk-shot"><img src="../assets/flix-drone-frame.jpg" alt="Micro-drone PCB frame with modules, motors and props" width="1400" height="1020" loading="lazy"></figure>
+        <figure class="wk-shot"><img src="img/row-drone.jpg" alt="Micro-drone PCB frame with modules, motors and props" width="1600" height="1000" loading="lazy"></figure>
       </article>
       <article class="wk-row">
         <h3 class="m-text-6 wk-title"><a href="https://github.com/Ethereall-Pluto/support-agent-n8n" class="wk-link">Agent</a></h3>
         <p class="m-text-2 wk-meta"><span>AI support agent</span><span>n8n + Claude</span><span>2026</span></p>
-        <figure class="wk-shot"><img src="../assets/support-agent-workflow.png" alt="AI support agent workflow in n8n" width="1600" height="785" loading="lazy"></figure>
+        <figure class="wk-shot"><img src="img/row-agent.jpg" alt="AI support agent workflow in n8n" width="1600" height="1000" loading="lazy"></figure>
       </article>
     </div>
   </div>
@@ -867,19 +867,19 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       <span class="mt-playhead" aria-hidden="true"></span>
       <ol class="mt-track" data-8b-items data-8b-box="method-track@section">
         <li class="mt-step">
-          <figure class="mt-shot"><img src="img/firefly-hero.jpg" alt="Firefly toy concept render" width="1600" height="1000" loading="lazy"></figure>
+          <figure class="mt-shot"><img src="img/step-scenario.jpg" alt="Firefly toy, exploded concept render" width="1600" height="1000" loading="lazy"></figure>
           <div class="mt-text"><span class="m-badge mt-num">01</span><h3 class="m-text-5">Scenario</h3><p class="m-text-2">Start with what the device must do and the limits: cost, battery life, safety standards.</p></div>
         </li>
         <li class="mt-step">
-          <figure class="mt-shot"><img src="img/fan-schematic.jpg" alt="Fan controller schematic in KiCad" width="1600" height="1132" loading="lazy"></figure>
+          <figure class="mt-shot"><img src="img/step-schematic.jpg" alt="Fan controller schematic in KiCad" width="1600" height="1000" loading="lazy"></figure>
           <div class="mt-text"><span class="m-badge mt-num">02</span><h3 class="m-text-5">Schematic</h3><p class="m-text-2">Choose the parts and draw the circuit, checking currents, protection and boot states.</p></div>
         </li>
         <li class="mt-step">
-          <figure class="mt-shot"><img src="img/drone-pcb-top.jpg" alt="Micro-drone frame PCB layout" width="1300" height="1300" loading="lazy"></figure>
+          <figure class="mt-shot"><img src="img/step-board.jpg" alt="Micro-drone frame PCB layout" width="1600" height="1000" loading="lazy"></figure>
           <div class="mt-text"><span class="m-badge mt-num">03</span><h3 class="m-text-5">Board</h3><p class="m-text-2">Lay out the PCB in KiCad, run ERC and DRC, and render the assembly in 3D.</p></div>
         </li>
         <li class="mt-step">
-          <figure class="mt-shot"><img src="img/fan-pcb-top.jpg" alt="Fan controller PCB top layer, ready for fabrication" width="1400" height="896" loading="lazy"></figure>
+          <figure class="mt-shot"><img src="img/step-files.jpg" alt="Fan controller PCB top layer, ready for fabrication" width="1600" height="1000" loading="lazy"></figure>
           <div class="mt-text"><span class="m-badge mt-num">04</span><h3 class="m-text-5">Files</h3><p class="m-text-2">Gerber, BOM, pick-and-place and documents ready for JLCPCB or PCBWay.</p></div>
         </li>
       </ol>
@@ -891,17 +891,17 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   <h2 id="voices-title" class="sr-only">How I work</h2>
   <div class="wrap vo-grid">
     <figure class="vo-main">
-      <blockquote class="m-text-4 vo-quote" data-8b-motion="brake"><p>“If a task comes back a second time, <span class="m-pill" data-8b-motion="streak" data-8b-enter="92%"><img src="img/drone-3d-iso.jpg" alt="" width="1600" height="1166"></span> it gets <span class="vo-quiet">a script, a table or a tool.</span>”</p></blockquote>
+      <blockquote class="m-text-4 vo-quote" data-8b-motion="brake"><p>“If a task comes back a second time, <span class="m-pill" data-8b-motion="streak" data-8b-enter="92%"><img src="img/pill-drone.jpg" alt="" width="600" height="210"></span> it gets <span class="vo-quiet">a script, a table or a tool.</span>”</p></blockquote>
       <figcaption class="m-text-2">Principle A: automate what repeats</figcaption>
     </figure>
     <ul class="vo-more" data-8b-items>
       <li class="vo-small m-surface-2" data-8b-motion="brake">
         <blockquote><p>“In my Vacancy Analyzer the Claude API only pulls structured data. Tested Python makes the decision.”</p></blockquote>
-        <div class="vo-by"><span class="vo-face"><img src="img/pogo-mated.jpg" alt="Mated pair of pogo connectors" width="1600" height="1000" loading="lazy" data-8b-motion="drift"></span><p class="m-text-2">Principle B: code decides</p></div>
+        <div class="vo-by"><span class="vo-face"><img src="img/quote-pogo.jpg" alt="Mated pair of pogo connectors" width="400" height="320" loading="lazy" data-8b-motion="drift"></span><p class="m-text-2">Principle B: code decides</p></div>
       </li>
       <li class="vo-small m-surface" data-8b-motion="brake">
         <blockquote><p>“Drawings follow ESKD and DSTU, so another engineer can pick them up.”</p></blockquote>
-        <div class="vo-by"><span class="vo-face"><img src="../assets/eskd-parts-list.png" alt="ESKD parts list sheets" width="1428" height="960" loading="lazy" data-8b-motion="drift"></span><p class="m-text-7">Principle C: document to standard</p></div>
+        <div class="vo-by"><span class="vo-face"><img src="img/quote-eskd.jpg" alt="ESKD parts list sheet" width="400" height="320" loading="lazy" data-8b-motion="drift"></span><p class="m-text-7">Principle C: document to standard</p></div>
       </li>
     </ul>
   </div>
@@ -913,12 +913,12 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       <h2 id="studio-title" class="m-text-3" data-8b-motion="brake">The toolbox</h2>
       <p class="m-text">The tools I use every week, from the schematic editor to the automation server.</p>
     </div>
-    <figure class="st-room"><img class="st-room__img" src="img/firefly-hero.jpg" alt="Firefly toy concept render" width="1600" height="1000" loading="lazy"><div class="st-ground" aria-hidden="true"></div><div class="st-col" aria-hidden="true" style="--i: 0; --studio-shift: -150px; --studio-shift-phone: -70px; clip-path: inset(0% 75.00% 0% 0.00%)"><img class="st-col__img" src="img/firefly-hero.jpg" alt="Firefly toy concept render" width="1600" height="1000" loading="lazy"></div><div class="st-col" aria-hidden="true" style="--i: 1; --studio-shift: 90px; --studio-shift-phone: 45px; clip-path: inset(0% 50.00% 0% 25.00%)"><img class="st-col__img" src="img/firefly-hero.jpg" alt="Firefly toy concept render" width="1600" height="1000" loading="lazy"></div><div class="st-col" aria-hidden="true" style="--i: 2; --studio-shift: -70px; --studio-shift-phone: -35px; clip-path: inset(0% 25.00% 0% 50.00%)"><img class="st-col__img" src="img/firefly-hero.jpg" alt="Firefly toy concept render" width="1600" height="1000" loading="lazy"></div><div class="st-col" aria-hidden="true" style="--i: 3; --studio-shift: 170px; --studio-shift-phone: 85px; clip-path: inset(0% 0.00% 0% 75.00%)"><img class="st-col__img" src="img/firefly-hero.jpg" alt="Firefly toy concept render" width="1600" height="1000" loading="lazy"></div></figure>
+    <figure class="st-room"><img class="st-room__img" src="img/room-fan.jpg" alt="Fan controller board in KiCad 3D view" width="1800" height="780" loading="lazy"><div class="st-ground" aria-hidden="true"></div><div class="st-col" aria-hidden="true" style="--i: 0; --studio-shift: -150px; --studio-shift-phone: -70px; clip-path: inset(0% 75.00% 0% 0.00%)"><img class="st-col__img" src="img/room-fan.jpg" alt="Fan controller board in KiCad 3D view" width="1800" height="780" loading="lazy"></div><div class="st-col" aria-hidden="true" style="--i: 1; --studio-shift: 90px; --studio-shift-phone: 45px; clip-path: inset(0% 50.00% 0% 25.00%)"><img class="st-col__img" src="img/room-fan.jpg" alt="Fan controller board in KiCad 3D view" width="1800" height="780" loading="lazy"></div><div class="st-col" aria-hidden="true" style="--i: 2; --studio-shift: -70px; --studio-shift-phone: -35px; clip-path: inset(0% 25.00% 0% 50.00%)"><img class="st-col__img" src="img/room-fan.jpg" alt="Fan controller board in KiCad 3D view" width="1800" height="780" loading="lazy"></div><div class="st-col" aria-hidden="true" style="--i: 3; --studio-shift: 170px; --studio-shift-phone: 85px; clip-path: inset(0% 0.00% 0% 75.00%)"><img class="st-col__img" src="img/room-fan.jpg" alt="Fan controller board in KiCad 3D view" width="1800" height="780" loading="lazy"></div></figure>
     <ul class="st-team" data-8b-items>
-      <li class="st-person" style="--studio-rise: 90px"><figure class="st-face"><img src="img/fan-3d-top.jpg" alt="KiCad 3D view of the fan controller board" width="1568" height="1064" loading="lazy"></figure><p class="m-text-5">KiCad 9</p><p class="m-text-2">PCB design</p></li>
-      <li class="st-person" style="--studio-rise: 150px"><figure class="st-face"><img src="../assets/eskd-parts-list.png" alt="Parts list drawn from an AutoCAD file" width="1428" height="960" loading="lazy"></figure><p class="m-text-5">AutoCAD</p><p class="m-text-2">Drawings</p></li>
-      <li class="st-person" style="--studio-rise: 70px"><figure class="st-face"><img src="img/pcb-bom-manager.jpg" alt="Python tool output in a terminal" width="1000" height="1250" loading="lazy"></figure><p class="m-text-5">Python</p><p class="m-text-2">Scripts and tests</p></li>
-      <li class="st-person" style="--studio-rise: 130px"><figure class="st-face"><img src="img/agent-report-workflow.jpg" alt="Daily report workflow in n8n" width="1600" height="900" loading="lazy"></figure><p class="m-text-5">n8n</p><p class="m-text-2">AI agents</p></li>
+      <li class="st-person" style="--studio-rise: 90px"><figure class="st-face"><img src="img/tool-kicad.jpg" alt="Fan controller board, KiCad 3D top view" width="800" height="1000" loading="lazy"></figure><p class="m-text-5">KiCad 9</p><p class="m-text-2">PCB design</p></li>
+      <li class="st-person" style="--studio-rise: 150px"><figure class="st-face"><img src="img/tool-autocad.jpg" alt="Parts list drawn from an AutoCAD file" width="800" height="1000" loading="lazy"></figure><p class="m-text-5">AutoCAD</p><p class="m-text-2">Drawings</p></li>
+      <li class="st-person" style="--studio-rise: 70px"><figure class="st-face"><img src="img/tool-python.jpg" alt="PCB BOM Manager output in a terminal" width="800" height="1000" loading="lazy"></figure><p class="m-text-5">Python</p><p class="m-text-2">Scripts and tests</p></li>
+      <li class="st-person" style="--studio-rise: 130px"><figure class="st-face"><img src="img/tool-n8n.jpg" alt="Daily report workflow in n8n" width="800" height="1000" loading="lazy"></figure><p class="m-text-5">n8n</p><p class="m-text-2">AI agents</p></li>
     </ul>
   </div>
 </section>
@@ -930,14 +930,14 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
       <p class="m-text-7">Smaller tools and a writing sample. Every tool is open source on GitHub.</p>
     </div>
     <ul class="lb-grid" data-8b-items>
-      <li class="lb-tile"><figure class="lb-shot"><img src="../assets/eskd-parts-list.png" alt="Generated ESKD parts list on two A4 sheets" width="1428" height="960" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/eskd-bom" class="wk-link">ESKD list</a></h3><p class="m-text-7">Parts list from an AutoCAD drawing, to GOST 2.701.</p></li>
-      <li class="lb-tile"><figure class="lb-shot"><img src="../assets/payment-monitor-dashboard.png" alt="Payment monitor daily dashboard on synthetic data" width="1600" height="1209" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/payment-monitor" class="wk-link">Payments</a></h3><p class="m-text-7">Five SQL rules that catch suspicious payments.</p></li>
-      <li class="lb-tile"><figure class="lb-shot"><img src="img/thermistor-3d.jpg" alt="3D model of the thermistor sensor board" width="1600" height="963" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/thermistor-sensor-3d" class="wk-link">Thermistor</a></h3><p class="m-text-7">3D model of a sensor board from PDF.</p></li>
-      <li class="lb-tile"><figure class="lb-shot"><img src="img/vacancy-sheets.jpg" alt="Vacancy Sheets pipeline and commands from the README" width="1000" height="1250" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/vacancy-sheets" class="wk-link">Vacancies</a></h3><p class="m-text-7">New job posts from RSS straight into Google Sheets.</p></li>
-      <li class="lb-tile"><figure class="lb-shot"><img src="img/vacancy-analyzer.jpg" alt="Vacancy Analyzer example report from the README" width="1000" height="1250" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/vacancy-analyzer" class="wk-link">Analyzer</a></h3><p class="m-text-7">Claude reads a job post, Python scores the match.</p></li>
-      <li class="lb-tile"><figure class="lb-shot"><img src="img/pcb-bom-manager.jpg" alt="PCB BOM Manager demo output from the README" width="1000" height="1250" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/pcb-bom-manager" class="wk-link">BOM</a></h3><p class="m-text-7">Bill of materials priced for any batch size.</p></li>
-      <li class="lb-tile"><figure class="lb-shot"><img src="img/job-tracker-api.jpg" alt="Job Tracker API example request from the README" width="1000" height="1250" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/job-tracker-api" class="wk-link">Job tracker</a></h3><p class="m-text-7">REST API that flags applications with no reply after 7 days.</p></li>
-      <li class="lb-tile"><figure class="lb-shot"><img src="img/article.jpg" alt="First page of the Minecraft resource packs article" width="910" height="1287" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="../assets/minecraft-resource-packs.pdf" class="wk-link">Article</a></h3><p class="m-text-7">Technical article on Minecraft resource packs, accepted by the client.</p></li>
+      <li class="lb-tile"><figure class="lb-shot"><img src="img/lab-eskd.jpg" alt="Generated ESKD parts list on two A4 sheets" width="800" height="880" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/eskd-bom" class="wk-link">ESKD list</a></h3><p class="m-text-7">Parts list from an AutoCAD drawing, to GOST 2.701.</p></li>
+      <li class="lb-tile"><figure class="lb-shot"><img src="img/lab-payments.jpg" alt="Payment monitor daily dashboard on synthetic data" width="800" height="1000" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/payment-monitor" class="wk-link">Payments</a></h3><p class="m-text-7">Five SQL rules that catch suspicious payments.</p></li>
+      <li class="lb-tile"><figure class="lb-shot"><img src="img/lab-thermistor.jpg" alt="3D model of the thermistor sensor board" width="800" height="1000" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/thermistor-sensor-3d" class="wk-link">Thermistor</a></h3><p class="m-text-7">3D model of a sensor board from PDF.</p></li>
+      <li class="lb-tile"><figure class="lb-shot"><img src="img/lab-vacancies.jpg" alt="Vacancy Sheets pipeline and commands from the README" width="800" height="880" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/vacancy-sheets" class="wk-link">Vacancies</a></h3><p class="m-text-7">New job posts from RSS straight into Google Sheets.</p></li>
+      <li class="lb-tile"><figure class="lb-shot"><img src="img/lab-analyzer.jpg" alt="Vacancy Analyzer example report from the README" width="800" height="1000" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/vacancy-analyzer" class="wk-link">Analyzer</a></h3><p class="m-text-7">Claude reads a job post, Python scores the match.</p></li>
+      <li class="lb-tile"><figure class="lb-shot"><img src="img/lab-bom.jpg" alt="PCB BOM Manager demo output from the README" width="800" height="1000" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/pcb-bom-manager" class="wk-link">BOM</a></h3><p class="m-text-7">Bill of materials priced for any batch size.</p></li>
+      <li class="lb-tile"><figure class="lb-shot"><img src="img/lab-jobs.jpg" alt="Job Tracker API example request from the README" width="800" height="880" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="https://github.com/Ethereall-Pluto/job-tracker-api" class="wk-link">Job tracker</a></h3><p class="m-text-7">REST API that flags applications with no reply after 7 days.</p></li>
+      <li class="lb-tile"><figure class="lb-shot"><img src="img/lab-article.jpg" alt="First page of the Minecraft resource packs article" width="800" height="1000" loading="lazy" class="lb-real"></figure><h3 class="m-text-5"><a href="../assets/minecraft-resource-packs.pdf" class="wk-link">Article</a></h3><p class="m-text-7">Technical article on Minecraft resource packs, accepted by the client.</p></li>
     </ul>
   </div>
 </section>
@@ -993,7 +993,7 @@ html { --ease-power2-inout: linear(0, 0.001 6.3%, 0.0052 10.9%, 0.0135 15%, 0.02
   <div class="wrap">
     <div class="ct-top">
       <h2 id="contact-title" class="m-text-3 ct-title"><span class="m-dot" aria-hidden="true"></span><span class="ct-title__text" data-8b-split="words">Have a part to draw?</span></h2>
-      <div class="ct-band" aria-hidden="true"><img src="img/fan-3d.jpg" alt="Fan controller board in KiCad 3D view" width="1568" height="1064" loading="lazy"></div>
+      <div class="ct-band" aria-hidden="true"><img src="img/band-boards.jpg" alt="Thermistor sensor, fan controller, pogo connector, micro-drone and fan board renders" width="2400" height="200" loading="lazy"></div>
     </div>
     <div class="ct-grid">
       <div class="ct-info">
